@@ -1,5 +1,6 @@
 <?php defined('ABSPATH') || exit; $t = $c['t']; $icons = ['layers', 'clock', 'gearbox', 'globe', 'shield', 'people']; ?>
 <section class="famur-gearo-section famur-gearo-section--navy" id="<?= esc_attr($t['why']['id']) ?>" aria-labelledby="fg-why-title">
+  <?php fg_part('deckart', ['pos' => 'right']); ?>
   <div class="famur-gearo-container">
     <div class="famur-gearo-head" data-reveal>
       <p class="famur-gearo-eyebrow">FAMUR Gearo</p>

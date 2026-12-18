@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       FAMUR Gearo – Wind Service Landing
- * Description:       Strona docelowa usług serwisowych dla energetyki wiatrowej (PL/EN): szablon strony, pola ACF, scena 3D, formularz zapytania.
+ * Description:       Strona docelowa usług serwisowych dla energetyki wiatrowej (PL/EN): szablon strony, pola ACF, animacja rozbierania turbiny (SVG), formularz zapytania.
  * Version:           0.1.0
  * Requires at least: 6.2
  * Requires PHP:      7.4
@@ -67,7 +67,7 @@ add_action('wp_enqueue_scripts', function () {
     }
 }, 999);
 
-/** Skrypt wejściowy jest modułem ES (dynamiczne importy sceny 3D). */
+/** Skrypt wejściowy jest modułem ES (dynamiczne importy animacji). */
 add_filter('script_loader_tag', function ($tag, $handle, $src) {
     if ($handle !== 'famur-gearo-landing') return $tag;
     return '<script type="module" src="' . esc_url($src) . '" id="famur-gearo-landing-js"></script>' . "\n";

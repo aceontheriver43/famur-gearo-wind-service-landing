@@ -1,6 +1,6 @@
 // Audyt Lighthouse (mobile + desktop) dla /pl/ i /en/. Wyniki zapisuje do reports/lighthouse-summary.json.
 // Wymaga: lighthouse i chrome-launcher (npm i -D lighthouse chrome-launcher) albo zmiennej AUDIT_DIR wskazującej katalog z node_modules tych pakietów.
-// Zmienne: BASE_URL, CHROME_PATH. Uwaga: Lighthouse w trybie headless nie ma GPU, więc scena 3D przechodzi w wersję statyczną (fallback); wynik opisuje tę wersję.
+// Zmienne: BASE_URL, CHROME_PATH. Uwaga: Lighthouse nie przewija strony, więc scena z rysunkami (ładowana leniwie przy zbliżaniu się do sekcji) nie jest w ogóle uruchamiana; wynik opisuje stronę przed jej załadowaniem.
 import { createRequire } from 'node:module';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -28,4 +28,4 @@ for (const lang of ['pl', 'en']) for (const form of ['mobile', 'desktop']) {
 }
 await chrome.kill();
 mkdirSync('reports', { recursive: true });
-writeFileSync(process.env.LH_REPORT || 'reports/lighthouse-summary.json', JSON.stringify({ date: new Date().toISOString(), note: 'Lab (Lighthouse, headless Chrome, bez GPU: scena 3D w wersji statycznej). Wyniki laboratoryjne nie gwarantują wartości z danych terenowych (CrUX).', runs: out }, null, 2));
+writeFileSync(process.env.LH_REPORT || 'reports/lighthouse-summary.json', JSON.stringify({ date: new Date().toISOString(), note: 'Lab (Lighthouse, headless Chrome; strona przed załadowaniem sceny z rysunkami; SEO < 100 wyłącznie z powodu celowego noindex w środowisku testowym). Wyniki laboratoryjne nie gwarantują wartości z danych terenowych (CrUX).', runs: out }, null, 2));

@@ -85,7 +85,7 @@ symlinkSync(PLUGIN, join(OUTDIR, 'wp-content/plugins/famur-gearo-landing'));
 
 const browser = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
 const norm = () => {
-  const fix = (u) => u.replace(/^https?:\/\/[^/]+/, '').replace(/^.*?(assets\/(?:img|logo)\/)/, '$1');
+  const fix = (u) => u.replace(/^https?:\/\/[^/]+/, '').replace(/^.*?(assets\/(?:img|logo|art)\/)/, '$1');
   const ser = (el) => {
     if (el.nodeType === 3) { const t = el.textContent.replace(/\s+/g, ' ').trim(); return t ? JSON.stringify(t) : ''; }
     if (el.nodeType !== 1) return '';
@@ -94,7 +94,7 @@ const norm = () => {
     // Celowe różnice konfiguracji formularza: Astro domyślnie "generic-json", wtyczka WP "cf7" z jednostką CF7 (sprawdzane osobno w teście trybu produkcyjnego).
     const attrs = [...el.attributes].filter((a) => !(tag === 'form' && ['data-adapter', 'data-endpoint', 'data-unit-tag'].includes(a.name))).map((a) => {
       let v = a.value;
-      if (['src', 'href'].includes(a.name)) v = fix(v);
+      if (['src', 'href', 'data-art-src'].includes(a.name)) v = fix(v);
       if (a.name === 'class') v = v.trim().split(/\s+/).join(' ');
       if (a.name === 'srcset') v = v.split(',').map((x) => fix(x.trim())).join(', ');
       if (a.name === 'data-sections') v = JSON.stringify(Object.entries(JSON.parse(v)).sort());

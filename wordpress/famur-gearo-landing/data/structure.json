@@ -333,13 +333,13 @@
   "nacelle",
   "cutaway",
   "drivetrain",
-  "gearbox",
-  "gearbox-exploded",
+  "disassembly",
   "main-shaft",
   "main-shaft-exploded",
+  "gearbox",
+  "gearbox-service",
   "service-view",
   "other-areas",
-  "reassembly",
   "final"
  ],
  "platforms": [

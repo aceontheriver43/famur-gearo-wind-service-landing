@@ -1,39 +1,66 @@
-// 12 stanów podróży przez turbinę. Kolejność odpowiada structure.json → journeyStates.
-// Kamera: orbita wokół punktu docelowego (azymut, elewacja, odległość). Wszystkie wartości liczbowe są interpolowane między stanami.
-import type { GroupId } from './turbine-model';
+// Etapy podróży przez turbinę FGearo 4.8 126. Kolejność odpowiada structure.json → journeyStates.
+// Współrzędne podano w jednostkach rysunku (public/assets/art/fgearo-4-8-126.svg, viewBox 10647 × 9448).
+// Kamera = prostokąt rysunku, który ma się zmieścić w kadrze: [środek x, środek y, szerokość, wysokość].
+
+export type PartId = 'tower' | 'blades' | 'hub' | 'nacelle' | 'shaft' | 'bolts' | 'gearbox';
+export const PARTS: PartId[] = ['tower', 'blades', 'hub', 'nacelle', 'shaft', 'bolts', 'gearbox'];
+
+export const ART = { w: 10647, h: 9448 };
+/** Kierunek osi układu napędowego na rysunku (z elipsy okręgu śrub kołnierza wału). Wirnik leży po stronie przeciwnej do zwrotu. */
+export const AXIS = { x: 0.832, y: 0.555 };
+/** O ile (jedn. rysunku) rozsuwamy elementy przy pełnym rozstrzeleniu. */
+export const SPREAD = { gearbox: 1500, bolts: 430 };
+
+export interface Anchor { part: PartId; x: number; y: number }
+/** Punkty zakotwiczenia hotspotów i podpisów (położenie złożonego układu). Poruszają się razem ze swoim elementem. */
+export const ANCHORS: Record<string, Anchor> = {
+  blades: { part: 'blades', x: 5590, y: 6500 },
+  tower: { part: 'tower', x: 8017, y: 6900 },
+  'main-shaft': { part: 'shaft', x: 6600, y: 3900 },
+  'main-bearing': { part: 'shaft', x: 7180, y: 4190 },
+  gearbox: { part: 'gearbox', x: 7800, y: 4860 },
+  hss: { part: 'gearbox', x: 8540, y: 4620 },
+  planetary: { part: 'gearbox', x: 7140, y: 4560 },
+  lube: { part: 'gearbox', x: 7660, y: 4800 },
+  output: { part: 'gearbox', x: 8540, y: 4620 },
+};
+
+/** Hotspot → element rysunku, który podświetlamy. Generator i CMS nie mają odpowiednika na rysunku. */
+export const HOTSPOT_PART: Record<string, PartId | null> = {
+  blades: 'blades', 'main-bearing': 'shaft', 'main-shaft': 'shaft', gearbox: 'gearbox', hss: 'gearbox', tower: 'tower', generator: null, cms: null,
+};
 
 export interface SceneState {
   id: string;
-  tx: number; ty: number; tz: number; az: number; el: number; dist: number;
-  fit: number;         // połowa szerokości kadrowanego obiektu (jedn. świata); na wąskich ekranach kamera oddala się tak, by obiekt się zmieścił
-  cover: number;       // przezroczystość obudowy gondoli (1 = pełna)
-  shell: number;       // krycie wieży i łopat
-  gbX: number;         // rozstrzelenie przekładni 0..1
-  shX: number;         // rozstrzelenie wału i łożysk 0..1
-  hl: Partial<Record<GroupId, number>>; // podświetlenia grup 0..1
+  cam: [number, number, number, number];
+  e: number;      // rozsunięcie przekładni 0..1
+  eb: number;     // odkręcenie śrub kołnierza wału 0..1
+  cover: number;  // krycie obudowy gondoli (wypełnienie, które zasłania wnętrze)
+  shell: number;  // siła obrysu gondoli
+  ctx: number;    // siła wieży, łopat i piasty
+  axis: number;   // oś wału głównego
+  hl: Partial<Record<PartId, number>>;
   hotspots: string[];
+  callouts: string[];
 }
 
-const S = (id: string, v: Omit<SceneState, 'id' | 'hl' | 'hotspots'> & { hl?: SceneState['hl']; hotspots?: string[] }): SceneState => ({ id, hl: {}, hotspots: [], ...v });
+const S = (id: string, v: Partial<SceneState> & { cam: SceneState['cam'] }): SceneState =>
+  ({ id, e: 0, eb: 0, cover: 0, shell: 1, ctx: 1, axis: 0, hl: {}, hotspots: [], callouts: [], ...v });
+
+const DRIVE: SceneState['cam'] = [7300, 4500, 3900, 3000];
+const WHOLE: SceneState['cam'] = [5323, 4724, 11000, 9800];
 
 export const STATES: SceneState[] = [
-  S('overview', { tx: 0, ty: -4.2, tz: 1.5, az: 0.62, el: 0.1, dist: 58, fit: 9.5, cover: 1, shell: 1, gbX: 0, shX: 0, hotspots: ['blades', 'tower'] }),
-  S('nacelle', { tx: 0, ty: 0, tz: 0.2, az: 0.78, el: 0.2, dist: 25, fit: 4.6, cover: 1, shell: 0.55, gbX: 0, shX: 0, hotspots: ['blades'] }),
-  S('cutaway', { tx: 0, ty: 0, tz: -0.6, az: 0.85, el: 0.24, dist: 19, fit: 5.2, cover: 0.1, shell: 0.3, gbX: 0, shX: 0 }),
-  S('drivetrain', { tx: 0, ty: 0, tz: -0.4, az: 1.25, el: 0.14, dist: 17, fit: 5.4, cover: 0.05, shell: 0.2, gbX: 0, shX: 0,
-    hl: { shaft: 0.5, bearings: 0.5, gearbox: 0.5, hss: 0.5, generator: 0.5 }, hotspots: ['main-bearing', 'main-shaft', 'gearbox', 'hss', 'generator'] }),
-  S('gearbox', { tx: 0, ty: 0, tz: -0.3, az: 0.95, el: 0.26, dist: 10.5, fit: 2.6, cover: 0.04, shell: 0.15, gbX: 0, shX: 0, hl: { gearbox: 1 }, hotspots: ['gearbox'] }),
-  S('gearbox-exploded', { tx: 0, ty: 0.5, tz: 0.4, az: 0.62, el: 0.32, dist: 15, fit: 4.4, cover: 0.04, shell: 0.12, gbX: 1, shX: 0, hl: { gearbox: 1 }, hotspots: ['gearbox'] }),
-  S('main-shaft', { tx: 0, ty: 0, tz: 2.1, az: 1.0, el: 0.22, dist: 9, fit: 3.4, cover: 0.04, shell: 0.15, gbX: 0, shX: 0, hl: { shaft: 1, bearings: 0.7 }, hotspots: ['main-shaft', 'main-bearing'] }),
-  S('main-shaft-exploded', { tx: 0, ty: 0.3, tz: 2.1, az: 0.78, el: 0.3, dist: 12.5, fit: 3.8, cover: 0.04, shell: 0.12, gbX: 0, shX: 1, hl: { shaft: 1, bearings: 0.7, cms: 0.0 }, hotspots: ['main-shaft'] }),
-  S('service-view', { tx: 0, ty: 0.2, tz: 0.4, az: -0.85, el: 0.24, dist: 17, fit: 5.4, cover: 0.05, shell: 0.2, gbX: 0, shX: 0, hl: { bearings: 0.9, hss: 0.9, shaft: 0.4 }, hotspots: ['main-bearing', 'hss'] }),
-  S('other-areas', { tx: 0, ty: -3.8, tz: 2, az: 0.5, el: 0.12, dist: 50, fit: 9.5, cover: 0.3, shell: 1, gbX: 0, shX: 0, hl: { blades: 0.9, tower: 0.8, cms: 1 }, hotspots: ['blades', 'tower', 'cms'] }),
-  S('reassembly', { tx: 0, ty: 0, tz: -0.5, az: 0.95, el: 0.2, dist: 20, fit: 5.4, cover: 0.12, shell: 0.3, gbX: 0, shX: 0, hl: { gearbox: 0.4, shaft: 0.4, bearings: 0.4 } }),
-  S('final', { tx: 0, ty: -3.8, tz: 1.5, az: 0.55, el: 0.1, dist: 58, fit: 9.5, cover: 1, shell: 1, gbX: 0, shX: 0, hotspots: ['blades', 'tower'] }),
+  S('overview', { cam: WHOLE, cover: 1, hotspots: ['blades', 'tower'] }),
+  S('nacelle', { cam: [8000, 4950, 5600, 4200], cover: 1, ctx: 0.55, hotspots: ['blades'] }),
+  S('cutaway', { cam: [7900, 4800, 5200, 3900], cover: 0, shell: 0.4, ctx: 0.3 }),
+  S('drivetrain', { cam: DRIVE, cover: 0, shell: 0.22, ctx: 0.16, axis: 1, hotspots: ['main-bearing', 'main-shaft', 'gearbox', 'hss'] }),
+  S('disassembly', { cam: [7850, 4800, 5100, 3600], e: 1, cover: 0, shell: 0.2, ctx: 0.14, hotspots: ['main-shaft', 'gearbox'] }),
+  S('main-shaft', { cam: [6650, 3860, 2300, 1800], e: 1, cover: 0, shell: 0.15, ctx: 0.1, hl: { shaft: 1 }, hotspots: ['main-shaft', 'main-bearing'] }),
+  S('main-shaft-exploded', { cam: [6450, 3800, 2900, 2000], e: 1, eb: 1, cover: 0, shell: 0.15, ctx: 0.1, hl: { shaft: 1, bolts: 1 }, hotspots: ['main-shaft'] }),
+  S('gearbox', { cam: [9020, 5460, 3000, 2800], e: 1, eb: 1, cover: 0, shell: 0.15, ctx: 0.1, hl: { gearbox: 1 }, hotspots: ['gearbox'] }),
+  S('gearbox-service', { cam: [9060, 5430, 2800, 2650], e: 1, eb: 1, cover: 0, shell: 0.15, ctx: 0.1, hl: { gearbox: 1 }, hotspots: ['gearbox', 'hss'], callouts: ['planetary', 'lube', 'output'] }),
+  S('service-view', { cam: DRIVE, cover: 0, shell: 0.22, ctx: 0.16, hl: { shaft: 0.7, gearbox: 0.7 }, hotspots: ['main-bearing', 'hss'] }),
+  S('other-areas', { cam: [6200, 5600, 9400, 7600], cover: 1, hl: { blades: 0.9, tower: 0.9 }, hotspots: ['blades', 'tower'] }),
+  S('final', { cam: WHOLE, cover: 1, hotspots: ['blades', 'tower'] }),
 ];
-
-export const HOTSPOT_GROUP: Record<string, GroupId> = {
-  blades: 'blades', 'main-bearing': 'bearings', 'main-shaft': 'shaft', gearbox: 'gearbox', hss: 'hss', generator: 'generator', tower: 'tower', cms: 'cms',
-};
-
-export const HERO_STATE: SceneState = S('hero', { tx: 0, ty: -3.8, tz: 1.6, az: 0.6, el: 0.12, dist: 62, fit: 9.5, cover: 0.32, shell: 1, gbX: 0, shX: 0, hl: { gearbox: 0.25, shaft: 0.25 } });

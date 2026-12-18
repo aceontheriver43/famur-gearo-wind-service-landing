@@ -2,12 +2,14 @@
 import type { Content } from '@/lib/content';
 import { url } from '@/lib/content';
 import Picture from './Picture.astro';
+import DeckArt from './DeckArt.astro';
 interface Props { c: Content }
 const { c } = Astro.props;
 const { t } = c;
 const tech = t.technology;
 ---
 <section class="famur-gearo-section famur-gearo-section--navy" id={tech.id} aria-labelledby="fg-tech-title" data-technology>
+  <DeckArt pos="left" />
   <div class="famur-gearo-container">
     <div class="famur-gearo-head" data-reveal>
       <p class="famur-gearo-eyebrow">{t.nav.items[2].label}</p>

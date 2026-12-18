@@ -6,7 +6,6 @@ const pw = await import(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const { chromium } = pw.chromium ? pw : pw.default;
 const BASE = (process.env.BASE_URL || 'http://127.0.0.1:4321').replace(/\/$/, '');
 const CHROME = process.env.CHROME_PATH || '/usr/bin/google-chrome';
-const GL_ARGS = ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
 
 const results = [];
 const check = async (name, fn) => {
@@ -17,8 +16,6 @@ const check = async (name, fn) => {
 const assert = (c, msg) => { if (!c) throw new Error(msg); };
 
 const browser = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
-const glBrowser = await chromium.launch({ executablePath: CHROME, args: GL_ARGS });
-const noGlBrowser = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox', '--disable-gpu', '--disable-3d-apis', '--disable-webgl', '--disable-webgl2'] });
 
 async function open(b, lang, { w = 1440, h = 900, js = true, reduced = false, scene = false, mobile = false } = {}) {
   const ctx = await b.newContext({ viewport: { width: w, height: h }, javaScriptEnabled: js, reducedMotion: reduced ? 'reduce' : 'no-preference', hasTouch: mobile, isMobile: mobile });
@@ -27,7 +24,7 @@ async function open(b, lang, { w = 1440, h = 900, js = true, reduced = false, sc
   page.on('console', (m) => { if (m.type() === 'error') issues.push('console: ' + m.text().slice(0, 160)); });
   page.on('pageerror', (e) => issues.push('pageerror: ' + e.message.slice(0, 160)));
   page.on('requestfailed', (r) => { const u = r.url(); if (u.startsWith(BASE)) issues.push('requestfailed: ' + u); });
-  if (scene) await page.addInitScript(() => { window.__fgSceneConfig = { immediate: true, allowSoftware: true, noIdle: true }; });
+  if (scene) await page.addInitScript(() => { window.__fgSceneConfig = { immediate: true }; });
   await page.goto(`${BASE}/${lang}/`, { waitUntil: 'networkidle' });
   return { page, ctx, issues };
 }
@@ -247,26 +244,40 @@ await check('klawiatura: pierwszy element fokusowalny to link „przejdź do tre
   return info;
 });
 
-// ---------- 4. Scena 3D ----------
-await check('3D: tryb przewijany, 12 etapów, hotspoty, okno informacji, zdarzenia', async () => {
-  const { page, ctx, issues } = await open(glBrowser, 'en', { scene: true });
+// ---------- 4. Podróż przez turbinę (rysunki SVG animowane przewijaniem) ----------
+await check('podróż: tryb przewijany, 12 etapów, części rysunku, rozbieranie, hotspoty, okno informacji, zdarzenia', async () => {
+  const { page, ctx, issues } = await open(browser, 'en', { scene: true });
   const y = await page.evaluate(() => document.querySelector('[data-journey]').getBoundingClientRect().top + scrollY);
   await page.evaluate((v) => scrollTo(0, v - 700), y);
   await page.waitForFunction(() => window.__fgScene, null, { timeout: 20000 });
-  assert((await page.locator('[data-journey]').getAttribute('data-mode')) === '3d', 'tryb != 3d');
+  assert((await page.locator('[data-journey]').getAttribute('data-mode')) === 'scroll', 'tryb != scroll');
+  const parts = await page.evaluate(() => [...document.querySelectorAll('[data-journey-canvas] svg [data-part]')].map((g) => g.getAttribute('data-part')).sort().join(','));
+  for (const p of ['blades', 'bolts', 'gearbox', 'hub', 'nacelle', 'shaft', 'tower']) assert(parts.includes(p), 'brak części rysunku: ' + p + ' (jest: ' + parts + ')');
+  assert((await page.locator('[data-journey-canvas] canvas').count()) === 0, 'scena nie powinna używać canvas/WebGL');
   const { start, end } = await page.evaluate(() => ({ start: window.__fgScene.st.start, end: window.__fgScene.st.end }));
-  const seen = new Set();
+  const tr = (part) => page.evaluate((p) => document.querySelector(`[data-journey-canvas] svg [data-part="${p}"]`).getAttribute('transform') || '', part);
+  const vb = () => page.evaluate(() => document.querySelector('[data-journey-canvas] svg').getAttribute('viewBox'));
+  const vbs = new Set();
   for (let i = 0; i < 12; i++) {
     await page.evaluate((yy) => scrollTo(0, yy), start + (i / 11) * (end - start) + 1);
     await page.waitForTimeout(350);
     const act = await page.evaluate(() => [...document.querySelectorAll('[data-step]')].findIndex((s) => s.dataset.active === 'true'));
     assert(act === i, `etap aktywny ${act}, oczekiwano ${i}`);
-    seen.add(act);
+    vbs.add(await vb());
     const inert = await page.evaluate(() => document.querySelectorAll('[data-step][inert]').length);
     assert(inert === 11, 'nieaktywne etapy powinny być inert: ' + inert);
-    if (i === 5) assert(await hasEvent(page, 'gearbox_interaction'), 'brak gearbox_interaction');
-    if (i === 7) assert(await hasEvent(page, 'main_shaft_interaction'), 'brak main_shaft_interaction');
+    // 0 przegląd, 2 odsłonięty układ napędowy: przekładnia na swoim miejscu; 4 rozbieranie: przekładnia odsunięta wzdłuż osi
+    if (i === 2) assert(/translate\(0 0\)/.test(await tr('gearbox')), 'etap 2: przekładnia powinna być złożona: ' + (await tr('gearbox')));
+    if (i === 4) assert(!/translate\(0 0\)/.test(await tr('gearbox')), 'etap 4: przekładnia powinna być odsunięta: ' + (await tr('gearbox')));
+    if (i === 6) assert(!/translate\(0 0\)/.test(await tr('bolts')), 'etap 6: śruby kołnierza powinny być odsunięte: ' + (await tr('bolts')));
+    if (i === 6) assert(await hasEvent(page, 'main_shaft_interaction'), 'brak main_shaft_interaction');
+    if (i === 8) {
+      assert(await hasEvent(page, 'gearbox_interaction'), 'brak gearbox_interaction');
+      const c = await page.locator('[data-callout][data-visible="true"]').count();
+      assert(c === 3, 'etap 8: widoczne podpisy elementów przekładni: ' + c);
+    }
   }
+  assert(vbs.size >= 8, 'kamera powinna zmieniać kadr między etapami, różnych kadrów: ' + vbs.size);
   assert(await hasEvent(page, 'animation_complete'), 'brak animation_complete');
   // hotspot na etapie „układ napędowy” (indeks 3)
   await page.evaluate((yy) => scrollTo(0, yy), start + (3 / 11) * (end - start) + 1);
@@ -276,18 +287,18 @@ await check('3D: tryb przewijany, 12 etapów, hotspoty, okno informacji, zdarzen
   const id = await hs.first().getAttribute('data-hotspot');
   await hs.first().click();
   assert(await page.locator('.famur-gearo-pop').isVisible(), 'okno informacji niewidoczne');
-  assert(await hasEvent(page, 'turbine_hotspot_click', (e) => e.component === id && e.origin === '3d'), 'brak turbine_hotspot_click 3d');
+  assert(await hasEvent(page, 'turbine_hotspot_click', (e) => e.component === id && e.origin === 'journey'), 'brak turbine_hotspot_click');
   await page.keyboard.press('Escape');
   assert((await page.locator('.famur-gearo-pop').count()) === 0, 'Escape nie zamknął okna');
-  // przycisk etapu (HUD)
-  await page.locator('[data-go="9"]').click();
+  // przycisk etapu (HUD): „Łopaty, wieża i monitoring” to etap 10
+  await page.locator('[data-go="10"]').click();
   await page.waitForFunction(() => document.querySelector('[data-step="other-areas"]').dataset.active === 'true', null, { timeout: 8000 });
   assert(issues.length === 0, issues.join(' | '));
   await ctx.close();
 });
 
-await check('3D: kolejny etap nie blokuje przewijania do formularza (brak pułapki)', async () => {
-  const { page, ctx } = await open(glBrowser, 'en', { scene: true });
+await check('podróż: pomiń animację nie blokuje przewijania (brak pułapki)', async () => {
+  const { page, ctx } = await open(browser, 'en', { scene: true });
   await page.evaluate(() => document.querySelector('[data-journey-skip]').click());
   await page.waitForTimeout(900);
   const top = await page.evaluate(() => document.querySelector('[data-catalogue]').getBoundingClientRect().top);
@@ -295,22 +306,70 @@ await check('3D: kolejny etap nie blokuje przewijania do formularza (brak pułap
   await ctx.close();
 });
 
-await check('fallback: brak WebGL → wersja statyczna, treść kompletna, brak błędów', async () => {
-  const { page, ctx, issues } = await open(noGlBrowser, 'pl');
-  await page.waitForTimeout(2500);
-  const r = await page.evaluate(() => ({ mode: document.querySelector('[data-journey]').dataset.mode, steps: document.querySelectorAll('[data-step]').length, canvas: document.querySelectorAll('canvas').length, hero: document.querySelector('[data-hero-stage]').dataset.ready }));
-  assert(r.mode === 'static' && r.canvas === 0 && r.hero === 'false', JSON.stringify(r));
+await check('podróż: na telefonie (390 px) kadr mieści model, podpisy nie wychodzą poza ekran', async () => {
+  const { page, ctx, issues } = await open(browser, 'pl', { w: 390, h: 844, scene: true, mobile: true });
+  const y = await page.evaluate(() => document.querySelector('[data-journey]').getBoundingClientRect().top + scrollY);
+  await page.evaluate((v) => scrollTo(0, v - 700), y);
+  await page.waitForFunction(() => window.__fgScene, null, { timeout: 20000 });
+  const { start, end } = await page.evaluate(() => ({ start: window.__fgScene.st.start, end: window.__fgScene.st.end }));
+  await page.evaluate((yy) => scrollTo(0, yy), start + (8 / 11) * (end - start) + 1);
+  await page.waitForTimeout(600);
+  const boxes = await page.evaluate(() => [...document.querySelectorAll('[data-callout][data-visible="true"] > span')].map((e) => { const r = e.getBoundingClientRect(); return { l: Math.round(r.left), r: Math.round(r.right) }; }));
+  assert(boxes.length === 3, 'widoczne podpisy: ' + boxes.length);
+  assert(boxes.every((b) => b.l >= -1 && b.r <= 391), 'podpis poza ekranem: ' + JSON.stringify(boxes));
+  assert(issues.length === 0, issues.join(' | '));
+  await ctx.close();
+});
+
+await check('wersja statyczna: słaby sprzęt (1 rdzeń) → rysunek i lista etapów, treść kompletna, brak błędów', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const page = await ctx.newPage();
+  const issues = [];
+  page.on('console', (m) => { if (m.type() === 'error') issues.push(m.text().slice(0, 160)); });
+  page.on('pageerror', (e) => issues.push(e.message.slice(0, 160)));
+  await page.addInitScript(() => Object.defineProperty(navigator, 'hardwareConcurrency', { get: () => 1 }));
+  await page.goto(`${BASE}/pl/`, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1500);
+  const r = await page.evaluate(() => ({ mode: document.querySelector('[data-journey]').dataset.mode, steps: document.querySelectorAll('[data-step]').length, svgInStage: document.querySelectorAll('[data-journey-canvas] svg').length, poster: !!document.querySelector('[data-journey] img') }));
+  assert(r.mode === 'static' && r.svgInStage === 0, JSON.stringify(r));
   assert(r.steps === 12, 'etapy');
   assert(await page.locator('[data-step]').first().isVisible(), 'etapy niewidoczne w trybie statycznym');
   assert(issues.length === 0, issues.join(' | '));
   await ctx.close();
 });
 
-await check('prefers-reduced-motion: brak animacji 3D, wersja statyczna', async () => {
-  const { page, ctx, issues } = await open(glBrowser, 'pl', { reduced: true, scene: true });
+await check('wersja statyczna: oszczędzanie danych (Save-Data) → bez sceny', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const page = await ctx.newPage();
+  await page.addInitScript(() => Object.defineProperty(navigator, 'connection', { get: () => ({ saveData: true }) }));
+  await page.goto(`${BASE}/en/`, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1500);
+  const r = await page.evaluate(() => ({ mode: document.querySelector('[data-journey]').dataset.mode, svg: document.querySelectorAll('[data-journey-canvas] svg').length }));
+  assert(r.mode === 'static' && r.svg === 0, JSON.stringify(r));
+  await ctx.close();
+});
+
+await check('podróż: błąd pobrania rysunku → wersja statyczna, strona działa', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message.slice(0, 160)));
+  await page.route(/fgearo-4-8-126\.svg$/, (route) => route.abort());
+  await page.goto(`${BASE}/pl/`, { waitUntil: 'networkidle' });
+  const y = await page.evaluate(() => document.querySelector('[data-journey]').getBoundingClientRect().top + scrollY);
+  await page.evaluate((v) => scrollTo(0, v - 300), y);
   await page.waitForTimeout(2500);
-  const r = await page.evaluate(() => ({ mode: document.querySelector('[data-journey]').dataset.mode, canvas: document.querySelectorAll('canvas').length, reveal: document.getElementById('famur-gearo-landing').classList.contains('famur-gearo-reveal') }));
-  assert(r.mode === 'static' && r.canvas === 0, JSON.stringify(r));
+  const r = await page.evaluate(() => ({ mode: document.querySelector('[data-journey]').dataset.mode, steps: [...document.querySelectorAll('[data-step]')].filter((e) => e.offsetParent !== null).length }));
+  assert(r.mode === 'static' && r.steps === 12, JSON.stringify(r));
+  assert(errors.length === 0, errors.join(' | '));
+  await ctx.close();
+});
+
+await check('prefers-reduced-motion: brak animacji, wersja statyczna', async () => {
+  const { page, ctx, issues } = await open(browser, 'pl', { reduced: true, scene: true });
+  await page.waitForTimeout(2500);
+  const r = await page.evaluate(() => ({ mode: document.querySelector('[data-journey]').dataset.mode, svg: document.querySelectorAll('[data-journey-canvas] svg').length, reveal: document.getElementById('famur-gearo-landing').classList.contains('famur-gearo-reveal') }));
+  assert(r.mode === 'static' && r.svg === 0, JSON.stringify(r));
   assert(issues.length === 0, issues.join(' | '));
   await ctx.close();
   return r;
@@ -336,7 +395,7 @@ await check('bez JavaScript: cała treść w HTML (problemy, usługi, FAQ, formu
   return r;
 });
 
-await browser.close(); await glBrowser.close(); await noGlBrowser.close();
+await browser.close();
 const failed = results.filter((r) => !r.ok);
 mkdirSync('reports', { recursive: true });
 writeFileSync(process.env.E2E_REPORT || 'reports/e2e-report.json', JSON.stringify({ date: new Date().toISOString(), base: BASE, total: results.length, passed: results.length - failed.length, failed: failed.length, results }, null, 2));

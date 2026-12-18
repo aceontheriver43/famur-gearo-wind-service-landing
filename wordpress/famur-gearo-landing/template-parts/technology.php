@@ -1,5 +1,6 @@
 <?php defined('ABSPATH') || exit; $t = $c['t']; $tech = $t['technology']; ?>
 <section class="famur-gearo-section famur-gearo-section--navy" id="<?= esc_attr($tech['id']) ?>" aria-labelledby="fg-tech-title" data-technology>
+  <?php fg_part('deckart', ['pos' => 'left']); ?>
   <div class="famur-gearo-container">
     <div class="famur-gearo-head" data-reveal>
       <p class="famur-gearo-eyebrow"><?= esc_html($t['nav']['items'][2]['label'] ?? '') ?></p>

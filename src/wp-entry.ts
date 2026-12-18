@@ -4,4 +4,5 @@ import './styles/tokens.css';
 import './styles/base.css';
 import './styles/sections.css';
 import './styles/blocks.css';
+import './styles/deck.css';
 import './scripts/main';

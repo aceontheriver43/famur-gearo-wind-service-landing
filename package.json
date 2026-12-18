@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "FAMUR Gearo – Wind Energy Service Experience (landing page, PL/EN, static, scroll-driven 3D)",
+  "description": "FAMUR Gearo – Wind Energy Service Experience (landing page, PL/EN, static, scroll-driven technical drawings (SVG))",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -23,12 +23,10 @@
   },
   "dependencies": {
     "astro": "^5.0.0",
-    "gsap": "^3.12.5",
-    "three": "^0.170.0"
+    "gsap": "^3.12.5"
   },
   "devDependencies": {
     "@fontsource/plus-jakarta-sans": "^5.1.0",
-    "@types/three": "^0.170.0",
     "chrome-launcher": "^1.2.3",
     "lighthouse": "^13.9.0",
     "playwright": "^1.63.0",

@@ -19,9 +19,8 @@ const { t } = c;
         {t.hero.chips.map((x: string) => <li>{x}</li>)}
       </ul>
     </div>
-    <div class="famur-gearo-hero__stage" data-hero-stage data-ready="false">
+    <div class="famur-gearo-hero__stage">
       <div class="famur-gearo-hero__poster"><TurbinePoster variant="hero" label={t.hero.sceneLabel} /></div>
-      <div class="famur-gearo-hero__canvas" data-hero-canvas aria-hidden="true"></div>
       <p class="famur-gearo-hero__note">{t.ui.modelDisclaimer}</p>
     </div>
   </div>

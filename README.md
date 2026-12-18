@@ -1,14 +1,14 @@
 # FAMUR Gearo – Wind Service Experience (landing page)
 
-Jednostronicowa strona usług serwisowych dla energetyki wiatrowej (PL i EN) z przewijaną sceną 3D „Wewnątrz turbiny wiatrowej”. Cel: zapytania ofertowe B2B (ścieżka: problem → rozwiązanie → kompetencje → dowody → zaufanie → kontakt).
+Jednostronicowa strona usług serwisowych dla energetyki wiatrowej (PL i EN) z przewijaną animacją „rozbieranie turbiny”, zbudowaną z rysunków technicznych układu napędowego turbiny z przekładnią FGearo 4.8 126. Cel: zapytania ofertowe B2B (ścieżka: problem → rozwiązanie → kompetencje → dowody → zaufanie → kontakt).
 
 **Status: działający prototyp.** Wdrożenie testowe na GitHub Pages uruchamia się ręcznie (patrz „Wdrożenie testowe na GitHub Pages”); samo repozytorium nie oznacza, że strona jest opublikowana. Użyto zdjęć z opublikowanych folderów FAMUR, pozostałe czekają na zgodę (patrz „Materiały i poufność”). Brandbook FAMUR Gearo nie został dostarczony, więc prototyp **nie deklaruje zgodności z brandbookiem** (użyto palety i fontu z briefu oraz niezmienionych logotypów z projektu).
 
 ## Najważniejsze cechy
 
-- Astro 5 (statyczny HTML) + TypeScript, Three.js (scena 3D ładowana leniwie), GSAP + ScrollTrigger.
+- Astro 5 (statyczny HTML) + TypeScript, GSAP + ScrollTrigger; animacja to inline SVG (rysunki liniowe), bez WebGL i bez Three.js.
 - Dwa statyczne, indeksowalne adresy: `/pl/` i `/en/` (przełącznik języka prowadzi do odpowiadającej sekcji). Treści w JSON osobno dla każdego języka.
-- Scena 3D: 12 stanów, odwracalna, nie blokuje przewijania ani dostępu do oferty i formularza; hotspoty; wersja statyczna bez WebGL, na słabym sprzęcie i przy `prefers-reduced-motion`. Model jest proceduralny i **poglądowy** (nie jest konstrukcją FAMUR Gearo).
+- Animacja przewijana: 12 stanów, odwracalna, nie blokuje przewijania ani dostępu do oferty i formularza; kamera przesuwa się po rysunku, a części (łopaty, wał główny, śruby, przekładnia) rozsuwają się wzdłuż osi napędu; hotspoty i podpisy; wersja statyczna na słabym sprzęcie, przy oszczędzaniu danych, błędzie pobrania rysunku i `prefers-reduced-motion`. Rysunki (`public/assets/art/`) dostarczył użytkownik; dane z karty FGearo 4.8 126. Opisy części (stopień planetarny, układ smarowania, wał wyjściowy) są odczytem z rysunku i **wymagają weryfikacji przez inżyniera FAMUR Gearo**; rozsunięcie części jest schematyczne.
 - Pełna treść w HTML bez JavaScriptu (progressive enhancement).
 - Formularz zapytania: w trybie demo nic nie wysyła i nie pokazuje fałszywego sukcesu; adaptery CF7 i JSON; antyspam; zgoda RODO.
 - Zdarzenia GTM/GA4 w `dataLayer` bez danych osobowych (plan analityki: dokumentacja robocza poza repozytorium).
@@ -70,7 +70,7 @@ src/
   data/            structure.json (dane niezależne od języka), assets.json (rejestr zdjęć i zgód)
   i18n/{pl,en}/    landing.json: wszystkie teksty (osobno dla języka)
   lib/             content.ts (łączenie danych i tekstów), schema.ts (JSON-LD)
-  scripts/         zachowania strony (analityka, formularz, selektor, katalog, 3D…); scene/ to niezależny moduł 3D
+  scripts/         zachowania strony (analityka, formularz, selektor, katalog, podróż…); scene/ to niezależny moduł sceny SVG
   styles/          tokens, base, sections, blocks (zmienne CSS, style w zasięgu #famur-gearo-landing)
   pages/           /pl/, /en/, robots.txt, sitemap.xml
 public/assets/     logotypy (oryginalne SVG), favicon, og; zdjęcia: do repozytorium trafiają tylko pliki ze statusem approved
@@ -110,8 +110,8 @@ Uwagi:
 
 ## Znane ograniczenia
 
-- Scena 3D testowana na rendererze programowym (bez GPU); wydajność na prawdziwym GPU i telefonach nie była mierzona.
+- Animacja testowana w Chrome bez GPU (headless); płynność na prawdziwych telefonach i kartach graficznych nie była mierzona (w teście ok. 25 ms/klatkę na komputerze, 22 ms w widoku mobilnym).
 - Brak testów z czytnikami ekranu, na prawdziwych urządzeniach i w Safari/Firefox; INP wymaga danych terenowych.
 - Pakiet WordPress sprawdzony na atrapach WP/ACF, nie na działającej instalacji.
-- Model 3D jest poglądowy; zatwierdzony model (GLB) lub zdjęcia zastąpią go po dostarczeniu.
+- Wygląd strony wzorowano na prezentacji sprzedażowej (gradienty, cienkie ikony). Ikony i gradienty są odtworzone własnym kodem, nic nie skopiowano z prezentacji. Brandbooka nadal brak.
 - Formularz w trybie `live` wymaga serwerowego endpointu i decyzji o odbiorcy, polityce prywatności i CRM.

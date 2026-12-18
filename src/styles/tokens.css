@@ -3,6 +3,9 @@
    Pozostałe wartości (#004A49, #78B928, #F5F7F7, #121212) pochodzą z briefu, nie z księgi identyfikacji,
    więc są tu zdefiniowane, ale nie są używane w kluczowych elementach. Do potwierdzenia z brandbookiem. */
 
+@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 300; font-display: swap;
+  src: url('../assets/fonts/plus-jakarta-sans-latin-300-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400; font-display: swap;
   src: url('../assets/fonts/plus-jakarta-sans-latin-400-normal.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
@@ -67,6 +70,15 @@
   --famur-gearo-gutter: clamp(1.25rem, 4vw, 3rem);
   --famur-gearo-section-y: clamp(3.5rem, 7vw, 7rem);
   --famur-gearo-header-h: 72px;
-  --famur-gearo-radius: 2px;
+  --famur-gearo-radius: 10px;
+  --famur-gearo-radius-card: 18px;
+  /* Gradienty i akcenty wzięte z przykładowej prezentacji (granat #00405E, cyjan #52C3F1) */
+  --famur-gearo-grad-dark: linear-gradient(180deg, #00405e 0%, #00405e 55%, #002438 100%);
+  --famur-gearo-grad-cover: linear-gradient(135deg, #00121f 0%, #002a40 55%, #00405e 100%);
+  --famur-gearo-grad-card: linear-gradient(135deg, #00618f 0%, #00405e 55%, #002438 100%);
+  --famur-gearo-grad-light: linear-gradient(135deg, #ffffff 0%, #eaf6fc 55%, #d3ebf8 100%);
+  --famur-gearo-grad-mist: linear-gradient(135deg, #f5f5f5 0%, #e8f1f5 55%, #d9e7ee 100%);
+  --famur-gearo-grad-line: linear-gradient(90deg, #bae7f9, #52c3f1 55%, #1f86b8);
+  --famur-gearo-pale: #bae7f9;
   --famur-gearo-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }

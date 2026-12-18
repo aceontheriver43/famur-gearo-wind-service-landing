@@ -16,6 +16,7 @@ $messages = [
 ];
 ?>
 <section class="famur-gearo-section famur-gearo-contact" id="<?= esc_attr($k['id']) ?>" aria-labelledby="fg-contact-title" data-contact>
+  <?php fg_part('deckart', ['pos' => 'bottom']); ?>
   <div class="famur-gearo-container">
     <div class="famur-gearo-head" data-reveal>
       <p class="famur-gearo-eyebrow"><?= esc_html($t['nav']['items'][4]['label'] ?? '') ?></p>

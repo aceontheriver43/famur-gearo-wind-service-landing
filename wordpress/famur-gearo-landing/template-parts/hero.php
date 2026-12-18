@@ -13,9 +13,8 @@
         <?php foreach ($t['hero']['chips'] as $x) : ?><li><?= esc_html($x) ?></li><?php endforeach; ?>
       </ul>
     </div>
-    <div class="famur-gearo-hero__stage" data-hero-stage data-ready="false">
+    <div class="famur-gearo-hero__stage">
       <div class="famur-gearo-hero__poster"><?php fg_part('poster', ['variant' => 'hero', 'label' => $t['hero']['sceneLabel']]); ?></div>
-      <div class="famur-gearo-hero__canvas" data-hero-canvas aria-hidden="true"></div>
       <p class="famur-gearo-hero__note"><?= esc_html($t['ui']['modelDisclaimer']) ?></p>
     </div>
   </div>

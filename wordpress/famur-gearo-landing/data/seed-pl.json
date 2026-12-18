@@ -26,9 +26,9 @@
   "source": "Źródło",
   "performed_by": "Realizuje",
   "demo_badge": "Wersja testowa",
-  "demo_notice": "Wersja testowa strony. Model 3D jest poglądowy i nie przedstawia konstrukcji FAMUR Gearo.",
-  "model_disclaimer": "Model 3D jest poglądowy: ilustruje układ turbiny, nie konstrukcję konkretnych urządzeń.",
-  "no_webgl": "Nie udało się uruchomić widoku 3D. Poniżej ten sam zakres usług w formie tekstu.",
+  "demo_notice": "Wersja testowa strony. Rysunki turbiny pochodzą z materiałów FAMUR (karta FGearo 4.8 126); treści i zdjęcia czekają na akceptację.",
+  "model_disclaimer": "Rysunki techniczne układu napędowego turbiny FGearo 4.8 126 z materiałów FAMUR. Odstępy między elementami i podpisy części są schematyczne.",
+  "no_webgl": "Nie udało się uruchomić animacji. Poniżej ten sam zakres usług w formie tekstu.",
   "reduced_motion": "Wyłączyliśmy animację zgodnie z ustawieniami systemu. Wybierz element układu, aby zobaczyć zakres usług.",
   "journey_progress": "Etap",
   "of": "z",
@@ -125,7 +125,7 @@
   "cta_primary": "Poproś o ofertę",
   "cta_secondary": "Wybierz swój problem",
   "scroll_hint": "Przewiń, aby zajrzeć do gondoli",
-  "scene_label": "Poglądowy model turbiny wiatrowej",
+  "scene_label": "Rysunek techniczny układu napędowego turbiny wiatrowej: wał główny z łożyskami i przekładnia",
   "chips": [
    {
     "text": "Remonty przekładni"
@@ -225,70 +225,95 @@
  "journey": {
   "id": "turbina",
   "title": "Wewnątrz turbiny wiatrowej",
-  "intro": "Przewijaj stronę, aby wejść do gondoli. Każdy etap pokazuje element układu napędowego i usługi, które wokół niego realizujemy.",
+  "intro": "Przewijaj stronę, aby wejść do gondoli turbiny FGearo 4.8 126. Każdy etap pokazuje element układu napędowego i usługi, które wokół niego realizujemy.",
   "legend_title": "Zakres usług",
   "hotspots_title": "Wybierz element turbiny",
-  "hotspots_hint": "Kliknij punkt na modelu albo wybierz element z listy.",
+  "hotspots_hint": "Kliknij punkt na rysunku albo wybierz element z listy.",
   "states": [
    {
     "row_key": "overview",
-    "title": "Turbina w całości",
-    "text": "Wieża, gondola, piasta i łopaty. Największa część naszych usług dotyczy układu napędowego w gondoli."
+    "title": "Turbina FGearo 4.8 126",
+    "text": "Turbina o mocy 4,8 MW, produkowana na licencji Enovation. Na tym rysunku pokazujemy ją w całości, bo większość naszych usług dotyczy zespołów w gondoli.",
+    "chips": [
+     {
+      "text": "4,8 MW"
+     },
+     {
+      "text": "wirnik Ø 126 m"
+     },
+     {
+      "text": "łopaty 61,6 m"
+     },
+     {
+      "text": "wieża 82–162 m"
+     }
+    ]
    },
    {
     "row_key": "nacelle",
     "title": "Gondola",
-    "text": "Tu pracuje układ napędowy: łożyska, wał główny, przekładnia, wał szybkoobrotowy i generator."
+    "text": "W gondoli pracuje układ napędowy: wał główny na łożyskach, przekładnia i generator. Przekładnia tej turbiny jest planetarno-walcowa, o przełożeniu ok. 1:126.",
+    "chips": []
    },
    {
     "row_key": "cutaway",
     "title": "Przekrój gondoli",
-    "text": "Zdejmujemy obudowę, żeby pokazać układ napędowy w kolejności przepływu momentu."
+    "text": "Zdejmujemy obudowę, żeby pokazać układ napędowy w kolejności przepływu momentu: od piasty przez wał główny do przekładni.",
+    "chips": []
    },
    {
     "row_key": "drivetrain",
     "title": "Układ napędowy",
-    "text": "Wał główny na łożyskach przenosi moment z piasty do przekładni. Za przekładnią pracuje wał HSS połączony z generatorem."
+    "text": "Wał główny na łożyskach przenosi moment z piasty do przekładni. Za przekładnią moment idzie wałem szybkoobrotowym (HSS) do generatora.",
+    "chips": []
    },
    {
-    "row_key": "gearbox",
-    "title": "Przekładnia główna",
-    "text": "Remontujemy ją w zakładzie w Katowicach i sprawdzamy na stanowisku prób. Produkujemy też własną przekładnię GearoX 2.0 do turbin do 2 MW."
-   },
-   {
-    "row_key": "gearbox-exploded",
-    "title": "Remont element po elemencie",
-    "text": "Demontaż, wizualna inspekcja, pomiary łożysk, uzębień i korpusu, badania materiałowe, raport techniczny. Dopiero potem wycena i zakres naprawy."
+    "row_key": "disassembly",
+    "title": "Rozdzielamy układ napędowy",
+    "text": "Wał główny i przekładnię oceniamy osobno: wizualna inspekcja, pomiary łożysk, uzębień i korpusu, badania materiałowe, raport techniczny. Dopiero potem wycena i zakres naprawy. Odstępy na rysunku są schematyczne.",
+    "chips": []
    },
    {
     "row_key": "main-shaft",
     "title": "Wał główny i łożyska",
-    "text": "Wał przenosi obciążenia z wirnika. Zużyte powierzchnie i gniazda łożysk można odtworzyć w zakładzie lub wymienić łożyska w gondoli."
+    "text": "Wał przenosi obciążenia z wirnika. Zużyte powierzchnie i gniazda łożysk można odtworzyć w zakładzie lub wymienić łożyska w gondoli.",
+    "chips": []
    },
    {
     "row_key": "main-shaft-exploded",
     "title": "Regeneracja wału",
-    "text": "Zrobotyzowane napawanie laserowe odtwarza zużyte powierzchnie wałów o średnicy do 2 500 mm i masie do 20 t, z niewielkim wpływem cieplnym na element."
+    "text": "Kołnierz wału łączy się z piastą śrubami. Po rozłączeniu zrobotyzowane napawanie laserowe odtwarza zużyte powierzchnie wałów o średnicy do 2 500 mm i masie do 20 t, z niewielkim wpływem cieplnym na element.",
+    "chips": []
+   },
+   {
+    "row_key": "gearbox",
+    "title": "Przekładnia główna",
+    "text": "Remontujemy przekładnie w zakładzie w Katowicach i sprawdzamy je na stanowisku prób pod obciążeniem. Rysunek przedstawia przekładnię turbiny FGearo 4.8 126.",
+    "chips": []
+   },
+   {
+    "row_key": "gearbox-service",
+    "title": "Co widać na przekładni",
+    "text": "Stopień planetarny od strony wirnika, układ smarowania z pompą i przewodami oraz wał wyjściowy w stronę generatora. Zakres remontu ustalamy po inspekcji i pomiarach.",
+    "chips": []
    },
    {
     "row_key": "service-view",
-    "title": "Naprawy w gondoli",
-    "text": "Wymiana łożysk, wału HSS i osiowanie układu napędowego prowadzimy bezpośrednio w turbinie, bez demontażu przekładni."
+    "title": "Z powrotem w całość",
+    "text": "Zregenerowane lub nowe elementy wracają do układu. Łożyska i wał HSS można wymienić w gondoli, a układ osiować bez demontażu przekładni.",
+    "chips": []
    },
    {
     "row_key": "other-areas",
     "title": "Łopaty, wieża i monitoring",
-    "text": "Zespoły w dostępie linowym inspekcjonują łopaty i wieżę. System CMS śledzi drgania, temperaturę, smarowanie i zanieczyszczenia."
-   },
-   {
-    "row_key": "reassembly",
-    "title": "Z powrotem w całość",
-    "text": "Zregenerowane lub nowe elementy wracają do układu. Przekładnie przed zwrotem do klienta przechodzą próby pod obciążeniem."
+    "text": "Zespoły w dostępie linowym inspekcjonują łopaty i wieżę. System CMS śledzi drgania, temperaturę, smarowanie i zanieczyszczenia.",
+    "chips": []
    },
    {
     "row_key": "final",
     "title": "Opisz swoją turbinę",
-    "text": "Podaj producenta, model i objawy. Odpowiemy, jaki zakres prac ma sens i od czego zacząć."
+    "text": "Podaj producenta, model i objawy. Odpowiemy, jaki zakres prac ma sens i od czego zacząć.",
+    "chips": []
    }
   ],
   "hotspots": [
@@ -341,7 +366,12 @@
     "text": "Drgania, temperatura, smarowanie i zanieczyszczenia oleju, analiza danych i rekomendacje serwisowe."
    }
   ],
-  "hotspot_cta": "Zapytaj o ten element"
+  "hotspot_cta": "Zapytaj o ten element",
+  "callouts": {
+   "planetary": "Stopień planetarny",
+   "lube": "Układ smarowania",
+   "output": "Wał wyjściowy (HSS)"
+  }
  },
  "stories": [
   {

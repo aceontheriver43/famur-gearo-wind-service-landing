@@ -1,68 +1,49 @@
-// Moduł 3D ładowany leniwie. Cała treść strony działa bez niego (tryb statyczny).
-// Tryb 3D włączamy tylko, gdy: JS działa, WebGL jest dostępny (bez renderowania programowego), użytkownik nie ogranicza ruchu i nie oszczędza danych.
+// Podróż przez turbinę: rysunki techniczne (SVG) animowane przewijaniem. Moduł ładowany leniwie; cała treść strony działa bez niego (tryb statyczny).
+// Tryb przewijany włączamy tylko, gdy: JS działa, użytkownik nie ogranicza ruchu i nie oszczędza danych, a sprzęt nie jest bardzo słaby.
 import { track } from './analytics';
 import { selectExplore } from './explore';
-import type { TurbineScene } from './scene/scene';
+import type { SvgScene } from './scene/svg-scene';
 
 type Net = { saveData?: boolean };
 const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const saveData = () => Boolean(((navigator as unknown as { connection?: Net }).connection || {}).saveData);
+const weakDevice = () => {
+  const n = navigator as Navigator & { deviceMemory?: number };
+  return (typeof n.hardwareConcurrency === 'number' && n.hardwareConcurrency < 2) || (typeof n.deviceMemory === 'number' && n.deviceMemory < 1);
+};
 
 export async function initJourney(root: HTMLElement) {
-  if (prefersReduced() || saveData()) return; // zostaje wersja statyczna: plakat SVG i lista etapów
-  const sceneMod = await import('./scene/scene');
-  if (!sceneMod.webglAvailable()) return;
-
-  const hero = root.querySelector<HTMLElement>('[data-hero-stage]');
-  if (hero) initHero(hero, sceneMod).catch((e) => console.warn('[famur-gearo] hero 3D', e));
-
+  if (prefersReduced() || saveData() || weakDevice()) return; // zostaje wersja statyczna: rysunek i lista etapów
   const journey = root.querySelector<HTMLElement>('[data-journey]');
-  if (journey) {
-    const start = () => initJourneyScroll(root, journey, sceneMod).catch((e) => { console.warn('[famur-gearo] podróż 3D', e); journey.dataset.mode = 'static'; });
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver((entries) => { if (entries.some((x) => x.isIntersecting)) { io.disconnect(); start(); } }, { rootMargin: '150% 0px' });
-      io.observe(journey);
-    } else start();
-  }
-}
-
-async function initHero(stage: HTMLElement, mod: typeof import('./scene/scene')) {
-  const holder = stage.querySelector<HTMLElement>('[data-hero-canvas]');
-  if (!holder) return;
-  const scene = new mod.TurbineScene(holder, 'hero');
-  scene.onLost = () => { stage.dataset.ready = 'false'; scene.dispose(); };
-  scene.draw();
-  stage.dataset.ready = 'true';
+  if (!journey) return;
+  const start = () => initJourneyScroll(root, journey).catch((e) => { console.warn('[famur-gearo] podróż przez turbinę', e); journey.dataset.mode = 'static'; });
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver((e) => { if (e[0].isIntersecting) scene.startIdle(); else scene.stopIdle(); }, { threshold: 0.05 }).observe(stage);
-  } else scene.startIdle();
-  (window as unknown as Record<string, unknown>).__fgHero = scene;
+    const io = new IntersectionObserver((entries) => { if (entries.some((x) => x.isIntersecting)) { io.disconnect(); start(); } }, { rootMargin: '150% 0px' });
+    io.observe(journey);
+  } else start();
 }
 
-async function initJourneyScroll(root: HTMLElement, journey: HTMLElement, mod: typeof import('./scene/scene')) {
+async function initJourneyScroll(root: HTMLElement, journey: HTMLElement) {
   const stage = journey.querySelector<HTMLElement>('[data-journey-stage]')!;
   const track$ = journey.querySelector<HTMLElement>('[data-journey-track]')!;
   const holder = journey.querySelector<HTMLElement>('[data-journey-canvas]')!;
   const steps = Array.from(journey.querySelectorAll<HTMLElement>('[data-step]'));
   const dots = Array.from(journey.querySelectorAll<HTMLButtonElement>('[data-go]'));
   const hotspots = Array.from(journey.querySelectorAll<HTMLButtonElement>('[data-hotspot]'));
+  const callouts = Array.from(journey.querySelectorAll<HTMLElement>('[data-callout]'));
   const total = steps.length;
 
-  const [{ gsap }, { ScrollTrigger }] = await Promise.all([import('gsap'), import('gsap/ScrollTrigger')]);
+  const src = journey.dataset.artSrc;
+  if (!src) throw new Error('brak adresu rysunku (data-art-src)');
+  const [{ gsap }, { ScrollTrigger }, { SvgScene }] = await Promise.all([import('gsap'), import('gsap/ScrollTrigger'), import('./scene/svg-scene')]);
   gsap.registerPlugin(ScrollTrigger);
 
+  // Rysunek ładujemy przed przełączeniem układu, więc przy błędzie strona zostaje w trybie statycznym bez skoku przewijania.
+  const scene: SvgScene = await SvgScene.load(holder, src);
   // Przełączenie układu na tryb przewijany. Gdy wysokość sekcji się zmienia nad aktualnym widokiem, kompensujemy przewinięcie (Safari nie ma scroll anchoring).
   const before = journey.getBoundingClientRect();
-  journey.dataset.mode = '3d';
-  holder.style.visibility = 'hidden';
-  let scene: TurbineScene;
-  try {
-    scene = new mod.TurbineScene(holder, 'journey');
-  } catch (e) {
-    journey.dataset.mode = 'static';
-    throw e;
-  }
-  holder.style.visibility = '';
+  journey.dataset.mode = 'scroll';
+  scene.resize();
   const after = journey.getBoundingClientRect();
   if (before.bottom < 0 && !('overflowAnchor' in document.documentElement.style)) window.scrollBy(0, after.height - before.height);
 
@@ -113,7 +94,7 @@ async function initJourneyScroll(root: HTMLElement, journey: HTMLElement, mod: t
     const id = hs.dataset.hotspot!;
     if (popFor === id) { closePop(); return; }
     openPop(id);
-    track('turbine_hotspot_click', { component: id, origin: '3d' });
+    track('turbine_hotspot_click', { component: id, origin: 'journey' });
     if (id === 'gearbox') track('gearbox_interaction', { action: 'hotspot' });
     if (id === 'main-shaft' || id === 'main-bearing') track('main_shaft_interaction', { action: 'hotspot' });
   }));
@@ -126,7 +107,7 @@ async function initJourneyScroll(root: HTMLElement, journey: HTMLElement, mod: t
     setActiveStep(i);
     closePop();
     const id = steps[i]?.dataset.step;
-    if (id === 'gearbox-exploded') once('gb', () => track('gearbox_interaction', { action: 'exploded_view' }));
+    if (id === 'gearbox-service') once('gb', () => track('gearbox_interaction', { action: 'exploded_view' }));
     if (id === 'main-shaft-exploded') once('sh', () => track('main_shaft_interaction', { action: 'exploded_view' }));
     if (i === total - 1) once('done', () => track('animation_complete', { steps: total }));
   };
@@ -146,6 +127,19 @@ async function initJourneyScroll(root: HTMLElement, journey: HTMLElement, mod: t
       }
     }
   };
+  const frameCallouts = (s: SvgScene) => {
+    for (const el of callouts) {
+      const id = el.dataset.callout!;
+      const pr = s.project(id);
+      const show = s.calloutShown(id) && pr.visible;
+      el.style.transform = `translate(${pr.x.toFixed(1)}px, ${pr.y.toFixed(1)}px)`;
+      el.dataset.visible = show ? 'true' : 'false';
+      const w = (el.parentElement?.clientWidth || window.innerWidth);
+      el.dataset.side = pr.x > w * 0.58 ? 'left' : 'right';
+    }
+  };
+  const frameHotspots = scene.onFrame;
+  scene.onFrame = (s) => { frameHotspots?.(s); frameCallouts(s); };
   hotspots.forEach((hs) => { hs.dataset.hidden = 'true'; hs.setAttribute('tabindex', '-1'); hs.setAttribute('aria-hidden', 'true'); });
 
   // ScrollTrigger: pozycja przewijania → postęp sceny (stage jest sticky; natywne przewijanie nie jest blokowane)
@@ -167,7 +161,7 @@ async function initJourneyScroll(root: HTMLElement, journey: HTMLElement, mod: t
     window.scrollTo({ top: y, behavior: 'smooth' });
   }));
 
-  // Utrata kontekstu WebGL lub zmiana preferencji ruchu: wracamy do wersji statycznej
+  // Zmiana preferencji ruchu w trakcie: wracamy do wersji statycznej
   const fallback = () => {
     st.kill(); root.classList.remove('famur-gearo-in-journey'); closePop(); scene.dispose();
     journey.dataset.mode = 'static';

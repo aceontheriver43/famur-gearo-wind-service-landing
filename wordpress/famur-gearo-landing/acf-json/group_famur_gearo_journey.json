@@ -210,6 +210,46 @@
               "maxlength": "",
               "rows": 3,
               "new_lines": ""
+            },
+            {
+              "key": "field_fg_40b4eeb041de",
+              "label": "Etykiety",
+              "name": "chips",
+              "instructions": "Ścieżka w treści: journey.states.chips",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "repeater",
+              "layout": "table",
+              "min": 0,
+              "max": 0,
+              "button_label": "Dodaj pozycję",
+              "collapsed": "",
+              "sub_fields": [
+                {
+                  "key": "field_fg_95ab61ba18c6",
+                  "label": "Tekst",
+                  "name": "text",
+                  "instructions": "Ścieżka w treści: journey.states.chips",
+                  "required": 0,
+                  "conditional_logic": 0,
+                  "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                  },
+                  "type": "text",
+                  "default_value": "",
+                  "placeholder": "",
+                  "prepend": "",
+                  "append": "",
+                  "maxlength": ""
+                }
+              ]
             }
           ]
         },
@@ -330,6 +370,80 @@
           "prepend": "",
           "append": "",
           "maxlength": ""
+        },
+        {
+          "key": "field_fg_7da8b204f86a",
+          "label": "Callouts",
+          "name": "callouts",
+          "instructions": "Ścieżka w treści: journey.callouts",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "group",
+          "layout": "block",
+          "sub_fields": [
+            {
+              "key": "field_fg_be3fd4d75297",
+              "label": "Planetary",
+              "name": "planetary",
+              "instructions": "Ścieżka w treści: journey.callouts.planetary",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_d65d7bad2c89",
+              "label": "Lube",
+              "name": "lube",
+              "instructions": "Ścieżka w treści: journey.callouts.lube",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_1258c0c66ebc",
+              "label": "Output",
+              "name": "output",
+              "instructions": "Ścieżka w treści: journey.callouts.output",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
         }
       ]
     }

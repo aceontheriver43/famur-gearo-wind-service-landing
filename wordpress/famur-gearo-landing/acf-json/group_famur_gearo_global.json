@@ -492,7 +492,7 @@
           "maxlength": ""
         },
         {
-          "key": "field_fg_1169cc1eaa78",
+          "key": "field_fg_e3d7cb6c09aa",
           "label": "Demo Notice",
           "name": "demo_notice",
           "instructions": "Ścieżka w treści: ui.demoNotice",
@@ -503,15 +503,17 @@
             "class": "",
             "id": ""
           },
-          "type": "text",
+          "type": "textarea",
           "default_value": "",
           "placeholder": "",
           "prepend": "",
           "append": "",
-          "maxlength": ""
+          "maxlength": "",
+          "rows": 3,
+          "new_lines": ""
         },
         {
-          "key": "field_fg_411573c05bf4",
+          "key": "field_fg_852120aef73c",
           "label": "Model Disclaimer",
           "name": "model_disclaimer",
           "instructions": "Ścieżka w treści: ui.modelDisclaimer",
@@ -522,12 +524,14 @@
             "class": "",
             "id": ""
           },
-          "type": "text",
+          "type": "textarea",
           "default_value": "",
           "placeholder": "",
           "prepend": "",
           "append": "",
-          "maxlength": ""
+          "maxlength": "",
+          "rows": 3,
+          "new_lines": ""
         },
         {
           "key": "field_fg_605c9cd4113f",

@@ -26,9 +26,9 @@
     "source": "Source",
     "performedBy": "Delivered by",
     "demoBadge": "Test version",
-    "demoNotice": "Test version of the page. The 3D model is illustrative and does not depict FAMUR Gearo designs.",
-    "modelDisclaimer": "The 3D model is illustrative: it shows the turbine layout, not the design of specific equipment.",
-    "noWebgl": "The 3D view could not be started. The same scope of services is shown below as text.",
+    "demoNotice": "Test version of the page. The turbine drawings come from FAMUR materials (FGearo 4.8 126 data sheet); copy and photos are awaiting approval.",
+    "modelDisclaimer": "Technical drawings of the FGearo 4.8 126 turbine drivetrain from FAMUR materials. Spacing between elements and part labels are schematic.",
+    "noWebgl": "The animation could not be started. The same scope of services is shown below as text.",
     "reducedMotion": "Animation is off, following your system settings. Select a turbine element to see the service scope.",
     "journeyProgress": "Step",
     "of": "of",
@@ -89,7 +89,7 @@
     "ctaPrimary": "Request a quote",
     "ctaSecondary": "Choose your problem",
     "scrollHint": "Scroll to look inside the nacelle",
-    "sceneLabel": "Illustrative wind turbine model",
+    "sceneLabel": "Technical drawing of a wind turbine drivetrain: main shaft with bearings and gearbox",
     "chips": [
       "Gearbox overhaul",
       "Main shafts",
@@ -173,58 +173,75 @@
   "journey": {
     "id": "turbine",
     "title": "Inside the wind turbine",
-    "intro": "Scroll to enter the nacelle. Each step shows a drivetrain element and the services we deliver around it.",
+    "intro": "Scroll to enter the nacelle of the FGearo 4.8 126 turbine. Each step shows a drivetrain element and the services we deliver around it.",
     "legendTitle": "Service scope",
     "hotspotsTitle": "Select a turbine element",
-    "hotspotsHint": "Click a point on the model or choose an element from the list.",
+    "hotspotsHint": "Click a point on the drawing or choose an element from the list.",
     "states": {
       "overview": {
-        "title": "The complete turbine",
-        "text": "Tower, nacelle, hub and blades. Most of our services concern the drivetrain inside the nacelle."
+        "title": "The FGearo 4.8 126 turbine",
+        "text": "A 4.8 MW turbine built under licence from Enovation. We show the whole machine here because most of our services concern the components inside the nacelle.",
+        "chips": [
+          "4.8 MW",
+          "Ø 126 m rotor",
+          "61.6 m blades",
+          "82–162 m hub height"
+        ]
       },
       "nacelle": {
         "title": "The nacelle",
-        "text": "The drivetrain works here: bearings, main shaft, gearbox, high-speed shaft and generator."
+        "text": "The drivetrain works inside the nacelle: the main shaft on its bearings, the gearbox and the generator. This turbine's gearbox is planetary/spur, with a ratio of about 1:126.",
+        "chips": []
       },
       "cutaway": {
         "title": "Nacelle cutaway",
-        "text": "We remove the cover to show the drivetrain in the order of torque flow."
+        "text": "We remove the cover to show the drivetrain in the order of torque flow: from the hub through the main shaft to the gearbox.",
+        "chips": []
       },
       "drivetrain": {
         "title": "The drivetrain",
-        "text": "The main shaft, running on bearings, carries torque from the hub to the gearbox. Behind the gearbox, the HSS connects to the generator."
+        "text": "The main shaft, running on bearings, carries torque from the hub to the gearbox. Behind the gearbox, the high-speed shaft (HSS) takes it to the generator.",
+        "chips": []
       },
-      "gearbox": {
-        "title": "Main gearbox",
-        "text": "We overhaul it in our Katowice workshop and test it on the test stand. We also build our own GearoX 2.0 gearbox for turbines up to 2 MW."
-      },
-      "gearbox-exploded": {
-        "title": "Overhaul, element by element",
-        "text": "Disassembly, visual inspection, measurement of bearings, gearing and housing, material tests and a technical report. Only then comes the quote and repair scope."
+      "disassembly": {
+        "title": "Separating the drivetrain",
+        "text": "We assess the main shaft and the gearbox separately: visual inspection, measurement of bearings, gearing and housing, material tests and a technical report. Only then comes the quote and repair scope. Spacing in the drawing is schematic.",
+        "chips": []
       },
       "main-shaft": {
         "title": "Main shaft and bearings",
-        "text": "The shaft carries rotor loads. Worn surfaces and bearing seats can be restored in the workshop, or bearings can be replaced in the nacelle."
+        "text": "The shaft carries rotor loads. Worn surfaces and bearing seats can be restored in the workshop, or bearings can be replaced in the nacelle.",
+        "chips": []
       },
       "main-shaft-exploded": {
         "title": "Shaft refurbishment",
-        "text": "Robotised laser cladding restores worn surfaces on shafts up to Ø2,500 mm and 20 t, with low thermal impact on the component."
+        "text": "The shaft flange is bolted to the hub. Once it is separated, robotised laser cladding restores worn surfaces on shafts up to Ø2,500 mm and 20 t, with low thermal impact on the component.",
+        "chips": []
+      },
+      "gearbox": {
+        "title": "Main gearbox",
+        "text": "We overhaul gearboxes in our Katowice workshop and load-test them on the test stand. The drawing shows the gearbox of the FGearo 4.8 126 turbine.",
+        "chips": []
+      },
+      "gearbox-service": {
+        "title": "What the gearbox shows from outside",
+        "text": "The planetary stage on the rotor side, the lubrication unit with pump and lines, and the output shaft towards the generator. We set the overhaul scope after inspection and measurements.",
+        "chips": []
       },
       "service-view": {
-        "title": "Repairs inside the nacelle",
-        "text": "Bearing and HSS replacement and drivetrain alignment are carried out directly in the turbine, without removing the gearbox."
+        "title": "Back together",
+        "text": "Refurbished or new elements return to the drivetrain. Bearings and the HSS can be replaced in the nacelle, and the drivetrain aligned, without removing the gearbox.",
+        "chips": []
       },
       "other-areas": {
         "title": "Blades, tower and monitoring",
-        "text": "Rope access teams inspect blades and the tower. CMS tracks vibration, temperature, lubrication and contamination."
-      },
-      "reassembly": {
-        "title": "Back together",
-        "text": "Refurbished or new elements return to the drivetrain. Gearboxes go through load testing before they are returned to the customer."
+        "text": "Rope access teams inspect blades and the tower. CMS tracks vibration, temperature, lubrication and contamination.",
+        "chips": []
       },
       "final": {
         "title": "Describe your turbine",
-        "text": "Give us the manufacturer, model and symptoms. We will tell you what scope makes sense and where to start."
+        "text": "Give us the manufacturer, model and symptoms. We will tell you what scope makes sense and where to start.",
+        "chips": []
       }
     },
     "hotspots": {
@@ -269,7 +286,12 @@
         "text": "Vibration, temperature, lubrication and oil contamination, with data analysis and service recommendations."
       }
     },
-    "hotspotCta": "Ask about this element"
+    "hotspotCta": "Ask about this element",
+    "callouts": {
+      "planetary": "Planetary stage",
+      "lube": "Lubrication unit",
+      "output": "Output shaft (HSS)"
+    }
   },
   "stories": {
     "gearbox": {

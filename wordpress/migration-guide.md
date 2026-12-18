@@ -13,7 +13,7 @@ Pakiet jest w katalogu `wordpress/`. **Nie był uruchamiany na prawdziwej instal
 | Pola ACF | `acf-json/group_famur_gearo_*.json` (13 grup, 247 pól) | Ładowane z pliku (Local JSON), przypisane do szablonu strony |
 | Dane niezależne od języka | `data/structure.json`, `data/section-ids.json`, `data/assets.json` | Identyfikatory, powiązania problem → usługa, hotspoty, platformy turbin, metadane realizacji |
 | Treści startowe | `data/seed-pl.json`, `data/seed-en.json` | Teksty z prototypu w formacie pól ACF (import jednym poleceniem) |
-| Skompilowane zasoby | `assets/dist/` (powstają w `npm run build:wp`) | `famur-gearo-landing.js/.css`, fragmenty `chunks/` (scena 3D, GSAP), czcionki |
+| Skompilowane zasoby | `assets/dist/` (powstają w `npm run build:wp`) | `famur-gearo-landing.js/.css`, fragmenty `chunks/` (animacja SVG, GSAP), rysunki `assets/art/`, czcionki |
 | Zdjęcia | `assets/img/` (powstają w `npm run build:wp`) | Część zatwierdzona, część nie – patrz sekcja 8 |
 | Szablon formularza | `wordpress/cf7-form-template.txt` | Pola i treść e-maila dla Contact Form 7 |
 | Generator | `wordpress/tools/generate.mjs` | Z `src/i18n/*/landing.json` i `src/data/*` tworzy pola ACF, schemat, dane i ikony |
@@ -114,7 +114,7 @@ Przed publicznym wdrożeniem:
 - **JSON-LD:** Organization, Service, FAQPage. Adres w Organization jest wpisany w kodzie (`inc/head.php`) i wymaga potwierdzenia przez FAMUR (kontakt i adres).
 - **Mapa strony i robots:** zarządzane przez WordPress lub wtyczkę SEO; wersja testowa ma `noindex`, który **nie jest zabezpieczeniem dostępu**.
 - **Izolacja od motywu:** na tej stronie wyłączane są style i skrypty motywu i innych wtyczek (ich selektory elementów psułyby reset w `#famur-gearo-landing`). Wyłączysz to filtrem `famur_gearo_isolate_assets` (`false`). Zasoby ładują się wyłącznie na stronach z tym szablonem, a skrypt wejściowy dostaje `type="module"`.
-- **Cache i optymalizatory:** wyklucz skrypty modułowe z łączenia i opóźniania (WP Rocket, Autoptimize, LiteSpeed itp.), bo scena 3D ładuje się dynamicznie z `assets/dist/chunks/`.
+- **Cache i optymalizatory:** wyklucz skrypty modułowe z łączenia i opóźniania (WP Rocket, Autoptimize, LiteSpeed itp.), bo animacja ładuje się dynamicznie z `assets/dist/chunks/`.
 - **Czcionki:** Plus Jakarta Sans jest hostowana lokalnie (`assets/dist/fonts/`), bez połączeń z Google Fonts.
 
 ## 10. Lista kontrolna przejścia na produkcję

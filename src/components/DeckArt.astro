@@ -1,0 +1,7 @@
+---
+// Dekoracyjny rysunek liniowy w tle ciemnych sekcji (styl okładki prezentacji). Ten sam plik co plakat w hero, więc nie dokłada pobrań.
+import { url } from '@/lib/content';
+interface Props { pos?: 'right' | 'left' | 'bottom' }
+const { pos = 'right' } = Astro.props;
+---
+<img class={`famur-gearo-deckart famur-gearo-deckart--${pos}`} src={url('assets/art/fgearo-4-8-126-drivetrain.svg')} alt="" aria-hidden="true" width="2988" height="2439" loading="lazy" decoding="async" />

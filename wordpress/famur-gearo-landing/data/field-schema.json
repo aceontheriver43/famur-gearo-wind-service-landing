@@ -124,12 +124,12 @@
    {
     "key": "demoNotice",
     "name": "demo_notice",
-    "type": "text"
+    "type": "textarea"
    },
    {
     "key": "modelDisclaimer",
     "name": "model_disclaimer",
-    "type": "text"
+    "type": "textarea"
    },
    {
     "key": "noWebgl",
@@ -416,6 +416,16 @@
       "key": "text",
       "name": "text",
       "type": "textarea"
+     },
+     {
+      "key": "chips",
+      "name": "chips",
+      "type": "list",
+      "field": {
+       "key": "text",
+       "name": "text",
+       "type": "text"
+      }
      }
     ]
    },
@@ -445,6 +455,28 @@
     "key": "hotspotCta",
     "name": "hotspot_cta",
     "type": "text"
+   },
+   {
+    "key": "callouts",
+    "name": "callouts",
+    "type": "group",
+    "fields": [
+     {
+      "key": "planetary",
+      "name": "planetary",
+      "type": "text"
+     },
+     {
+      "key": "lube",
+      "name": "lube",
+      "type": "text"
+     },
+     {
+      "key": "output",
+      "name": "output",
+      "type": "text"
+     }
+    ]
    }
   ]
  },

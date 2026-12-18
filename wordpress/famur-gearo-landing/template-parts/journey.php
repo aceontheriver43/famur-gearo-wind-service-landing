@@ -3,13 +3,13 @@ defined('ABSPATH') || exit;
 $t = $c['t']; $j = $t['journey']; $contact = esc_attr($t['contact']['id']);
 // Do której sekcji prowadzi link w danym etapie podróży
 $stepTarget = [
-    'gearbox' => $t['stories']['gearbox']['id'] ?? '', 'gearbox-exploded' => $t['stories']['gearbox']['id'] ?? '',
+    'gearbox' => $t['stories']['gearbox']['id'] ?? '', 'gearbox-service' => $t['stories']['gearbox']['id'] ?? '', 'disassembly' => $t['stories']['gearbox']['id'] ?? '',
     'main-shaft' => $t['stories']['shaft']['id'] ?? '', 'main-shaft-exploded' => $t['stories']['shaft']['id'] ?? '',
     'service-view' => $t['stories']['uptower']['id'] ?? '', 'other-areas' => $t['stories']['blades']['id'] ?? '',
 ];
 $total = count($c['states']);
 ?>
-<section class="famur-gearo-journey" id="<?= esc_attr($j['id']) ?>" aria-labelledby="fg-journey-title" data-journey data-mode="static" style="--fg-steps:<?= (int) $total ?>">
+<section class="famur-gearo-journey" id="<?= esc_attr($j['id']) ?>" aria-labelledby="fg-journey-title" data-journey data-mode="static" data-art-src="<?= esc_url(FAMUR_GEARO_URL . 'assets/art/fgearo-4-8-126.svg') ?>" style="--fg-steps:<?= (int) $total ?>">
   <div class="famur-gearo-container famur-gearo-journey__head">
     <p class="famur-gearo-eyebrow">FAMUR Gearo</p>
     <h2 class="famur-gearo-h2" id="fg-journey-title"><?= esc_html($j['title']) ?></h2>
@@ -21,6 +21,11 @@ $total = count($c['states']);
     <div class="famur-gearo-journey__stage" data-journey-stage>
       <div class="famur-gearo-journey__poster"><?php fg_part('poster', ['variant' => 'journey', 'label' => $j['title']]); ?></div>
       <div class="famur-gearo-journey__canvas" data-journey-canvas aria-hidden="true"></div>
+      <div class="famur-gearo-journey__callouts" aria-hidden="true">
+        <?php foreach (['planetary', 'lube', 'output'] as $cid) : ?>
+          <span class="famur-gearo-callout" data-callout="<?= esc_attr($cid) ?>" data-visible="false"><span><?= esc_html($j['callouts'][$cid] ?? '') ?></span></span>
+        <?php endforeach; ?>
+      </div>
       <div class="famur-gearo-journey__hotspots" data-journey-hotspots>
         <?php foreach ($c['hotspots'] as $h) : ?>
           <button type="button" class="famur-gearo-hotspot" data-hotspot="<?= esc_attr($h['id']) ?>" data-hidden="true" aria-pressed="false" aria-label="<?= esc_attr($h['label'] ?? '') ?>"><span><?= esc_html($h['label'] ?? '') ?></span></button>
@@ -34,6 +39,7 @@ $total = count($c['states']);
                 <p class="famur-gearo-journey__count"><span class="famur-gearo-sr-only"><?= esc_html($t['ui']['journeyProgress']) ?> </span><?= esc_html(sprintf('%02d / %02d', $i + 1, $total)) ?></p>
                 <h3><?= esc_html($s['title'] ?? '') ?></h3>
                 <p><?= esc_html($s['text'] ?? '') ?></p>
+                <?php if (!empty($s['chips'])) : ?><ul class="famur-gearo-journey__chips"><?php foreach ($s['chips'] as $x) : ?><li><?= esc_html($x) ?></li><?php endforeach; ?></ul><?php endif; ?>
                 <?php if (!empty($stepTarget[$s['id']])) : ?>
                   <a class="famur-gearo-btn famur-gearo-btn--text" href="#<?= esc_attr($stepTarget[$s['id']]) ?>" data-track="service_selected" data-track-origin="journey" data-track-step="<?= esc_attr($s['id']) ?>"><?= esc_html($t['ui']['readMore']) ?></a>
                 <?php endif; ?>

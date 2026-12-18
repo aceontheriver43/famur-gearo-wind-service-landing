@@ -28,11 +28,10 @@ if (root) {
   initFaq(root);
   initExplore(root);
   initReveal(root);
-  // Podróż przez turbinę (3D) ładowana osobno i leniwie: nie blokuje treści ani przewijania.
+  // Podróż przez turbinę (rysunki SVG animowane przewijaniem) ładowana osobno i leniwie: nie blokuje treści ani przewijania.
   const journey = root.querySelector('[data-journey]');
-  const hero = root.querySelector('[data-hero-stage]');
-  if (journey || hero) {
-    const load = () => import('./journey').then((m) => m.initJourney(root)).catch((err) => console.warn('[famur-gearo] 3D niedostępne', err));
+  if (journey) {
+    const load = () => import('./journey').then((m) => m.initJourney(root)).catch((err) => console.warn('[famur-gearo] animacja niedostępna', err));
     const idle = (window as any).requestIdleCallback as undefined | ((cb: () => void, o?: { timeout: number }) => void);
     if (idle) idle(load, { timeout: 2500 }); else window.setTimeout(load, 1200);
   }

@@ -1,5 +1,6 @@
 ---
 import type { Content } from '@/lib/content';
+import { url } from '@/lib/content';
 import TurbinePoster from './TurbinePoster.astro';
 interface Props { c: Content }
 const { c } = Astro.props;
@@ -8,7 +9,8 @@ const j = t.journey;
 // Do której sekcji prowadzi link w danym etapie podróży
 const stepTarget: Record<string, string> = {
   gearbox: t.stories.gearbox.id,
-  'gearbox-exploded': t.stories.gearbox.id,
+  'gearbox-service': t.stories.gearbox.id,
+  disassembly: t.stories.gearbox.id,
   'main-shaft': t.stories.shaft.id,
   'main-shaft-exploded': t.stories.shaft.id,
   'service-view': t.stories.uptower.id,
@@ -16,7 +18,7 @@ const stepTarget: Record<string, string> = {
 };
 const total = c.states.length;
 ---
-<section class="famur-gearo-journey" id={j.id} aria-labelledby="fg-journey-title" data-journey data-mode="static" style={`--fg-steps:${total}`}>
+<section class="famur-gearo-journey" id={j.id} aria-labelledby="fg-journey-title" data-journey data-mode="static" data-art-src={url('assets/art/fgearo-4-8-126.svg')} style={`--fg-steps:${total}`}>
   <div class="famur-gearo-container famur-gearo-journey__head">
     <p class="famur-gearo-eyebrow">FAMUR Gearo</p>
     <h2 class="famur-gearo-h2" id="fg-journey-title">{j.title}</h2>
@@ -28,6 +30,11 @@ const total = c.states.length;
     <div class="famur-gearo-journey__stage" data-journey-stage>
       <div class="famur-gearo-journey__poster"><TurbinePoster variant="journey" label={j.title} /></div>
       <div class="famur-gearo-journey__canvas" data-journey-canvas aria-hidden="true"></div>
+      <div class="famur-gearo-journey__callouts" aria-hidden="true">
+        {['planetary', 'lube', 'output'].map((id) => (
+          <span class="famur-gearo-callout" data-callout={id} data-visible="false"><span>{j.callouts[id]}</span></span>
+        ))}
+      </div>
       <div class="famur-gearo-journey__hotspots" data-journey-hotspots>
         {c.hotspots.map((h: any) => (
           <button type="button" class="famur-gearo-hotspot" data-hotspot={h.id} data-hidden="true" aria-pressed="false" aria-label={h.label}><span>{h.label}</span></button>
@@ -41,6 +48,7 @@ const total = c.states.length;
                 <p class="famur-gearo-journey__count"><span class="famur-gearo-sr-only">{t.ui.journeyProgress} </span>{String(i + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}</p>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
+                {s.chips && s.chips.length > 0 && <ul class="famur-gearo-journey__chips">{s.chips.map((x: string) => <li>{x}</li>)}</ul>}
                 {stepTarget[s.id] && <a class="famur-gearo-btn famur-gearo-btn--text" href={`#${stepTarget[s.id]}`} data-track="service_selected" data-track-origin="journey" data-track-step={s.id}>{t.ui.readMore}</a>}
                 {s.id === 'final' && <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="journey" data-prefill-context="journey:final" data-track="request_quote_click" data-track-location="journey">{t.ui.requestQuote}</a>}
               </li>

@@ -2,6 +2,7 @@
 import type { Content } from '@/lib/content';
 import { config } from '@/lib/content';
 import Icon from './Icon.astro';
+import DeckArt from './DeckArt.astro';
 interface Props { c: Content }
 const { c } = Astro.props;
 const { t, s } = c;
@@ -14,6 +15,7 @@ const statusOpts = opt(s.formStatusOptions, k.statusOptions);
 const demo = config.formMode === 'demo';
 ---
 <section class="famur-gearo-section famur-gearo-contact" id={k.id} aria-labelledby="fg-contact-title" data-contact>
+  <DeckArt pos="bottom" />
   <div class="famur-gearo-container">
     <div class="famur-gearo-head" data-reveal>
       <p class="famur-gearo-eyebrow">{t.nav.items[4].label}</p>

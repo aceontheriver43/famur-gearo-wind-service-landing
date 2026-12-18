@@ -41,3 +41,4 @@ public/assets/og/famur-gearo-landing-og.jpg
 
 # Zasoby wygenerowane (npm run build:wp). Zawierają zdjęcia kopiowane z public/assets; wtyczka do wdrożenia powstaje po zatwierdzeniu materiałów.
 wordpress/famur-gearo-landing/assets/
+__pycache__/
