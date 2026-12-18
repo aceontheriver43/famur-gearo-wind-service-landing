@@ -1,0 +1,1305 @@
+{
+ "meta": {
+  "key": "meta",
+  "name": "meta",
+  "type": "group",
+  "fields": [
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "description",
+    "name": "description",
+    "type": "textarea"
+   },
+   {
+    "key": "ogTitle",
+    "name": "og_title",
+    "type": "text"
+   },
+   {
+    "key": "ogDescription",
+    "name": "og_description",
+    "type": "text"
+   },
+   {
+    "key": "ogImageAlt",
+    "name": "og_image_alt",
+    "type": "text"
+   }
+  ]
+ },
+ "ui": {
+  "key": "ui",
+  "name": "ui",
+  "type": "group",
+  "fields": [
+   {
+    "key": "skipToContent",
+    "name": "skip_to_content",
+    "type": "text"
+   },
+   {
+    "key": "skipJourney",
+    "name": "skip_journey",
+    "type": "text"
+   },
+   {
+    "key": "requestQuote",
+    "name": "request_quote",
+    "type": "text"
+   },
+   {
+    "key": "requestQuoteShort",
+    "name": "request_quote_short",
+    "type": "text"
+   },
+   {
+    "key": "menu",
+    "name": "menu",
+    "type": "text"
+   },
+   {
+    "key": "menuClose",
+    "name": "menu_close",
+    "type": "text"
+   },
+   {
+    "key": "langSwitch",
+    "name": "lang_switch",
+    "type": "text"
+   },
+   {
+    "key": "langCurrent",
+    "name": "lang_current",
+    "type": "text"
+   },
+   {
+    "key": "langOther",
+    "name": "lang_other",
+    "type": "text"
+   },
+   {
+    "key": "scrollProgress",
+    "name": "scroll_progress",
+    "type": "text"
+   },
+   {
+    "key": "floatingCta",
+    "name": "floating_cta",
+    "type": "text"
+   },
+   {
+    "key": "floatingCtaAction",
+    "name": "floating_cta_action",
+    "type": "text"
+   },
+   {
+    "key": "close",
+    "name": "close",
+    "type": "text"
+   },
+   {
+    "key": "readMore",
+    "name": "read_more",
+    "type": "text"
+   },
+   {
+    "key": "source",
+    "name": "source",
+    "type": "text"
+   },
+   {
+    "key": "performedBy",
+    "name": "performed_by",
+    "type": "text"
+   },
+   {
+    "key": "demoBadge",
+    "name": "demo_badge",
+    "type": "text"
+   },
+   {
+    "key": "demoNotice",
+    "name": "demo_notice",
+    "type": "text"
+   },
+   {
+    "key": "modelDisclaimer",
+    "name": "model_disclaimer",
+    "type": "text"
+   },
+   {
+    "key": "noWebgl",
+    "name": "no_webgl",
+    "type": "text"
+   },
+   {
+    "key": "reducedMotion",
+    "name": "reduced_motion",
+    "type": "text"
+   },
+   {
+    "key": "journeyProgress",
+    "name": "journey_progress",
+    "type": "text"
+   },
+   {
+    "key": "of",
+    "name": "of",
+    "type": "text"
+   },
+   {
+    "key": "next",
+    "name": "next",
+    "type": "text"
+   },
+   {
+    "key": "prev",
+    "name": "prev",
+    "type": "text"
+   },
+   {
+    "key": "all",
+    "name": "all",
+    "type": "text"
+   },
+   {
+    "key": "owners",
+    "name": "owners",
+    "type": "strmap",
+    "field": {
+     "key": "value",
+     "name": "value",
+     "type": "textarea"
+    }
+   },
+   {
+    "key": "components",
+    "name": "components",
+    "type": "strmap",
+    "field": {
+     "key": "value",
+     "name": "value",
+     "type": "textarea"
+    }
+   }
+  ]
+ },
+ "nav": {
+  "key": "nav",
+  "name": "nav",
+  "type": "group",
+  "fields": [
+   {
+    "key": "aria",
+    "name": "aria",
+    "type": "text"
+   },
+   {
+    "key": "items",
+    "name": "items",
+    "type": "array",
+    "fields": [
+     {
+      "key": "id",
+      "name": "id",
+      "type": "text"
+     },
+     {
+      "key": "label",
+      "name": "label",
+      "type": "text"
+     },
+     {
+      "key": "href",
+      "name": "href",
+      "type": "text"
+     }
+    ]
+   }
+  ]
+ },
+ "hero": {
+  "key": "hero",
+  "name": "hero",
+  "type": "group",
+  "fields": [
+   {
+    "key": "eyebrow",
+    "name": "eyebrow",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "lead",
+    "name": "lead",
+    "type": "textarea"
+   },
+   {
+    "key": "ctaPrimary",
+    "name": "cta_primary",
+    "type": "text"
+   },
+   {
+    "key": "ctaSecondary",
+    "name": "cta_secondary",
+    "type": "text"
+   },
+   {
+    "key": "scrollHint",
+    "name": "scroll_hint",
+    "type": "text"
+   },
+   {
+    "key": "sceneLabel",
+    "name": "scene_label",
+    "type": "text"
+   },
+   {
+    "key": "chips",
+    "name": "chips",
+    "type": "list",
+    "field": {
+     "key": "text",
+     "name": "text",
+     "type": "text"
+    }
+   }
+  ]
+ },
+ "trust": {
+  "key": "trust",
+  "name": "trust",
+  "type": "group",
+  "fields": [
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "items",
+    "name": "items",
+    "type": "array",
+    "fields": [
+     {
+      "key": "id",
+      "name": "id",
+      "type": "text"
+     },
+     {
+      "key": "value",
+      "name": "value",
+      "type": "text"
+     },
+     {
+      "key": "label",
+      "name": "label",
+      "type": "text"
+     }
+    ]
+   }
+  ]
+ },
+ "problem": {
+  "key": "problem",
+  "name": "problem",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "intro",
+    "name": "intro",
+    "type": "textarea"
+   },
+   {
+    "key": "options",
+    "name": "options",
+    "type": "map",
+    "fields": [
+     {
+      "key": "label",
+      "name": "label",
+      "type": "text"
+     },
+     {
+      "key": "hint",
+      "name": "hint",
+      "type": "text"
+     }
+    ]
+   },
+   {
+    "key": "resultTitle",
+    "name": "result_title",
+    "type": "text"
+   },
+   {
+    "key": "resultNote",
+    "name": "result_note",
+    "type": "text"
+   },
+   {
+    "key": "cta",
+    "name": "cta",
+    "type": "text"
+   },
+   {
+    "key": "reset",
+    "name": "reset",
+    "type": "text"
+   }
+  ]
+ },
+ "journey": {
+  "key": "journey",
+  "name": "journey",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "intro",
+    "name": "intro",
+    "type": "textarea"
+   },
+   {
+    "key": "legendTitle",
+    "name": "legend_title",
+    "type": "text"
+   },
+   {
+    "key": "hotspotsTitle",
+    "name": "hotspots_title",
+    "type": "text"
+   },
+   {
+    "key": "hotspotsHint",
+    "name": "hotspots_hint",
+    "type": "text"
+   },
+   {
+    "key": "states",
+    "name": "states",
+    "type": "map",
+    "fields": [
+     {
+      "key": "title",
+      "name": "title",
+      "type": "text"
+     },
+     {
+      "key": "text",
+      "name": "text",
+      "type": "textarea"
+     }
+    ]
+   },
+   {
+    "key": "hotspots",
+    "name": "hotspots",
+    "type": "map",
+    "fields": [
+     {
+      "key": "label",
+      "name": "label",
+      "type": "text"
+     },
+     {
+      "key": "title",
+      "name": "title",
+      "type": "text"
+     },
+     {
+      "key": "text",
+      "name": "text",
+      "type": "textarea"
+     }
+    ]
+   },
+   {
+    "key": "hotspotCta",
+    "name": "hotspot_cta",
+    "type": "text"
+   }
+  ]
+ },
+ "stories": {
+  "key": "stories",
+  "name": "stories",
+  "type": "map",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "eyebrow",
+    "name": "eyebrow",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "text",
+    "name": "text",
+    "type": "textarea"
+   },
+   {
+    "key": "points",
+    "name": "points",
+    "type": "list",
+    "field": {
+     "key": "text",
+     "name": "text",
+     "type": "textarea"
+    }
+   },
+   {
+    "key": "services",
+    "name": "services",
+    "type": "list",
+    "field": {
+     "key": "text",
+     "name": "text",
+     "type": "text"
+    }
+   },
+   {
+    "key": "cta",
+    "name": "cta",
+    "type": "text"
+   }
+  ]
+ },
+ "catalogue": {
+  "key": "catalogue",
+  "name": "catalogue",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "intro",
+    "name": "intro",
+    "type": "text"
+   },
+   {
+    "key": "groups",
+    "name": "groups",
+    "type": "strmap",
+    "field": {
+     "key": "value",
+     "name": "value",
+     "type": "text"
+    }
+   },
+   {
+    "key": "scopeTitle",
+    "name": "scope_title",
+    "type": "text"
+   },
+   {
+    "key": "ctaService",
+    "name": "cta_service",
+    "type": "text"
+   },
+   {
+    "key": "services",
+    "name": "services",
+    "type": "map",
+    "fields": [
+     {
+      "key": "title",
+      "name": "title",
+      "type": "text"
+     },
+     {
+      "key": "summary",
+      "name": "summary",
+      "type": "textarea"
+     },
+     {
+      "key": "scope",
+      "name": "scope",
+      "type": "list",
+      "field": {
+       "key": "text",
+       "name": "text",
+       "type": "textarea"
+      }
+     },
+     {
+      "key": "proof",
+      "name": "proof",
+      "type": "textarea"
+     }
+    ]
+   }
+  ]
+ },
+ "platforms": {
+  "key": "platforms",
+  "name": "platforms",
+  "type": "group",
+  "fields": [
+   {
+    "key": "eyebrow",
+    "name": "eyebrow",
+    "type": "text"
+   },
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "intro",
+    "name": "intro",
+    "type": "textarea"
+   },
+   {
+    "key": "searchLabel",
+    "name": "search_label",
+    "type": "text"
+   },
+   {
+    "key": "searchPlaceholder",
+    "name": "search_placeholder",
+    "type": "text"
+   },
+   {
+    "key": "filterLabel",
+    "name": "filter_label",
+    "type": "text"
+   },
+   {
+    "key": "tags",
+    "name": "tags",
+    "type": "strmap",
+    "field": {
+     "key": "value",
+     "name": "value",
+     "type": "textarea"
+    }
+   },
+   {
+    "key": "empty",
+    "name": "empty",
+    "type": "text"
+   },
+   {
+    "key": "emptyCta",
+    "name": "empty_cta",
+    "type": "text"
+   },
+   {
+    "key": "count",
+    "name": "count",
+    "type": "text"
+   },
+   {
+    "key": "note",
+    "name": "note",
+    "type": "text"
+   }
+  ]
+ },
+ "technology": {
+  "key": "technology",
+  "name": "technology",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "intro",
+    "name": "intro",
+    "type": "text"
+   },
+   {
+    "key": "processTitle",
+    "name": "process_title",
+    "type": "text"
+   },
+   {
+    "key": "steps",
+    "name": "steps",
+    "type": "array",
+    "fields": [
+     {
+      "key": "title",
+      "name": "title",
+      "type": "text"
+     },
+     {
+      "key": "text",
+      "name": "text",
+      "type": "text"
+     }
+    ]
+   },
+   {
+    "key": "facilitiesTitle",
+    "name": "facilities_title",
+    "type": "text"
+   },
+   {
+    "key": "facilities",
+    "name": "facilities",
+    "type": "array",
+    "fields": [
+     {
+      "key": "id",
+      "name": "id",
+      "type": "text"
+     },
+     {
+      "key": "title",
+      "name": "title",
+      "type": "text"
+     },
+     {
+      "key": "image",
+      "name": "image",
+      "type": "text"
+     },
+     {
+      "key": "text",
+      "name": "text",
+      "type": "textarea"
+     },
+     {
+      "key": "figures",
+      "name": "figures",
+      "type": "list",
+      "field": {
+       "key": "text",
+       "name": "text",
+       "type": "text"
+      }
+     }
+    ]
+   },
+   {
+    "key": "fundsAlt",
+    "name": "funds_alt",
+    "type": "text"
+   }
+  ]
+ },
+ "gearox": {
+  "key": "gearox",
+  "name": "gearox",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "eyebrow",
+    "name": "eyebrow",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "text",
+    "name": "text",
+    "type": "textarea"
+   },
+   {
+    "key": "specTitle",
+    "name": "spec_title",
+    "type": "text"
+   },
+   {
+    "key": "specs",
+    "name": "specs",
+    "type": "array",
+    "fields": [
+     {
+      "key": "label",
+      "name": "label",
+      "type": "text"
+     },
+     {
+      "key": "value",
+      "name": "value",
+      "type": "text"
+     }
+    ]
+   },
+   {
+    "key": "cta",
+    "name": "cta",
+    "type": "text"
+   }
+  ]
+ },
+ "cases": {
+  "key": "cases",
+  "name": "cases",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "intro",
+    "name": "intro",
+    "type": "text"
+   },
+   {
+    "key": "filterLabel",
+    "name": "filter_label",
+    "type": "text"
+   },
+   {
+    "key": "filters",
+    "name": "filters",
+    "type": "strmap",
+    "field": {
+     "key": "value",
+     "name": "value",
+     "type": "text"
+    }
+   },
+   {
+    "key": "labels",
+    "name": "labels",
+    "type": "group",
+    "fields": [
+     {
+      "key": "scope",
+      "name": "scope",
+      "type": "text"
+     },
+     {
+      "key": "result",
+      "name": "result",
+      "type": "text"
+     },
+     {
+      "key": "owner",
+      "name": "owner",
+      "type": "text"
+     }
+    ]
+   },
+   {
+    "key": "countries",
+    "name": "countries",
+    "type": "strmap",
+    "field": {
+     "key": "value",
+     "name": "value",
+     "type": "text"
+    }
+   },
+   {
+    "key": "items",
+    "name": "items",
+    "type": "map",
+    "fields": [
+     {
+      "key": "title",
+      "name": "title",
+      "type": "text"
+     },
+     {
+      "key": "scope",
+      "name": "scope",
+      "type": "textarea"
+     },
+     {
+      "key": "result",
+      "name": "result",
+      "type": "textarea"
+     }
+    ]
+   },
+   {
+    "key": "note",
+    "name": "note",
+    "type": "textarea"
+   }
+  ]
+ },
+ "why": {
+  "key": "why",
+  "name": "why",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "items",
+    "name": "items",
+    "type": "array",
+    "fields": [
+     {
+      "key": "title",
+      "name": "title",
+      "type": "text"
+     },
+     {
+      "key": "text",
+      "name": "text",
+      "type": "textarea"
+     }
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "key": "faq",
+  "name": "faq",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "items",
+    "name": "items",
+    "type": "array",
+    "fields": [
+     {
+      "key": "q",
+      "name": "q",
+      "type": "text"
+     },
+     {
+      "key": "a",
+      "name": "a",
+      "type": "textarea"
+     }
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "key": "contact",
+  "name": "contact",
+  "type": "group",
+  "fields": [
+   {
+    "key": "id",
+    "name": "id",
+    "type": "text"
+   },
+   {
+    "key": "title",
+    "name": "title",
+    "type": "text"
+   },
+   {
+    "key": "intro",
+    "name": "intro",
+    "type": "text"
+   },
+   {
+    "key": "demoNotice",
+    "name": "demo_notice",
+    "type": "text"
+   },
+   {
+    "key": "successTitle",
+    "name": "success_title",
+    "type": "text"
+   },
+   {
+    "key": "successText",
+    "name": "success_text",
+    "type": "text"
+   },
+   {
+    "key": "errorTitle",
+    "name": "error_title",
+    "type": "text"
+   },
+   {
+    "key": "errorText",
+    "name": "error_text",
+    "type": "text"
+   },
+   {
+    "key": "demoResultTitle",
+    "name": "demo_result_title",
+    "type": "text"
+   },
+   {
+    "key": "demoResultText",
+    "name": "demo_result_text",
+    "type": "textarea"
+   },
+   {
+    "key": "fields",
+    "name": "fields",
+    "type": "group",
+    "fields": [
+     {
+      "key": "name",
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "key": "company",
+      "name": "company",
+      "type": "text"
+     },
+     {
+      "key": "email",
+      "name": "email",
+      "type": "text"
+     },
+     {
+      "key": "problem",
+      "name": "problem",
+      "type": "text"
+     },
+     {
+      "key": "message",
+      "name": "message",
+      "type": "text"
+     },
+     {
+      "key": "messageHint",
+      "name": "message_hint",
+      "type": "text"
+     },
+     {
+      "key": "moreToggle",
+      "name": "more_toggle",
+      "type": "text"
+     },
+     {
+      "key": "moreToggleHide",
+      "name": "more_toggle_hide",
+      "type": "text"
+     },
+     {
+      "key": "phone",
+      "name": "phone",
+      "type": "text"
+     },
+     {
+      "key": "country",
+      "name": "country",
+      "type": "text"
+     },
+     {
+      "key": "manufacturer",
+      "name": "manufacturer",
+      "type": "text"
+     },
+     {
+      "key": "model",
+      "name": "model",
+      "type": "text"
+     },
+     {
+      "key": "component",
+      "name": "component",
+      "type": "text"
+     },
+     {
+      "key": "componentModel",
+      "name": "component_model",
+      "type": "text"
+     },
+     {
+      "key": "count",
+      "name": "count",
+      "type": "text"
+     },
+     {
+      "key": "date",
+      "name": "date",
+      "type": "text"
+     },
+     {
+      "key": "status",
+      "name": "status",
+      "type": "text"
+     },
+     {
+      "key": "attachments",
+      "name": "attachments",
+      "type": "text"
+     },
+     {
+      "key": "attachmentsHint",
+      "name": "attachments_hint",
+      "type": "text"
+     },
+     {
+      "key": "consent",
+      "name": "consent",
+      "type": "text"
+     },
+     {
+      "key": "consentRequired",
+      "name": "consent_required",
+      "type": "text"
+     },
+     {
+      "key": "privacy",
+      "name": "privacy",
+      "type": "text"
+     },
+     {
+      "key": "submit",
+      "name": "submit",
+      "type": "text"
+     },
+     {
+      "key": "sending",
+      "name": "sending",
+      "type": "text"
+     }
+    ]
+   },
+   {
+    "key": "problemOptions",
+    "name": "problem_options",
+    "type": "strmap",
+    "field": {
+     "key": "value",
+     "name": "value",
+     "type": "textarea"
+    }
+   },
+   {
+    "key": "statusOptions",
+    "name": "status_options",
+    "type": "strmap",
+    "field": {
+     "key": "value",
+     "name": "value",
+     "type": "text"
+    }
+   },
+   {
+    "key": "choose",
+    "name": "choose",
+    "type": "text"
+   },
+   {
+    "key": "errors",
+    "name": "errors",
+    "type": "group",
+    "fields": [
+     {
+      "key": "required",
+      "name": "required",
+      "type": "text"
+     },
+     {
+      "key": "email",
+      "name": "email",
+      "type": "text"
+     },
+     {
+      "key": "minMessage",
+      "name": "min_message",
+      "type": "text"
+     },
+     {
+      "key": "consent",
+      "name": "consent",
+      "type": "text"
+     }
+    ]
+   },
+   {
+    "key": "directTitle",
+    "name": "direct_title",
+    "type": "text"
+   },
+   {
+    "key": "address",
+    "name": "address",
+    "type": "list",
+    "field": {
+     "key": "text",
+     "name": "text",
+     "type": "text"
+    }
+   },
+   {
+    "key": "emailLabel",
+    "name": "email_label",
+    "type": "text"
+   },
+   {
+    "key": "phoneLabel",
+    "name": "phone_label",
+    "type": "text"
+   },
+   {
+    "key": "emergencyLabel",
+    "name": "emergency_label",
+    "type": "text"
+   }
+  ]
+ },
+ "footer": {
+  "key": "footer",
+  "name": "footer",
+  "type": "group",
+  "fields": [
+   {
+    "key": "company",
+    "name": "company",
+    "type": "text"
+   },
+   {
+    "key": "legal",
+    "name": "legal",
+    "type": "text"
+   },
+   {
+    "key": "privacy",
+    "name": "privacy",
+    "type": "text"
+   },
+   {
+    "key": "cookies",
+    "name": "cookies",
+    "type": "text"
+   },
+   {
+    "key": "backToTop",
+    "name": "back_to_top",
+    "type": "text"
+   }
+  ]
+ },
+ "ctaPrefill": {
+  "key": "ctaPrefill",
+  "name": "cta_prefill",
+  "type": "group",
+  "fields": [
+   {
+    "key": "hero",
+    "name": "hero",
+    "type": "text"
+   },
+   {
+    "key": "floating",
+    "name": "floating",
+    "type": "text"
+   },
+   {
+    "key": "bottomBar",
+    "name": "bottom_bar",
+    "type": "text"
+   }
+  ]
+ },
+ "schema": {
+  "key": "schema",
+  "name": "schema",
+  "type": "group",
+  "fields": [
+   {
+    "key": "orgName",
+    "name": "org_name",
+    "type": "text"
+   },
+   {
+    "key": "serviceName",
+    "name": "service_name",
+    "type": "text"
+   },
+   {
+    "key": "serviceType",
+    "name": "service_type",
+    "type": "text"
+   },
+   {
+    "key": "area",
+    "name": "area",
+    "type": "text"
+   }
+  ]
+ }
+}

@@ -1,0 +1,353 @@
+{
+  "key": "group_famur_gearo_technology",
+  "title": "FG · Technologia i zaplecze",
+  "fields": [
+    {
+      "key": "field_fg_652d3f53f3c8",
+      "label": "Technology",
+      "name": "technology",
+      "instructions": "Ścieżka w treści: technology",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "type": "group",
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_fg_bee216a60365",
+          "label": "Identyfikator / kotwica",
+          "name": "id",
+          "instructions": "Ścieżka w treści: technology.id",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_315e30a36af4",
+          "label": "Tytuł",
+          "name": "title",
+          "instructions": "Ścieżka w treści: technology.title",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_79a8ccf87524",
+          "label": "Wstęp",
+          "name": "intro",
+          "instructions": "Ścieżka w treści: technology.intro",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_90a4b56c63cd",
+          "label": "Process Title",
+          "name": "process_title",
+          "instructions": "Ścieżka w treści: technology.processTitle",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_0edc998e7691",
+          "label": "Etapy",
+          "name": "steps",
+          "instructions": "Ścieżka w treści: technology.steps",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "block",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "field_fg_3b90c2bd3699",
+          "sub_fields": [
+            {
+              "key": "field_fg_3b90c2bd3699",
+              "label": "Tytuł",
+              "name": "title",
+              "instructions": "Ścieżka w treści: technology.steps.title",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_174dfbbfca97",
+              "label": "Tekst",
+              "name": "text",
+              "instructions": "Ścieżka w treści: technology.steps.text",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_f128d932feaa",
+          "label": "Facilities Title",
+          "name": "facilities_title",
+          "instructions": "Ścieżka w treści: technology.facilitiesTitle",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_8f35f3904414",
+          "label": "Zaplecze",
+          "name": "facilities",
+          "instructions": "Ścieżka w treści: technology.facilities",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "block",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "field_fg_fdfbe28720d2",
+          "sub_fields": [
+            {
+              "key": "field_fg_fdfbe28720d2",
+              "label": "Identyfikator / kotwica",
+              "name": "id",
+              "instructions": "Ścieżka w treści: technology.facilities.id",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_85a2dcfcc67f",
+              "label": "Tytuł",
+              "name": "title",
+              "instructions": "Ścieżka w treści: technology.facilities.title",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_860a45ca0136",
+              "label": "Identyfikator zdjęcia",
+              "name": "image",
+              "instructions": "Ścieżka w treści: technology.facilities.image",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_3da17c890b44",
+              "label": "Tekst",
+              "name": "text",
+              "instructions": "Ścieżka w treści: technology.facilities.text",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "textarea",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": "",
+              "rows": 3,
+              "new_lines": ""
+            },
+            {
+              "key": "field_fg_0860577b13f3",
+              "label": "Dane",
+              "name": "figures",
+              "instructions": "Ścieżka w treści: technology.facilities.figures",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "repeater",
+              "layout": "table",
+              "min": 0,
+              "max": 0,
+              "button_label": "Dodaj pozycję",
+              "collapsed": "",
+              "sub_fields": [
+                {
+                  "key": "field_fg_dee07bf811a4",
+                  "label": "Tekst",
+                  "name": "text",
+                  "instructions": "Ścieżka w treści: technology.facilities.figures",
+                  "required": 0,
+                  "conditional_logic": 0,
+                  "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                  },
+                  "type": "text",
+                  "default_value": "",
+                  "placeholder": "",
+                  "prepend": "",
+                  "append": "",
+                  "maxlength": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "field_fg_40ce3c2774bc",
+          "label": "Funds Alt",
+          "name": "funds_alt",
+          "instructions": "Ścieżka w treści: technology.fundsAlt",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "famur-gearo-landing.php"
+      }
+    ]
+  ],
+  "menu_order": 70,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Wygenerowane przez wordpress/tools/generate.mjs. Nie edytuj ręcznie: zmiany w treści strony wprowadzaj w src/i18n lub w tym polu.",
+  "show_in_rest": 0
+}

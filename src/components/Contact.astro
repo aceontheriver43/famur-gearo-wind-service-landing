@@ -1,0 +1,141 @@
+---
+import type { Content } from '@/lib/content';
+import { config } from '@/lib/content';
+import Icon from './Icon.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t, s } = c;
+const k = t.contact;
+const f = k.fields;
+const opt = (list: string[], labels: Record<string, string>) => list.map((id) => ({ id, label: labels[id] }));
+const problemOpts = opt(s.formProblemOptions, k.problemOptions);
+const componentOpts = opt(s.formComponentOptions, t.ui.components);
+const statusOpts = opt(s.formStatusOptions, k.statusOptions);
+const demo = config.formMode === 'demo';
+---
+<section class="famur-gearo-section famur-gearo-contact" id={k.id} aria-labelledby="fg-contact-title" data-contact>
+  <div class="famur-gearo-container">
+    <div class="famur-gearo-head" data-reveal>
+      <p class="famur-gearo-eyebrow">{t.nav.items[4].label}</p>
+      <h2 class="famur-gearo-h2" id="fg-contact-title">{k.title}</h2>
+      <p class="famur-gearo-lead">{k.intro}</p>
+    </div>
+    <div class="famur-gearo-contact__grid">
+      <form class="famur-gearo-form" id="famur-gearo-form" method="post" action="#" novalidate
+        data-form data-mode={config.formMode} data-adapter={config.formAdapter} data-endpoint={config.formEndpoint || undefined} data-lang={c.lang}>
+        <p class="famur-gearo-form__ctx" data-form-ctx hidden>
+          <span><strong data-form-ctx-label></strong></span>
+          <button type="button" data-form-ctx-clear>{t.ui.close}</button>
+        </p>
+        <div class="famur-gearo-form__row famur-gearo-form__row--2">
+          <div class="famur-gearo-field">
+            <label for="fg-name">{f.name} <span aria-hidden="true">*</span></label>
+            <input class="famur-gearo-input" id="fg-name" name="name" type="text" autocomplete="name" required aria-describedby="fg-name-err" />
+            <p class="famur-gearo-form__err" id="fg-name-err" data-err-for="name"></p>
+          </div>
+          <div class="famur-gearo-field">
+            <label for="fg-company">{f.company}</label>
+            <input class="famur-gearo-input" id="fg-company" name="company" type="text" autocomplete="organization" />
+          </div>
+        </div>
+        <div class="famur-gearo-field">
+          <label for="fg-email">{f.email} <span aria-hidden="true">*</span></label>
+          <input class="famur-gearo-input" id="fg-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="fg-email-err" />
+          <p class="famur-gearo-form__err" id="fg-email-err" data-err-for="email"></p>
+        </div>
+        <div class="famur-gearo-field">
+          <label for="fg-problem">{f.problem}</label>
+          <select class="famur-gearo-select" id="fg-problem" name="problem">
+            <option value="">{k.choose}</option>
+            {problemOpts.map((o) => <option value={o.id}>{o.label}</option>)}
+          </select>
+        </div>
+        <div class="famur-gearo-field">
+          <label for="fg-message">{f.message} <span aria-hidden="true">*</span></label>
+          <textarea class="famur-gearo-textarea" id="fg-message" name="message" rows="5" required aria-describedby="fg-message-hint fg-message-err"></textarea>
+          <p class="famur-gearo-form__hint" id="fg-message-hint">{f.messageHint}</p>
+          <p class="famur-gearo-form__err" id="fg-message-err" data-err-for="message"></p>
+        </div>
+
+        <button type="button" class="famur-gearo-btn famur-gearo-btn--text famur-gearo-form__toggle" aria-expanded="false" aria-controls="fg-more" data-form-more data-label-show={f.moreToggle} data-label-hide={f.moreToggleHide}>{f.moreToggle}</button>
+        <div class="famur-gearo-form__more" id="fg-more" hidden data-form-more-panel>
+          <div class="famur-gearo-form__row famur-gearo-form__row--2">
+            <div class="famur-gearo-field"><label for="fg-phone">{f.phone}</label><input class="famur-gearo-input" id="fg-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" /></div>
+            <div class="famur-gearo-field"><label for="fg-country">{f.country}</label><input class="famur-gearo-input" id="fg-country" name="country" type="text" autocomplete="country-name" /></div>
+          </div>
+          <div class="famur-gearo-form__row famur-gearo-form__row--2">
+            <div class="famur-gearo-field"><label for="fg-manufacturer">{f.manufacturer}</label><input class="famur-gearo-input" id="fg-manufacturer" name="manufacturer" type="text" /></div>
+            <div class="famur-gearo-field"><label for="fg-model">{f.model}</label><input class="famur-gearo-input" id="fg-model" name="model" type="text" /></div>
+          </div>
+          <div class="famur-gearo-form__row famur-gearo-form__row--2">
+            <div class="famur-gearo-field">
+              <label for="fg-component">{f.component}</label>
+              <select class="famur-gearo-select" id="fg-component" name="component">
+                <option value="">{k.choose}</option>
+                {componentOpts.map((o) => <option value={o.id}>{o.label}</option>)}
+              </select>
+            </div>
+            <div class="famur-gearo-field"><label for="fg-component-model">{f.componentModel}</label><input class="famur-gearo-input" id="fg-component-model" name="componentModel" type="text" /></div>
+          </div>
+          <div class="famur-gearo-form__row famur-gearo-form__row--2">
+            <div class="famur-gearo-field"><label for="fg-count">{f.count}</label><input class="famur-gearo-input" id="fg-count" name="turbineCount" type="number" min="1" inputmode="numeric" /></div>
+            <div class="famur-gearo-field"><label for="fg-date">{f.date}</label><input class="famur-gearo-input" id="fg-date" name="date" type="text" /></div>
+          </div>
+          <div class="famur-gearo-field">
+            <label for="fg-status">{f.status}</label>
+            <select class="famur-gearo-select" id="fg-status" name="status">
+              <option value="">{k.choose}</option>
+              {statusOpts.map((o) => <option value={o.id}>{o.label}</option>)}
+            </select>
+          </div>
+          {(demo || config.formAdapter === 'cf7') && (
+            <div class="famur-gearo-field">
+              <label for="fg-files">{f.attachments}</label>
+              <input class="famur-gearo-input" id="fg-files" name="attachments" type="file" multiple disabled={demo ? true : undefined} aria-describedby="fg-files-hint" />
+              <p class="famur-gearo-form__hint" id="fg-files-hint">{demo ? f.attachmentsHint : ''}</p>
+            </div>
+          )}
+        </div>
+
+        <input type="hidden" name="context" value="" data-ctx-context />
+        <input type="hidden" name="service" value="" data-ctx-service />
+        <input type="hidden" name="page" value="" data-ctx-page />
+        <input type="hidden" name="utm" value="" data-ctx-utm />
+        <input type="hidden" name="formLang" value={c.lang} />
+        <div class="famur-gearo-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+
+        <div class="famur-gearo-field">
+          <label class="famur-gearo-check" for="fg-consent">
+            <input id="fg-consent" name="consent" type="checkbox" required aria-describedby="fg-consent-err" />
+            <span>{f.consent}
+              {config.privacyUrl
+                ? <> <a href={config.privacyUrl} target="_blank" rel="noopener">{f.privacy}</a></>
+                : <> <span data-todo="privacy-url">({f.privacy})</span></>}
+            </span>
+          </label>
+          <p class="famur-gearo-form__err" id="fg-consent-err" data-err-for="consent"></p>
+        </div>
+
+        <button type="submit" class="famur-gearo-btn famur-gearo-btn--primary" data-form-submit data-label={f.submit} data-label-sending={f.sending}>{f.submit}</button>
+        {demo && <p class="famur-gearo-form__notice" data-demo-notice>{k.demoNotice}</p>}
+        <div class="famur-gearo-form__status" role="status" aria-live="polite" tabindex="-1" data-form-status hidden></div>
+        <script type="application/json" data-form-messages set:html={JSON.stringify({
+          errors: k.errors, successTitle: k.successTitle, successText: k.successText, errorTitle: k.errorTitle, errorText: k.errorText,
+          demoTitle: k.demoResultTitle, demoText: k.demoResultText, contextPrefix: c.lang === 'pl' ? 'Zapytanie dotyczy' : 'Your enquiry concerns',
+          problems: k.problemOptions, services: Object.fromEntries(Object.entries(c.services).map(([id, v]: any) => [id, v.title])), components: t.ui.components,
+          hotspots: Object.fromEntries(c.hotspots.map((h: any) => [h.id, h.label])), stories: Object.fromEntries(c.stories.map((x: any) => [x.key, x.eyebrow])),
+        })} />
+      </form>
+
+      <aside class="famur-gearo-direct" aria-labelledby="fg-direct-title">
+        <h3 id="fg-direct-title">{k.directTitle}</h3>
+        <address>{k.address.map((l: string) => <>{l}<br /></>)}</address>
+        <dl>
+          <div><dt>{k.emailLabel}</dt><dd><a href={`mailto:${config.email}`} data-track="contact_email_click">{config.email}</a></dd></div>
+          <div><dt>{k.phoneLabel}</dt><dd><a href={`tel:${config.phoneHref}`} data-track="contact_phone_click">{config.phone}</a></dd></div>
+          {config.emergencyPhone && <div><dt>{k.emergencyLabel}</dt><dd><a href={`tel:${config.emergencyPhone.replace(/[^+\d]/g, '')}`} data-track="contact_phone_click" data-track-kind="emergency">{config.emergencyPhone}</a></dd></div>}
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>

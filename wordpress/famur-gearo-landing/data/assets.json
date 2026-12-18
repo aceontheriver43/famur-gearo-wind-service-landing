@@ -1,0 +1,225 @@
+{
+ "images": {
+  "turbines-field": {
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "ratio": 1.5,
+   "alt": {
+    "pl": "Turbiny wiatrowe na polu, zachmurzone niebo",
+    "en": "Wind turbines in a field under an overcast sky"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "production-hall": {
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "ratio": 1.7778,
+   "alt": {
+    "pl": "Hala produkcyjna FAMUR Gearo w Katowicach z przekładniami w trakcie montażu",
+    "en": "FAMUR Gearo production hall in Katowice with gearboxes under assembly"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "machining-center": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 1.5013,
+   "alt": {
+    "pl": "Pięcioosiowe centrum obróbcze CNC w hali produkcyjnej",
+    "en": "Five-axis CNC machining centre in the production hall"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "cmm-measurement": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 1.5,
+   "alt": {
+    "pl": "Pomiar koła zębatego na współrzędnościowej maszynie pomiarowej",
+    "en": "Gear wheel measured on a coordinate measuring machine"
+   },
+   "people": true,
+   "status": "pending-approval"
+  },
+  "gearox-gearbox": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 1.5,
+   "alt": {
+    "pl": "Przekładnia główna GearoX 2.0 na stanowisku",
+    "en": "GearoX 2.0 main gearbox on its stand"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "gearbox-overhaul": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 1.5013,
+   "alt": {
+    "pl": "Pracownik podczas prac przy przekładni planetarnej",
+    "en": "Technician working on a planetary gearbox"
+   },
+   "people": true,
+   "status": "pending-approval"
+  },
+  "heat-treatment": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 1.7769,
+   "alt": {
+    "pl": "Piece do obróbki cieplnej i cieplno-chemicznej",
+    "en": "Heat and thermo-chemical treatment furnaces"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "test-stand": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 1.5,
+   "alt": {
+    "pl": "Stanowisko prób przekładni pod obciążeniem",
+    "en": "Gearbox load test stand"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "laser-cladding": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 1.5,
+   "alt": {
+    "pl": "Robot do napawania laserowego w trakcie pracy",
+    "en": "Laser cladding robot at work"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "main-shaft": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 0.7528,
+   "alt": {
+    "pl": "Wał główny turbiny wiatrowej po regeneracji",
+    "en": "Wind turbine main shaft after refurbishment"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "main-shaft-2": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 0.75,
+   "alt": {
+    "pl": "Zregenerowany wał główny na stanowisku w hali",
+    "en": "Refurbished main shaft on a stand in the hall"
+   },
+   "people": false,
+   "status": "pending-approval"
+  },
+  "service-team": {
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "ratio": 1.5,
+   "alt": {
+    "pl": "Zespół serwisowy FAMUR Gearo przy samochodzie serwisowym",
+    "en": "FAMUR Gearo service team next to a service van"
+   },
+   "people": true,
+   "status": "pending-approval"
+  },
+  "rope-access-1": {
+   "widths": [
+    640
+   ],
+   "ratio": 1.3009,
+   "alt": {
+    "pl": "Technicy w dostępie linowym przy łopacie turbiny wiatrowej",
+    "en": "Rope access technicians working on a wind turbine blade"
+   },
+   "people": true,
+   "status": "pending-approval"
+  },
+  "rope-access-2": {
+   "widths": [
+    640
+   ],
+   "ratio": 1.3297,
+   "alt": {
+    "pl": "Naprawa łopaty turbiny w dostępie linowym",
+    "en": "Blade repair using rope access"
+   },
+   "people": true,
+   "status": "pending-approval"
+  },
+  "uptower-technician": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 0.75,
+   "alt": {
+    "pl": "Technik przy szafie sterowniczej w gondoli turbiny",
+    "en": "Technician at a control cabinet inside a turbine nacelle"
+   },
+   "people": true,
+   "status": "pending-approval"
+  },
+  "engineering-desk": {
+   "widths": [
+    640,
+    1280
+   ],
+   "ratio": 1.5,
+   "alt": {
+    "pl": "Inżynier przy stanowisku projektowym CAD",
+    "en": "Engineer at a CAD workstation"
+   },
+   "people": true,
+   "status": "pending-approval"
+  },
+  "eu-funds": {
+   "widths": [
+    1024
+   ],
+   "ratio": 9.4815,
+   "alt": {
+    "pl": "Fundusze Europejskie dla Śląska, Rzeczpospolita Polska, Unia Europejska, Województwo Śląskie",
+    "en": "European Funds for Silesia, Republic of Poland, European Union, Silesian Voivodeship"
+   },
+   "people": false,
+   "status": "pending-approval"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+# Publikacja wersji testowej na GitHub Pages.
+# UWAGA: GitHub Pages może być publicznie dostępny także dla prywatnego repozytorium (zależy od planu i ustawień organizacji).
+# Meta robots noindex i robots.txt NIE są zabezpieczeniem dostępu. Dlatego workflow:
+#   1. uruchamia się tylko ręcznie (workflow_dispatch), nigdy automatycznie po wypchnięciu zmian,
+#   2. wymaga zaznaczenia potwierdzenia, że zakres publikowanych materiałów został zatwierdzony,
+#   3. buduje wersję z PUBLIC_IMAGE_MODE=placeholder: zdjęcia bez statusu "approved" w src/data/assets.json (dziś wszystkie, pochodzą z wewnętrznych
+#      materiałów FAMUR) są zastąpione neutralnymi polami, a ich pliki usuwa scripts/prune-assets.mjs,
+#   4. zatrzymuje się na kontroli materiałów (npm run check:assets:strict), jeśli w paczce zostanie plik lub odwołanie do niezatwierdzonego
+#      zdjęcia albo ślad niepublicznych treści.
+# Po zatwierdzeniu zdjęć przez FAMUR: zmień status na "approved" w src/data/assets.json i uruchom workflow ponownie (zdjęcia pojawią się same).
+name: Deploy test environment (GitHub Pages)
+
+on:
+  workflow_dispatch:
+    inputs:
+      approved_scope:
+        description: 'Potwierdzam zakres publikacji testowej: teksty, logotyp FAMUR Gearo i wyłącznie zdjęcia ze statusem approved (pozostałe to pola zastępcze)'
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    if: ${{ inputs.approved_scope }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run check:i18n
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: 'Build (środowisko testowe - noindex, formularz w trybie demo, zdjęcia niezatwierdzone jako pola zastępcze)'
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: npm run build:test-public
+      - name: 'Kontrola materiałów (blokuje publikację niezatwierdzonych zdjęć)'
+        run: |
+          npm run check:assets
+          npm run check:assets:strict
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

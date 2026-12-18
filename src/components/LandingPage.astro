@@ -1,0 +1,53 @@
+---
+import { IS_TEST_ENV } from '@/lib/content';
+import type { Content } from '@/lib/content';
+import Header from './Header.astro';
+import Hero from './Hero.astro';
+import TrustBar from './TrustBar.astro';
+import ProblemSelector from './ProblemSelector.astro';
+import Journey from './Journey.astro';
+import Story from './Story.astro';
+import Catalogue from './Catalogue.astro';
+import Platforms from './Platforms.astro';
+import Technology from './Technology.astro';
+import Gearox from './Gearox.astro';
+import Cases from './Cases.astro';
+import Why from './Why.astro';
+import Faq from './Faq.astro';
+import Contact from './Contact.astro';
+import Footer from './Footer.astro';
+import FloatingCta from './FloatingCta.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+---
+<div id="famur-gearo-landing" data-lang={c.lang} data-test-env={IS_TEST_ENV ? 'true' : 'false'}>
+  <script is:inline>document.getElementById('famur-gearo-landing').classList.add('famur-gearo-js');</script>
+  <a class="famur-gearo-sr-only" href={`#famur-gearo-main`} data-skip>{t.ui.skipToContent}</a>
+  {IS_TEST_ENV && <div class="famur-gearo-testbar" role="note"><strong>{t.ui.demoBadge}</strong>{t.ui.demoNotice}</div>}
+  <div class="famur-gearo-progress" role="progressbar" aria-label={t.ui.scrollProgress} aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress><div class="famur-gearo-progress__bar"></div></div>
+  <Header c={c} />
+  <main id="famur-gearo-main">
+    <Hero c={c} />
+    <TrustBar c={c} />
+    <ProblemSelector c={c} />
+    <Journey c={c} />
+    <Story c={c} storyKey="gearbox" theme="light" img="gearbox-overhaul" problem="overhaul" component="gearbox" />
+    <Story c={c} storyKey="shaft" theme="mist" flip img="main-shaft" problem="shaft-bearing" component="main-shaft" />
+    <Story c={c} storyKey="uptower" theme="light" img="service-team" problem="uptower" component="main-bearing" />
+    <Story c={c} storyKey="exchange" theme="mist" flip img="production-hall" problem="exchange" component="gearbox" />
+    <Story c={c} storyKey="diagnostics" theme="navy" img="uptower-technician" problem="suspected-damage" component="gearbox" />
+    <Story c={c} storyKey="blades" theme="mist" flip img="rope-access-1" problem="blades-tower" component="blades" />
+    <Catalogue c={c} />
+    <Platforms c={c} />
+    <Technology c={c} />
+    <Gearox c={c} />
+    <Cases c={c} />
+    <Why c={c} />
+    <Faq c={c} />
+    <Contact c={c} />
+  </main>
+  <Footer c={c} />
+  <FloatingCta c={c} />
+  <script>import '../scripts/main';</script>
+</div>

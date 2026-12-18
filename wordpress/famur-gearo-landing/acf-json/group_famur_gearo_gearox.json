@@ -1,0 +1,216 @@
+{
+  "key": "group_famur_gearo_gearox",
+  "title": "FG · GearoX 2.0",
+  "fields": [
+    {
+      "key": "field_fg_9f8ac1fd15c3",
+      "label": "Gearox",
+      "name": "gearox",
+      "instructions": "Ścieżka w treści: gearox",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "type": "group",
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_fg_628cb7912336",
+          "label": "Identyfikator / kotwica",
+          "name": "id",
+          "instructions": "Ścieżka w treści: gearox.id",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_42e6a8a23fd1",
+          "label": "Nadtytuł",
+          "name": "eyebrow",
+          "instructions": "Ścieżka w treści: gearox.eyebrow",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_d51a055e77bf",
+          "label": "Tytuł",
+          "name": "title",
+          "instructions": "Ścieżka w treści: gearox.title",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_51edbc519b2a",
+          "label": "Tekst",
+          "name": "text",
+          "instructions": "Ścieżka w treści: gearox.text",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "textarea",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": "",
+          "rows": 3,
+          "new_lines": ""
+        },
+        {
+          "key": "field_fg_b4ab49fd83ad",
+          "label": "Spec Title",
+          "name": "spec_title",
+          "instructions": "Ścieżka w treści: gearox.specTitle",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_a1038c701d28",
+          "label": "Parametry",
+          "name": "specs",
+          "instructions": "Ścieżka w treści: gearox.specs",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "block",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "field_fg_9e7e1261b289",
+          "sub_fields": [
+            {
+              "key": "field_fg_9e7e1261b289",
+              "label": "Etykieta",
+              "name": "label",
+              "instructions": "Ścieżka w treści: gearox.specs.label",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_c7f866eb4a23",
+              "label": "Wartość",
+              "name": "value",
+              "instructions": "Ścieżka w treści: gearox.specs.value",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_54bd6427db6f",
+          "label": "Przycisk (CTA)",
+          "name": "cta",
+          "instructions": "Ścieżka w treści: gearox.cta",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "famur-gearo-landing.php"
+      }
+    ]
+  ],
+  "menu_order": 80,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Wygenerowane przez wordpress/tools/generate.mjs. Nie edytuj ręcznie: zmiany w treści strony wprowadzaj w src/i18n lub w tym polu.",
+  "show_in_rest": 0
+}

@@ -1,0 +1,8 @@
+---
+import Landing from '@/layouts/Landing.astro';
+import LandingPage from '@/components/LandingPage.astro';
+import { getContent } from '@/lib/content';
+import { buildJsonLd } from '@/lib/schema';
+const c = getContent('pl');
+---
+<Landing lang="pl" t={c.t} jsonLd={buildJsonLd(c)}><LandingPage c={c} /></Landing>

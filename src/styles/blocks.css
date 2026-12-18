@@ -1,0 +1,140 @@
+/* ---------- Platformy turbin ---------- */
+.famur-gearo-plat__tools { display: grid; gap: 1.2rem; margin-bottom: 1.6rem; }
+.famur-gearo-field { display: grid; gap: 0.4rem; }
+.famur-gearo-field > label, .famur-gearo-field > .famur-gearo-label, .famur-gearo-fieldset legend { font-weight: 700; font-size: 0.88rem; }
+.famur-gearo-input, .famur-gearo-select, .famur-gearo-textarea {
+  width: 100%; min-height: 48px; padding: 0.7rem 0.9rem; background: var(--famur-gearo-white); border: 1px solid #8a9ba5; border-radius: var(--famur-gearo-radius); color: var(--famur-gearo-text);
+}
+.famur-gearo-textarea { min-height: 130px; resize: vertical; }
+.famur-gearo-input:hover, .famur-gearo-select:hover, .famur-gearo-textarea:hover { border-color: var(--famur-gearo-navy); }
+.famur-gearo-input:focus-visible, .famur-gearo-select:focus-visible, .famur-gearo-textarea:focus-visible { outline: 3px solid var(--famur-gearo-focus); outline-offset: 1px; border-color: var(--famur-gearo-navy); }
+.famur-gearo-input[aria-invalid='true'], .famur-gearo-select[aria-invalid='true'], .famur-gearo-textarea[aria-invalid='true'] { border-color: #b3261e; border-width: 2px; }
+.famur-gearo-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.famur-gearo-chip { min-height: 40px; padding: 0.4rem 0.9rem; background: var(--famur-gearo-white); border: 1px solid var(--famur-gearo-line); font-weight: 600; font-size: 0.86rem; }
+.famur-gearo-chip:hover { border-color: var(--famur-gearo-navy); }
+.famur-gearo-chip[aria-pressed='true'] { background: var(--famur-gearo-navy); color: var(--famur-gearo-white); border-color: var(--famur-gearo-navy); }
+.famur-gearo-plat__meta { font-size: 0.86rem; color: var(--famur-gearo-text-soft); margin-bottom: 0.8rem; }
+.famur-gearo-plat__grid { display: grid; gap: 0.7rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.famur-gearo-plat__item { padding: 0.9rem 1rem; background: var(--famur-gearo-white); border: 1px solid var(--famur-gearo-line); display: flex; flex-direction: column; gap: 0.5rem; }
+.famur-gearo-plat__name { font-weight: 800; font-size: 1.05rem; line-height: 1.2; }
+.famur-gearo-plat__name small { display: block; font-weight: 600; font-size: 0.76rem; color: var(--famur-gearo-text-soft); letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 0.15rem; }
+.famur-gearo-plat__tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.famur-gearo-plat__empty { padding: 1.5rem; background: var(--famur-gearo-white); border: 1px dashed var(--famur-gearo-navy); }
+.famur-gearo-plat__empty p { margin-bottom: 0.8rem; }
+.famur-gearo-plat__note { margin-top: 1.4rem; font-size: 0.82rem; color: var(--famur-gearo-text-soft); }
+@media (min-width: 800px) { .famur-gearo-plat__tools { grid-template-columns: minmax(240px, 0.8fr) minmax(0, 2fr); align-items: start; } }
+
+/* ---------- Technologia ---------- */
+.famur-gearo-tech__process { counter-reset: step; display: grid; gap: 0; margin-bottom: clamp(2.5rem, 5vw, 4rem); grid-template-columns: 1fr; }
+.famur-gearo-tech__step { position: relative; padding: 1rem 0 1rem 3.2rem; border-left: 2px solid var(--famur-gearo-line-dark); margin-left: 1rem; }
+.famur-gearo-tech__step::before {
+  counter-increment: step; content: counter(step); position: absolute; left: -1rem; top: 1rem; width: 2rem; height: 2rem; display: grid; place-items: center;
+  background: var(--famur-gearo-cyan); color: var(--famur-gearo-navy); font-weight: 800; font-size: 0.9rem; font-variant-numeric: tabular-nums;
+}
+.famur-gearo-tech__step h3 { font-size: 1.05rem; font-weight: 700; }
+.famur-gearo-tech__step p { margin-top: 0.3rem; font-size: 0.92rem; color: rgba(255, 255, 255, 0.8); }
+@media (min-width: 1100px) {
+  .famur-gearo-tech__process { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.8rem; }
+  .famur-gearo-tech__step { padding: 3.2rem 0 0; border-left: 0; border-top: 2px solid var(--famur-gearo-line-dark); margin-left: 0; }
+  .famur-gearo-tech__step::before { left: 0; top: -1rem; }
+}
+.famur-gearo-tech__facilities { display: grid; gap: 1.2rem; }
+.famur-gearo-fac { background: var(--famur-gearo-navy-deep); border: 1px solid var(--famur-gearo-line-dark); display: grid; grid-template-rows: auto 1fr; }
+.famur-gearo-fac .famur-gearo-pic { aspect-ratio: 16 / 10; }
+.famur-gearo-fac__body { padding: 1.2rem 1.3rem 1.5rem; }
+.famur-gearo-fac__body h3 { font-size: 1.15rem; font-weight: 700; }
+.famur-gearo-fac__body p { margin-top: 0.6rem; font-size: 0.94rem; color: rgba(255, 255, 255, 0.84); }
+.famur-gearo-fac__figs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.famur-gearo-funds { margin-top: 2.5rem; background: var(--famur-gearo-white); padding: 0.8rem 1rem; }
+.famur-gearo-funds img { width: 100%; max-width: 640px; height: auto; margin-inline: auto; }
+@media (min-width: 760px) { .famur-gearo-tech__facilities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) {
+  .famur-gearo-tech__facilities { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .famur-gearo-fac { grid-column: span 2; }
+  .famur-gearo-fac:nth-child(n+4) { grid-column: span 3; }
+}
+
+/* ---------- GearoX ---------- */
+.famur-gearo-gx__grid { display: grid; gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.famur-gearo-gx__specs { border-top: 2px solid var(--famur-gearo-navy); }
+.famur-gearo-gx__specs div { display: grid; grid-template-columns: minmax(110px, 0.8fr) 1.6fr; gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--famur-gearo-line); }
+.famur-gearo-gx__specs dt { font-weight: 600; font-size: 0.9rem; color: var(--famur-gearo-text-soft); }
+.famur-gearo-gx__specs dd { font-weight: 700; font-variant-numeric: tabular-nums; }
+.famur-gearo-gx__media { margin-top: 1.6rem; }
+.famur-gearo-gx__media .famur-gearo-pic { aspect-ratio: 4 / 3; }
+@media (min-width: 900px) { .famur-gearo-gx__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .famur-gearo-gx__media { margin-top: 0; } }
+
+/* ---------- Realizacje ---------- */
+.famur-gearo-cases__filters { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 1.6rem; }
+.famur-gearo-cases__grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.famur-gearo-case { display: flex; flex-direction: column; padding: 1.4rem 1.4rem 1.5rem; background: var(--famur-gearo-white); border: 1px solid var(--famur-gearo-line); gap: 0.9rem; }
+.famur-gearo-case__top { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.famur-gearo-case h3 { font-size: 1.12rem; line-height: 1.25; font-weight: 700; }
+.famur-gearo-case dl { display: grid; gap: 0.7rem; }
+.famur-gearo-case dt { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--famur-gearo-navy); }
+.famur-gearo-case dd { font-size: 0.94rem; color: var(--famur-gearo-text-soft); margin-top: 0.15rem; }
+.famur-gearo-case__foot { margin-top: auto; padding-top: 0.5rem; }
+.famur-gearo-cases__note { margin-top: 1.4rem; font-size: 0.82rem; color: var(--famur-gearo-text-soft); }
+
+/* ---------- Dlaczego ---------- */
+.famur-gearo-why__grid { display: grid; gap: 0; grid-template-columns: 1fr; border-top: 1px solid var(--famur-gearo-line-dark); }
+.famur-gearo-why__item { padding: 1.4rem 0 1.5rem; border-bottom: 1px solid var(--famur-gearo-line-dark); display: grid; gap: 0.4rem; }
+.famur-gearo-why__item .famur-gearo-icon { color: var(--famur-gearo-cyan); margin-bottom: 0.5rem; }
+.famur-gearo-why__item h3 { font-size: 1.1rem; font-weight: 700; }
+.famur-gearo-why__item p { color: rgba(255, 255, 255, 0.82); font-size: 0.97rem; max-width: 46ch; }
+@media (min-width: 760px) { .famur-gearo-why__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2.5rem; } }
+@media (min-width: 1100px) { .famur-gearo-why__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- FAQ ---------- */
+.famur-gearo-faq__list { max-width: 880px; border-top: 1px solid var(--famur-gearo-line); }
+.famur-gearo-faq__item { border-bottom: 1px solid var(--famur-gearo-line); }
+.famur-gearo-faq__q { margin: 0; }
+.famur-gearo-faq__btn {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; padding: 1.15rem 0; background: transparent; border: 0; text-align: left; font-weight: 700; font-size: 1.05rem; line-height: 1.35;
+}
+.famur-gearo-faq__btn::after { content: '+'; font-size: 1.6rem; line-height: 1; color: var(--famur-gearo-navy); flex: none; }
+.famur-gearo-faq__btn[aria-expanded='true']::after { content: '−'; }
+.famur-gearo-faq__a { padding: 0 0 1.4rem; max-width: 70ch; color: var(--famur-gearo-text-soft); }
+.famur-gearo-js .famur-gearo-faq__item:not([data-open='true']) .famur-gearo-faq__a { display: none; }
+
+/* ---------- Kontakt ---------- */
+.famur-gearo-contact { background: var(--famur-gearo-navy); color: var(--famur-gearo-white); --famur-gearo-focus: var(--famur-gearo-cyan); }
+.famur-gearo-contact__grid { display: grid; gap: clamp(2rem, 4vw, 4rem); }
+.famur-gearo-form { background: var(--famur-gearo-white); color: var(--famur-gearo-text); padding: clamp(1.3rem, 3vw, 2.4rem); display: grid; gap: 1.1rem; --famur-gearo-focus: var(--famur-gearo-navy); }
+.famur-gearo-form__row { display: grid; gap: 1.1rem; }
+.famur-gearo-form__ctx { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.6rem 0.9rem; background: var(--famur-gearo-mist); border-left: 3px solid var(--famur-gearo-cyan); font-size: 0.88rem; }
+.famur-gearo-form__ctx strong { font-weight: 700; }
+.famur-gearo-form__ctx button { background: none; border: 0; text-decoration: underline; font-weight: 700; min-height: 32px; padding: 0 0.3rem; }
+.famur-gearo-form__hint { font-size: 0.8rem; color: var(--famur-gearo-text-soft); font-weight: 400; }
+.famur-gearo-form__err:empty { display: none; }
+.famur-gearo-field > label { line-height: 1.3; }
+.famur-gearo-form__err { color: #b3261e; font-size: 0.84rem; font-weight: 600; min-height: 0; }
+.famur-gearo-form__more { display: grid; gap: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--famur-gearo-line); }
+.famur-gearo-form__toggle { justify-self: start; }
+.famur-gearo-check { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem; align-items: start; font-size: 0.88rem; }
+.famur-gearo-check input { width: 22px; height: 22px; margin: 0; accent-color: var(--famur-gearo-navy); }
+.famur-gearo-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.famur-gearo-form__status { padding: 1rem 1.2rem; border-left: 4px solid var(--famur-gearo-cyan); background: var(--famur-gearo-mist); }
+.famur-gearo-form__status[data-kind='error'] { border-left-color: #b3261e; }
+.famur-gearo-form__status h3 { font-size: 1.05rem; font-weight: 700; }
+.famur-gearo-form__status p { margin-top: 0.3rem; font-size: 0.94rem; }
+.famur-gearo-form__notice { font-size: 0.8rem; color: var(--famur-gearo-text-soft); padding-top: 0.2rem; }
+.famur-gearo-form .famur-gearo-btn--primary { background: var(--famur-gearo-navy); color: var(--famur-gearo-white); width: 100%; }
+.famur-gearo-form .famur-gearo-btn--primary:hover { background: var(--famur-gearo-navy-deep); }
+.famur-gearo-form .famur-gearo-btn[disabled] { opacity: 0.6; cursor: progress; }
+.famur-gearo-direct { align-self: start; }
+.famur-gearo-direct h3 { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--famur-gearo-cyan); font-weight: 700; margin-bottom: 1.2rem; }
+.famur-gearo-direct address { font-style: normal; line-height: 1.6; color: rgba(255, 255, 255, 0.86); margin-bottom: 1.4rem; }
+.famur-gearo-direct dl { display: grid; gap: 1rem; }
+.famur-gearo-direct dt { font-size: 0.78rem; color: rgba(255, 255, 255, 0.7); font-weight: 600; }
+.famur-gearo-direct dd a { font-size: 1.25rem; font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--famur-gearo-cyan); word-break: break-word; }
+.famur-gearo-direct dd a:hover { background: rgba(82, 195, 241, 0.2); }
+@media (min-width: 640px) { .famur-gearo-form__row--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .famur-gearo-contact__grid { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); } }
+
+/* ---------- Stopka ---------- */
+.famur-gearo-footer { background: var(--famur-gearo-navy-deep); color: rgba(255, 255, 255, 0.82); padding-block: 2.2rem; font-size: 0.86rem; --famur-gearo-focus: var(--famur-gearo-cyan); }
+.famur-gearo-footer__in { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: center; }
+.famur-gearo-footer__links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
+.famur-gearo-footer a { text-decoration: underline; text-underline-offset: 3px; }
+.famur-gearo-footer__legal { flex-basis: 100%; font-size: 0.78rem; color: rgba(255, 255, 255, 0.62); }

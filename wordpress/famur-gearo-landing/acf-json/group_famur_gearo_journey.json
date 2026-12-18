@@ -1,0 +1,355 @@
+{
+  "key": "group_famur_gearo_journey",
+  "title": "FG · Interaktywna turbina",
+  "fields": [
+    {
+      "key": "field_fg_8f078f60cf3b",
+      "label": "Journey",
+      "name": "journey",
+      "instructions": "Ścieżka w treści: journey",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "type": "group",
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_fg_1c039fb921b4",
+          "label": "Identyfikator / kotwica",
+          "name": "id",
+          "instructions": "Ścieżka w treści: journey.id",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_85b5f32d6fb5",
+          "label": "Tytuł",
+          "name": "title",
+          "instructions": "Ścieżka w treści: journey.title",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_64a50c9c4e46",
+          "label": "Wstęp",
+          "name": "intro",
+          "instructions": "Ścieżka w treści: journey.intro",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "textarea",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": "",
+          "rows": 3,
+          "new_lines": ""
+        },
+        {
+          "key": "field_fg_b0e8d8cdfa2c",
+          "label": "Legend Title",
+          "name": "legend_title",
+          "instructions": "Ścieżka w treści: journey.legendTitle",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_c1cb60ed08fe",
+          "label": "Hotspots Title",
+          "name": "hotspots_title",
+          "instructions": "Ścieżka w treści: journey.hotspotsTitle",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_f81d99acee60",
+          "label": "Hotspots Hint",
+          "name": "hotspots_hint",
+          "instructions": "Ścieżka w treści: journey.hotspotsHint",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_7f00f1e87d93",
+          "label": "States",
+          "name": "states",
+          "instructions": "Ścieżka w treści: journey.states. Klucz wiersza musi odpowiadać identyfikatorowi z data/structure.json.",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "block",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_5b87437e594f",
+              "label": "Klucz (id)",
+              "name": "row_key",
+              "type": "text",
+              "instructions": "Nie zmieniaj: łączy wiersz z danymi w data/structure.json",
+              "required": 1,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+              },
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_f118e50f797a",
+              "label": "Tytuł",
+              "name": "title",
+              "instructions": "Ścieżka w treści: journey.states.title",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_4da1676ed3c5",
+              "label": "Tekst",
+              "name": "text",
+              "instructions": "Ścieżka w treści: journey.states.text",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "textarea",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": "",
+              "rows": 3,
+              "new_lines": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_314fb8de73dc",
+          "label": "Hotspots",
+          "name": "hotspots",
+          "instructions": "Ścieżka w treści: journey.hotspots. Klucz wiersza musi odpowiadać identyfikatorowi z data/structure.json.",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "block",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_e7ab3c86bdf2",
+              "label": "Klucz (id)",
+              "name": "row_key",
+              "type": "text",
+              "instructions": "Nie zmieniaj: łączy wiersz z danymi w data/structure.json",
+              "required": 1,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+              },
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_cb54b554ee95",
+              "label": "Etykieta",
+              "name": "label",
+              "instructions": "Ścieżka w treści: journey.hotspots.label",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_4bb0dd72a7fe",
+              "label": "Tytuł",
+              "name": "title",
+              "instructions": "Ścieżka w treści: journey.hotspots.title",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_98892fb41a18",
+              "label": "Tekst",
+              "name": "text",
+              "instructions": "Ścieżka w treści: journey.hotspots.text",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "textarea",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": "",
+              "rows": 3,
+              "new_lines": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_6029ab0c7f90",
+          "label": "Hotspot Cta",
+          "name": "hotspot_cta",
+          "instructions": "Ścieżka w treści: journey.hotspotCta",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "famur-gearo-landing.php"
+      }
+    ]
+  ],
+  "menu_order": 40,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Wygenerowane przez wordpress/tools/generate.mjs. Nie edytuj ręcznie: zmiany w treści strony wprowadzaj w src/i18n lub w tym polu.",
+  "show_in_rest": 0
+}

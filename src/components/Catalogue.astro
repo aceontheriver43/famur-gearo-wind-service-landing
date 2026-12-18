@@ -1,0 +1,56 @@
+---
+import type { Content } from '@/lib/content';
+import Icon from './Icon.astro';
+import Picture from './Picture.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+const cat = t.catalogue;
+const first = c.groups[0].services[0].id;
+---
+<section class="famur-gearo-section famur-gearo-section--light" id={cat.id} aria-labelledby="fg-cat-title" data-catalogue>
+  <div class="famur-gearo-container">
+    <div class="famur-gearo-head" data-reveal>
+      <p class="famur-gearo-eyebrow">{t.nav.items[1].label}</p>
+      <h2 class="famur-gearo-h2" id="fg-cat-title">{cat.title}</h2>
+      <p class="famur-gearo-lead">{cat.intro}</p>
+    </div>
+    <div class="famur-gearo-cat__layout">
+      <div class="famur-gearo-cat__list" data-cat-list>
+        {c.groups.map((g: any) => (
+          <>
+            <p class="famur-gearo-cat__group-title">{g.title}</p>
+            {g.services.map((s: any) => (
+              <button type="button" class="famur-gearo-cat__tab" data-cat-tab={s.id} aria-controls={`svc-${s.id}`} aria-current={s.id === first ? 'true' : undefined}>
+                <Icon name={s.icon} /><span>{s.title}</span>
+              </button>
+            ))}
+          </>
+        ))}
+      </div>
+      <div class="famur-gearo-cat__panels">
+        {c.groups.map((g: any) => g.services.map((s: any) => (
+          <article class="famur-gearo-cat__panel" id={`svc-${s.id}`} data-cat-panel={s.id} data-open={s.id === first ? 'true' : 'false'} data-confirm={s.confirm ? 'true' : undefined}>
+            <h3 class="famur-gearo-cat__acc-h" style="margin:0;font-size:inherit">
+              <button type="button" class="famur-gearo-cat__acc" aria-expanded={s.id === first ? 'true' : 'false'} aria-controls={`svc-body-${s.id}`} data-cat-acc={s.id}>{s.title}</button>
+            </h3>
+            <div class="famur-gearo-cat__body" id={`svc-body-${s.id}`}>
+              <h3>{s.title}</h3>
+              <p class="famur-gearo-cat__sum">{s.summary}</p>
+              <p class="famur-gearo-cat__owner"><span class="famur-gearo-badge">{t.ui.performedBy}: {t.ui.owners[s.owner]}</span></p>
+              <p class="famur-gearo-cat__scope-title">{cat.scopeTitle}</p>
+              <ul class="famur-gearo-cat__scope">
+                {s.scope.map((x: string) => <li>{x}</li>)}
+              </ul>
+              <p class="famur-gearo-cat__proof">{s.proof}</p>
+              {s.image && (
+                <figure class="famur-gearo-cat__fig famur-gearo-figure"><Picture id={s.image} lang={c.lang} sizes="(min-width: 960px) 56vw, 100vw" /></figure>
+              )}
+              <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="service" data-prefill-service={s.id} data-prefill-component={s.component} data-prefill-context={`service:${s.id}`} data-track="request_quote_click" data-track-location="catalogue" data-track-service={s.id}>{cat.ctaService}</a>
+            </div>
+          </article>
+        )))}
+      </div>
+    </div>
+  </div>
+</section>

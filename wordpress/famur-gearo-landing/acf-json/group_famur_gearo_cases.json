@@ -1,0 +1,431 @@
+{
+  "key": "group_famur_gearo_cases",
+  "title": "FG · Realizacje",
+  "fields": [
+    {
+      "key": "field_fg_4cd4154bab85",
+      "label": "Cases",
+      "name": "cases",
+      "instructions": "Ścieżka w treści: cases",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "type": "group",
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_fg_85c6934c8027",
+          "label": "Identyfikator / kotwica",
+          "name": "id",
+          "instructions": "Ścieżka w treści: cases.id",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_2e1d8ee60c87",
+          "label": "Tytuł",
+          "name": "title",
+          "instructions": "Ścieżka w treści: cases.title",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_8f7dffafcb37",
+          "label": "Wstęp",
+          "name": "intro",
+          "instructions": "Ścieżka w treści: cases.intro",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_cd3b54cc0a19",
+          "label": "Filter Label",
+          "name": "filter_label",
+          "instructions": "Ścieżka w treści: cases.filterLabel",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_1179dd5b295f",
+          "label": "Filters",
+          "name": "filters",
+          "instructions": "Ścieżka w treści: cases.filters",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "table",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_b347a4726e1e",
+              "label": "Klucz (id)",
+              "name": "row_key",
+              "type": "text",
+              "instructions": "Nie zmieniaj: łączy wiersz z danymi w data/structure.json",
+              "required": 1,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+              },
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_4e66f76e784f",
+              "label": "Wartość",
+              "name": "value",
+              "instructions": "Ścieżka w treści: cases.filters{}",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_c53008582221",
+          "label": "Labels",
+          "name": "labels",
+          "instructions": "Ścieżka w treści: cases.labels",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "group",
+          "layout": "block",
+          "sub_fields": [
+            {
+              "key": "field_fg_e059fd8fe12d",
+              "label": "Zakres",
+              "name": "scope",
+              "instructions": "Ścieżka w treści: cases.labels.scope",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_4c847e60d7a0",
+              "label": "Rezultat",
+              "name": "result",
+              "instructions": "Ścieżka w treści: cases.labels.result",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_1b51f37cb6b7",
+              "label": "Owner",
+              "name": "owner",
+              "instructions": "Ścieżka w treści: cases.labels.owner",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_8b9f990c2207",
+          "label": "Countries",
+          "name": "countries",
+          "instructions": "Ścieżka w treści: cases.countries",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "table",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_0b1b96d8c201",
+              "label": "Klucz (id)",
+              "name": "row_key",
+              "type": "text",
+              "instructions": "Nie zmieniaj: łączy wiersz z danymi w data/structure.json",
+              "required": 1,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+              },
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_a70bf5799099",
+              "label": "Wartość",
+              "name": "value",
+              "instructions": "Ścieżka w treści: cases.countries{}",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_547b94f57593",
+          "label": "Pozycje",
+          "name": "items",
+          "instructions": "Ścieżka w treści: cases.items. Klucz wiersza musi odpowiadać identyfikatorowi z data/structure.json.",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "block",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_007be20024c7",
+              "label": "Klucz (id)",
+              "name": "row_key",
+              "type": "text",
+              "instructions": "Nie zmieniaj: łączy wiersz z danymi w data/structure.json",
+              "required": 1,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+              },
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_67bff3f83fb3",
+              "label": "Tytuł",
+              "name": "title",
+              "instructions": "Ścieżka w treści: cases.items.title",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_f9b7ca298bd5",
+              "label": "Zakres",
+              "name": "scope",
+              "instructions": "Ścieżka w treści: cases.items.scope",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "textarea",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": "",
+              "rows": 3,
+              "new_lines": ""
+            },
+            {
+              "key": "field_fg_5c0bfd35013d",
+              "label": "Rezultat",
+              "name": "result",
+              "instructions": "Ścieżka w treści: cases.items.result",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "textarea",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": "",
+              "rows": 3,
+              "new_lines": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_2f613d98d9b8",
+          "label": "Uwaga",
+          "name": "note",
+          "instructions": "Ścieżka w treści: cases.note",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "textarea",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": "",
+          "rows": 3,
+          "new_lines": ""
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "famur-gearo-landing.php"
+      }
+    ]
+  ],
+  "menu_order": 90,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Wygenerowane przez wordpress/tools/generate.mjs. Nie edytuj ręcznie: zmiany w treści strony wprowadzaj w src/i18n lub w tym polu.",
+  "show_in_rest": 0
+}

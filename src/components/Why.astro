@@ -1,0 +1,21 @@
+---
+import type { Content } from '@/lib/content';
+import Icon from './Icon.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+const icons = ['layers', 'clock', 'gearbox', 'globe', 'shield', 'people'];
+---
+<section class="famur-gearo-section famur-gearo-section--navy" id={t.why.id} aria-labelledby="fg-why-title">
+  <div class="famur-gearo-container">
+    <div class="famur-gearo-head" data-reveal>
+      <p class="famur-gearo-eyebrow">FAMUR Gearo</p>
+      <h2 class="famur-gearo-h2" id="fg-why-title">{t.why.title}</h2>
+    </div>
+    <ul class="famur-gearo-why__grid">
+      {t.why.items.map((i: any, n: number) => (
+        <li class="famur-gearo-why__item"><Icon name={icons[n % icons.length]} /><h3>{i.title}</h3><p>{i.text}</p></li>
+      ))}
+    </ul>
+  </div>
+</section>

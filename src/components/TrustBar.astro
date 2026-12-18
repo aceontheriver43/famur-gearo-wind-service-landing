@@ -1,0 +1,18 @@
+---
+import type { Content } from '@/lib/content';
+interface Props { c: Content }
+const { c } = Astro.props;
+---
+<section class="famur-gearo-trust" aria-labelledby="fg-trust-title">
+  <div class="famur-gearo-container">
+    <h2 class="famur-gearo-trust__title" id="fg-trust-title">{c.t.trust.title}</h2>
+    <ul class="famur-gearo-trust__list">
+      {c.trust.map((i: any) => (
+        <li class="famur-gearo-trust__item" data-confirm={i.confirm ? 'true' : undefined}>
+          <span class="famur-gearo-trust__value">{i.value}</span>
+          <span class="famur-gearo-trust__label">{i.label}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

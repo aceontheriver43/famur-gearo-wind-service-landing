@@ -1,0 +1,27 @@
+---
+import type { Content } from '@/lib/content';
+import Picture from './Picture.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+const g = t.gearox;
+---
+<section class="famur-gearo-section famur-gearo-section--light" id={g.id} aria-labelledby="fg-gx-title" data-gearox>
+  <div class="famur-gearo-container">
+    <div class="famur-gearo-gx__grid">
+      <div data-reveal>
+        <p class="famur-gearo-eyebrow">{g.eyebrow}</p>
+        <h2 class="famur-gearo-h2" id="fg-gx-title">{g.title}</h2>
+        <p class="famur-gearo-lead">{g.text}</p>
+        <h3 class="famur-gearo-eyebrow" style="margin-top:2rem">{g.specTitle}</h3>
+        <dl class="famur-gearo-gx__specs">
+          {g.specs.map((s: any) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}
+        </dl>
+        <p style="margin-top:2rem"><a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="gearox" data-prefill-problem="exchange" data-prefill-component="gearbox" data-prefill-context="gearox" data-track="request_quote_click" data-track-location="gearox">{g.cta}</a></p>
+      </div>
+      <figure class="famur-gearo-gx__media famur-gearo-figure" data-reveal>
+        <Picture id="gearox-gearbox" lang={c.lang} sizes="(min-width: 900px) 46vw, 100vw" />
+      </figure>
+    </div>
+  </div>
+</section>

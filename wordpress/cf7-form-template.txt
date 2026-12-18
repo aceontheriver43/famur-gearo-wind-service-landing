@@ -1,0 +1,71 @@
+# Szablon formularza Contact Form 7 dla strony FAMUR Gearo – Wind Service Landing
+#
+# Jak użyć: Contact Form 7 → Dodaj nowy → wklej sekcję „FORMULARZ” do zakładki Formularz, sekcję „WIADOMOŚĆ E-MAIL” do zakładki Wiadomość,
+# zapisz i wpisz ID formularza w Ustawienia → FAMUR Gearo LP → „ID formularza CF7” (a tryb formularza przełącz na „Wysyłka na serwer”).
+# Strona renderuje własny kod HTML formularza; CF7 odbiera dane przez REST (contact-form-7/v1/contact-forms/{id}/feedback), waliduje je
+# i wysyła e-mail. Nazwy pól poniżej muszą się zgadzać z atrybutami name w formularzu strony. Pola typu select są tu tekstowe,
+# bo to strona decyduje o liście opcji (w dwóch językach), a CF7 ma tylko przyjąć wartość.
+# Odbiorca, adres nadawcy i temat wymagają decyzji FAMUR; poniżej są wartości robocze do zmiany.
+# Nie testowano na działającej instalacji WordPress / Contact Form 7 (patrz wordpress/migration-guide.md, sekcja „Ograniczenia”).
+
+=== FORMULARZ ===
+[text* name]
+[text company]
+[email* email]
+[text problem]
+[textarea* message]
+[tel phone]
+[text country]
+[text manufacturer]
+[text model]
+[text component]
+[text componentModel]
+[number turbineCount min:1]
+[text date]
+[text status]
+[file attachments limit:5mb filetypes:pdf|jpg|jpeg|png]
+[hidden context]
+[hidden service]
+[hidden page]
+[hidden utm]
+[hidden formLang]
+[text website]
+[acceptance consent] Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. [/acceptance]
+
+=== WIADOMOŚĆ E-MAIL ===
+Do: [DO UZUPEŁNIENIA przez FAMUR: adres skrzynki obsługującej zapytania]
+Od: FAMUR Gearo – formularz <wordpress@twoja-domena.pl>
+Temat: [FAMUR Gearo LP] Zapytanie: [problem] ([formLang])
+Odpowiedz na: [email]
+
+Imię i nazwisko: [name]
+Firma: [company]
+E-mail: [email]
+Telefon: [phone]
+Kraj: [country]
+
+Czego dotyczy zapytanie: [problem]
+Kontekst (sekcja strony): [context]
+Usługa: [service]
+
+Turbina: [manufacturer] [model]
+Liczba turbin: [turbineCount]
+Komponent: [component] [componentModel]
+Termin: [date]
+Stan sprawy: [status]
+
+Wiadomość:
+[message]
+
+--
+Strona: [page]
+UTM: [utm]
+Język formularza: [formLang]
+Zgoda na kontakt: [consent]
+Załączniki: [attachments]
+
+=== UWAGI ===
+- Pole „website” to pułapka antyspamowa (honeypot): zostaje puste. Jeśli wtyczka antyspamowa (np. CF7 Honeypot) jest zainstalowana, zastąp je jej tagiem.
+- Dla CAPTCHA/Turnstile/reCAPTCHA użyj integracji dostępnej w CF7 po decyzji FAMUR (klucze trzymaj w ustawieniach WordPressa, nie w kodzie strony).
+- Treść zgody (RODO) i link do polityki prywatności pochodzą z pól ACF „Kontakt i formularz” oraz z ustawienia „Adres polityki prywatności”.
+- Pole „attachments”: CF7 przyjmuje jeden plik na tag. Strona pozwala wybrać kilka; do decyzji, czy w pierwszym wdrożeniu przyjmujemy załączniki.

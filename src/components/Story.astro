@@ -1,0 +1,33 @@
+---
+import type { Content } from '@/lib/content';
+import Picture from './Picture.astro';
+import { image } from '@/lib/content';
+interface Props { c: Content; storyKey: string; theme: 'light' | 'mist' | 'navy'; flip?: boolean; img: string; problem: string; component: string }
+const { c, storyKey, theme, flip = false, img, problem, component } = Astro.props;
+const s = c.stories.find((x: any) => x.key === storyKey)!;
+const meta = image(img)!;
+const portrait = meta.ratio < 1;
+---
+<section class={`famur-gearo-section famur-gearo-section--${theme}`} id={s.id} aria-labelledby={`fg-story-${storyKey}`} data-story={storyKey}>
+  <div class="famur-gearo-container">
+    <div class={`famur-gearo-story__grid ${flip ? 'famur-gearo-story--flip' : ''}`}>
+      <div class="famur-gearo-story__text" data-reveal>
+        <p class="famur-gearo-eyebrow">{s.eyebrow}</p>
+        <h2 class="famur-gearo-h2" id={`fg-story-${storyKey}`}>{s.title}</h2>
+        <p class="famur-gearo-story__body">{s.text}</p>
+        <ul class="famur-gearo-story__points">
+          {s.points.map((p: string) => <li>{p}</li>)}
+        </ul>
+        <div class="famur-gearo-story__actions">
+          <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${c.t.contact.id}`} data-cta={`story-${storyKey}`} data-prefill-problem={problem} data-prefill-component={component} data-prefill-context={`story:${storyKey}`} data-track="request_quote_click" data-track-location={`story_${storyKey}`}>{s.cta}</a>
+          {s.serviceItems.length > 0 && (
+            <a class="famur-gearo-btn famur-gearo-btn--text" href={`#svc-${s.serviceItems[0].id}`} data-service-link={s.serviceItems[0].id} data-track="service_selected" data-track-service={s.serviceItems[0].id} data-track-origin={`story_${storyKey}`}>{c.t.ui.readMore}</a>
+          )}
+        </div>
+      </div>
+      <figure class="famur-gearo-story__media famur-gearo-figure" data-portrait={portrait ? 'true' : undefined} data-reveal>
+        <Picture id={img} lang={c.lang} sizes="(min-width: 900px) 46vw, 100vw" />
+      </figure>
+    </div>
+  </div>
+</section>

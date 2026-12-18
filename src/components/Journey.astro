@@ -1,0 +1,87 @@
+---
+import type { Content } from '@/lib/content';
+import TurbinePoster from './TurbinePoster.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+const j = t.journey;
+// Do której sekcji prowadzi link w danym etapie podróży
+const stepTarget: Record<string, string> = {
+  gearbox: t.stories.gearbox.id,
+  'gearbox-exploded': t.stories.gearbox.id,
+  'main-shaft': t.stories.shaft.id,
+  'main-shaft-exploded': t.stories.shaft.id,
+  'service-view': t.stories.uptower.id,
+  'other-areas': t.stories.blades.id,
+};
+const total = c.states.length;
+---
+<section class="famur-gearo-journey" id={j.id} aria-labelledby="fg-journey-title" data-journey data-mode="static" style={`--fg-steps:${total}`}>
+  <div class="famur-gearo-container famur-gearo-journey__head">
+    <p class="famur-gearo-eyebrow">FAMUR Gearo</p>
+    <h2 class="famur-gearo-h2" id="fg-journey-title">{j.title}</h2>
+    <p class="famur-gearo-lead">{j.intro}</p>
+    <a class="famur-gearo-btn famur-gearo-btn--text famur-gearo-journey__skip" href={`#${t.catalogue.id}`} data-journey-skip>{t.ui.skipJourney}</a>
+  </div>
+
+  <div class="famur-gearo-journey__track" data-journey-track>
+    <div class="famur-gearo-journey__stage" data-journey-stage>
+      <div class="famur-gearo-journey__poster"><TurbinePoster variant="journey" label={j.title} /></div>
+      <div class="famur-gearo-journey__canvas" data-journey-canvas aria-hidden="true"></div>
+      <div class="famur-gearo-journey__hotspots" data-journey-hotspots>
+        {c.hotspots.map((h: any) => (
+          <button type="button" class="famur-gearo-hotspot" data-hotspot={h.id} data-hidden="true" aria-pressed="false" aria-label={h.label}><span>{h.label}</span></button>
+        ))}
+      </div>
+      <div class="famur-gearo-journey__overlay">
+        <div class="famur-gearo-container">
+          <ol class="famur-gearo-journey__steps" data-journey-steps>
+            {c.states.map((s: any, i: number) => (
+              <li class="famur-gearo-journey__step" data-step={s.id} data-index={i} data-active={i === 0 ? 'true' : 'false'}>
+                <p class="famur-gearo-journey__count"><span class="famur-gearo-sr-only">{t.ui.journeyProgress} </span>{String(i + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}</p>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+                {stepTarget[s.id] && <a class="famur-gearo-btn famur-gearo-btn--text" href={`#${stepTarget[s.id]}`} data-track="service_selected" data-track-origin="journey" data-track-step={s.id}>{t.ui.readMore}</a>}
+                {s.id === 'final' && <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="journey" data-prefill-context="journey:final" data-track="request_quote_click" data-track-location="journey">{t.ui.requestQuote}</a>}
+              </li>
+            ))}
+          </ol>
+          <div class="famur-gearo-journey__hud" data-journey-hud>
+            <div class="famur-gearo-journey__dots" role="group" aria-label={j.title}>
+              {c.states.map((s: any, i: number) => (
+                <button type="button" class="famur-gearo-journey__dot" data-go={i} aria-label={`${t.ui.journeyProgress} ${i + 1} ${t.ui.of} ${total}: ${s.title}`} aria-current={i === 0 ? 'step' : undefined}></button>
+              ))}
+            </div>
+            <p class="famur-gearo-journey__legend">{t.ui.modelDisclaimer}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="famur-gearo-container famur-gearo-explore" data-explore>
+    <h3 class="famur-gearo-explore__title">{j.hotspotsTitle}</h3>
+    <p class="famur-gearo-explore__hint">{j.hotspotsHint}</p>
+    <div class="famur-gearo-explore__grid">
+      <div class="famur-gearo-explore__tabs" role="group" aria-label={j.hotspotsTitle}>
+        {c.hotspots.map((h: any, i: number) => (
+          <button type="button" class="famur-gearo-explore__tab" data-explore-tab={h.id} aria-pressed={i === 0 ? 'true' : 'false'} aria-controls={`fg-explore-${h.id}`}>{h.label}</button>
+        ))}
+      </div>
+      <div class="famur-gearo-explore__panels">
+        {c.hotspots.map((h: any, i: number) => (
+          <div class="famur-gearo-explore__panel" id={`fg-explore-${h.id}`} data-explore-panel={h.id} hidden={i !== 0 ? true : undefined}>
+            <h3>{h.title}</h3>
+            <p>{h.text}</p>
+            <div class="famur-gearo-explore__chips">
+              {(h.services as string[]).map((sid) => c.services[sid] && (
+                <a class="famur-gearo-badge" href={`#svc-${sid}`} data-service-link={sid} data-track="service_selected" data-track-service={sid} data-track-origin="hotspot">{c.services[sid].title}</a>
+              ))}
+            </div>
+            <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="hotspot" data-prefill-component={h.component} data-prefill-context={`hotspot:${h.id}`} data-track="request_quote_click" data-track-location="hotspot" data-track-component={h.id}>{j.hotspotCta}</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

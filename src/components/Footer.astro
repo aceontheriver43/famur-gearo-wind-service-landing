@@ -1,0 +1,17 @@
+---
+import type { Content } from '@/lib/content';
+import { config, IS_TEST_ENV } from '@/lib/content';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+---
+<footer class="famur-gearo-footer">
+  <div class="famur-gearo-container famur-gearo-footer__in">
+    <p>{t.footer.company}</p>
+    <nav class="famur-gearo-footer__links" aria-label="Footer">
+      {config.privacyUrl ? <a href={config.privacyUrl}>{t.footer.privacy}</a> : <span>{t.footer.privacy}</span>}
+      <a href="#top">{t.footer.backToTop}</a>
+    </nav>
+    {IS_TEST_ENV && <p class="famur-gearo-footer__legal">{t.footer.legal}</p>}
+  </div>
+</footer>

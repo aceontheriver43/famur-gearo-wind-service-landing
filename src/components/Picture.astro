@@ -1,0 +1,43 @@
+---
+import { BASE, image, imageVisible } from '@/lib/content';
+import type { Lang } from '@/lib/content';
+interface Props {
+  id: string;
+  lang: Lang;
+  sizes?: string;
+  loading?: 'lazy' | 'eager';
+  class?: string;
+  alt?: string;
+  fetchpriority?: 'high' | 'low' | 'auto';
+}
+const { id, lang, sizes = '(min-width: 900px) 50vw, 100vw', loading = 'lazy', class: cls = '', alt, fetchpriority } = Astro.props;
+const meta = image(id)!;
+const widths = [...meta.widths].sort((a, b) => a - b);
+const srcset = widths.map((w) => `${BASE}assets/img/${id}-${w}.webp ${w}w`).join(', ');
+const largest = widths[widths.length - 1];
+const w = largest;
+const h = Math.round(largest / meta.ratio);
+const visible = imageVisible(meta);
+// Tekst pola zastępczego: techniczny, tylko dla publicznego środowiska testowego (zdjęcie czeka na zgodę FAMUR).
+const placeholderLabel = lang === 'pl' ? 'Zdjęcie w trakcie zatwierdzania' : 'Photo pending approval';
+---
+{!visible ? (
+  <div class={`famur-gearo-pic famur-gearo-pic--placeholder ${cls}`} role="img" aria-label={alt ?? meta.alt[lang]} style={`aspect-ratio: ${w} / ${h}`} data-asset={id} data-asset-status="placeholder">
+    <span aria-hidden="true">{placeholderLabel}</span>
+  </div>
+) : (
+<img
+  class={`famur-gearo-pic ${cls}`}
+  src={`${BASE}assets/img/${id}-${largest}.webp`}
+  srcset={srcset}
+  sizes={sizes}
+  width={w}
+  height={h}
+  alt={alt ?? meta.alt[lang]}
+  loading={loading}
+  decoding="async"
+  fetchpriority={fetchpriority}
+  data-asset={id}
+  data-asset-status={meta.status}
+/>
+)}

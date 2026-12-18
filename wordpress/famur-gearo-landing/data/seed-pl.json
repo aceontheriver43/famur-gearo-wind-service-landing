@@ -1,0 +1,1375 @@
+{
+ "fg_lang": "pl",
+ "fg_alt_url": "",
+ "meta": {
+  "title": "Serwis i remonty przekładni turbin wiatrowych | FAMUR Gearo",
+  "description": "Remonty przekładni i wałów głównych, naprawy up-tower, wymiana komponentów i diagnostyka turbin wiatrowych. Własny zakład i stacja prób. Zapytaj o ofertę.",
+  "og_title": "FAMUR Gearo: przekładnie i główne komponenty turbin wiatrowych",
+  "og_description": "Diagnostyka, remont, wymiana i serwis. Od inspekcji w gondoli po próby przekładni pod obciążeniem.",
+  "og_image_alt": "Turbiny wiatrowe na polu"
+ },
+ "ui": {
+  "skip_to_content": "Przejdź do treści",
+  "skip_journey": "Pomiń animację i przejdź do usług",
+  "request_quote": "Poproś o ofertę",
+  "request_quote_short": "Oferta",
+  "menu": "Menu",
+  "menu_close": "Zamknij menu",
+  "lang_switch": "Zmień język na angielski",
+  "lang_current": "PL",
+  "lang_other": "EN",
+  "scroll_progress": "Postęp przewijania strony",
+  "floating_cta": "Potrzebujesz wsparcia technicznego?",
+  "floating_cta_action": "Opisz problem",
+  "close": "Zamknij",
+  "read_more": "Zobacz zakres",
+  "source": "Źródło",
+  "performed_by": "Realizuje",
+  "demo_badge": "Wersja testowa",
+  "demo_notice": "Wersja testowa strony. Model 3D jest poglądowy i nie przedstawia konstrukcji FAMUR Gearo.",
+  "model_disclaimer": "Model 3D jest poglądowy: ilustruje układ turbiny, nie konstrukcję konkretnych urządzeń.",
+  "no_webgl": "Nie udało się uruchomić widoku 3D. Poniżej ten sam zakres usług w formie tekstu.",
+  "reduced_motion": "Wyłączyliśmy animację zgodnie z ustawieniami systemu. Wybierz element układu, aby zobaczyć zakres usług.",
+  "journey_progress": "Etap",
+  "of": "z",
+  "next": "Dalej",
+  "prev": "Wstecz",
+  "all": "Wszystkie",
+  "owners": [
+   {
+    "row_key": "famur-gearo",
+    "value": "FAMUR Gearo"
+   },
+   {
+    "row_key": "total-wind",
+    "value": "Total Wind PL (Grupa FAMUR Gearo)"
+   },
+   {
+    "row_key": "windhunter-service",
+    "value": "windhunter service (Grupa FAMUR Gearo)"
+   },
+   {
+    "row_key": "windhunter-academy",
+    "value": "windhunter academy (Grupa FAMUR Gearo)"
+   }
+  ],
+  "components": [
+   {
+    "row_key": "gearbox",
+    "value": "Przekładnia główna"
+   },
+   {
+    "row_key": "main-shaft",
+    "value": "Wał główny"
+   },
+   {
+    "row_key": "main-bearing",
+    "value": "Łożyska wału głównego"
+   },
+   {
+    "row_key": "hss",
+    "value": "Wał szybkoobrotowy (HSS)"
+   },
+   {
+    "row_key": "generator",
+    "value": "Generator"
+   },
+   {
+    "row_key": "blades",
+    "value": "Łopaty"
+   },
+   {
+    "row_key": "tower",
+    "value": "Wieża"
+   },
+   {
+    "row_key": "other",
+    "value": "Inne / nie wiem"
+   }
+  ]
+ },
+ "nav": {
+  "aria": "Nawigacja główna",
+  "items": [
+   {
+    "id": "solutions",
+    "label": "Rozwiązania",
+    "href": "#rozwiazania"
+   },
+   {
+    "id": "services",
+    "label": "Usługi",
+    "href": "#uslugi"
+   },
+   {
+    "id": "technology",
+    "label": "Technologia",
+    "href": "#technologia"
+   },
+   {
+    "id": "cases",
+    "label": "Realizacje",
+    "href": "#realizacje"
+   },
+   {
+    "id": "contact",
+    "label": "Kontakt",
+    "href": "#kontakt"
+   }
+  ]
+ },
+ "hero": {
+  "eyebrow": "FAMUR Gearo · serwis energetyki wiatrowej",
+  "title": "Przekładnie i główne komponenty turbin wiatrowych: diagnostyka, remont, serwis",
+  "lead": "Remontujemy przekładnie i wały główne we własnym zakładzie w Katowicach, wymieniamy łożyska i wały HSS w gondoli, a przekładnie sprawdzamy na stanowisku prób pod obciążeniem.",
+  "cta_primary": "Poproś o ofertę",
+  "cta_secondary": "Wybierz swój problem",
+  "scroll_hint": "Przewiń, aby zajrzeć do gondoli",
+  "scene_label": "Poglądowy model turbiny wiatrowej",
+  "chips": [
+   {
+    "text": "Remonty przekładni"
+   },
+   {
+    "text": "Wały główne"
+   },
+   {
+    "text": "Serwis up-tower"
+   },
+   {
+    "text": "Przekładnie zamienne"
+   }
+  ]
+ },
+ "trust": {
+  "title": "Fakty, nie deklaracje",
+  "items": [
+   {
+    "id": "experience",
+    "value": "40+",
+    "label": "lat doświadczenia w projektowaniu, produkcji i remontach przekładni"
+   },
+   {
+    "id": "installed",
+    "value": "1 000+",
+    "label": "zainstalowanych turbin (Total Wind PL, Grupa FAMUR Gearo)"
+   },
+   {
+    "id": "teams",
+    "value": "20",
+    "label": "niezależnych zespołów serwisowych w Europie"
+   },
+   {
+    "id": "udt",
+    "value": "UDT",
+    "label": "autoryzowany serwis turbin wiatrowych w Polsce"
+   },
+   {
+    "id": "iso",
+    "value": "ISO",
+    "label": "9001 · 14001 · 45001"
+   }
+  ]
+ },
+ "problem": {
+  "id": "rozwiazania",
+  "title": "Co się dzieje z Twoją turbiną?",
+  "intro": "Wybierz sytuację najbliższą Twojej. Pokażemy, które usługi mogą pomóc, i przygotujemy zapytanie z opisem problemu.",
+  "options": [
+   {
+    "row_key": "suspected-damage",
+    "label": "Podejrzewam uszkodzenie przekładni lub łożysk",
+    "hint": "Zaczynamy od inspekcji i diagnostyki, żeby ustalić stan i zakres prac."
+   },
+   {
+    "row_key": "overhaul",
+    "label": "Przekładnia wymaga remontu",
+    "hint": "Remont w zakładzie z kontrolą wymiarową i próbą pod obciążeniem."
+   },
+   {
+    "row_key": "exchange",
+    "label": "Potrzebuję przekładni zamiennej lub wymiany komponentu",
+    "hint": "Dostawa i wymiana przez techników serwisu, z dostępem do własnych przekładni zamiennych."
+   },
+   {
+    "row_key": "shaft-bearing",
+    "label": "Uszkodzony wał główny lub łożysko",
+    "hint": "Regeneracja wału napawaniem laserowym albo wymiana łożysk w gondoli."
+   },
+   {
+    "row_key": "uptower",
+    "label": "Chcę naprawić układ napędowy bez zdejmowania przekładni",
+    "hint": "Wymiana łożysk i wału HSS oraz osiowanie bezpośrednio w turbinie."
+   },
+   {
+    "row_key": "om",
+    "label": "Szukam serwisu lub kontraktu O&M dla farmy",
+    "hint": "Przeglądy, naprawy awaryjne i kontrakty dopasowane do zakresu potrzeb."
+   },
+   {
+    "row_key": "blades-tower",
+    "label": "Łopaty lub wieża wymagają inspekcji",
+    "hint": "Inspekcje i naprawy na wysokości, w tym weryfikacja instalacji odgromowej."
+   },
+   {
+    "row_key": "monitoring",
+    "label": "Chcę wcześniej wykrywać awarie",
+    "hint": "Monitoring drgań, temperatury, smarowania i zanieczyszczeń oleju."
+   }
+  ],
+  "result_title": "Usługi, które mogą pasować",
+  "result_note": "Zakres potwierdzamy po analizie zgłoszenia. Wynik wyboru nie jest ofertą ani diagnozą.",
+  "cta": "Opisz problem w zapytaniu",
+  "reset": "Wybierz inną sytuację"
+ },
+ "journey": {
+  "id": "turbina",
+  "title": "Wewnątrz turbiny wiatrowej",
+  "intro": "Przewijaj stronę, aby wejść do gondoli. Każdy etap pokazuje element układu napędowego i usługi, które wokół niego realizujemy.",
+  "legend_title": "Zakres usług",
+  "hotspots_title": "Wybierz element turbiny",
+  "hotspots_hint": "Kliknij punkt na modelu albo wybierz element z listy.",
+  "states": [
+   {
+    "row_key": "overview",
+    "title": "Turbina w całości",
+    "text": "Wieża, gondola, piasta i łopaty. Największa część naszych usług dotyczy układu napędowego w gondoli."
+   },
+   {
+    "row_key": "nacelle",
+    "title": "Gondola",
+    "text": "Tu pracuje układ napędowy: łożyska, wał główny, przekładnia, wał szybkoobrotowy i generator."
+   },
+   {
+    "row_key": "cutaway",
+    "title": "Przekrój gondoli",
+    "text": "Zdejmujemy obudowę, żeby pokazać układ napędowy w kolejności przepływu momentu."
+   },
+   {
+    "row_key": "drivetrain",
+    "title": "Układ napędowy",
+    "text": "Wał główny na łożyskach przenosi moment z piasty do przekładni. Za przekładnią pracuje wał HSS połączony z generatorem."
+   },
+   {
+    "row_key": "gearbox",
+    "title": "Przekładnia główna",
+    "text": "Remontujemy ją w zakładzie w Katowicach i sprawdzamy na stanowisku prób. Produkujemy też własną przekładnię GearoX 2.0 do turbin do 2 MW."
+   },
+   {
+    "row_key": "gearbox-exploded",
+    "title": "Remont element po elemencie",
+    "text": "Demontaż, wizualna inspekcja, pomiary łożysk, uzębień i korpusu, badania materiałowe, raport techniczny. Dopiero potem wycena i zakres naprawy."
+   },
+   {
+    "row_key": "main-shaft",
+    "title": "Wał główny i łożyska",
+    "text": "Wał przenosi obciążenia z wirnika. Zużyte powierzchnie i gniazda łożysk można odtworzyć w zakładzie lub wymienić łożyska w gondoli."
+   },
+   {
+    "row_key": "main-shaft-exploded",
+    "title": "Regeneracja wału",
+    "text": "Zrobotyzowane napawanie laserowe odtwarza zużyte powierzchnie wałów o średnicy do 2 500 mm i masie do 20 t, z niewielkim wpływem cieplnym na element."
+   },
+   {
+    "row_key": "service-view",
+    "title": "Naprawy w gondoli",
+    "text": "Wymiana łożysk, wału HSS i osiowanie układu napędowego prowadzimy bezpośrednio w turbinie, bez demontażu przekładni."
+   },
+   {
+    "row_key": "other-areas",
+    "title": "Łopaty, wieża i monitoring",
+    "text": "Zespoły w dostępie linowym inspekcjonują łopaty i wieżę. System CMS śledzi drgania, temperaturę, smarowanie i zanieczyszczenia."
+   },
+   {
+    "row_key": "reassembly",
+    "title": "Z powrotem w całość",
+    "text": "Zregenerowane lub nowe elementy wracają do układu. Przekładnie przed zwrotem do klienta przechodzą próby pod obciążeniem."
+   },
+   {
+    "row_key": "final",
+    "title": "Opisz swoją turbinę",
+    "text": "Podaj producenta, model i objawy. Odpowiemy, jaki zakres prac ma sens i od czego zacząć."
+   }
+  ],
+  "hotspots": [
+   {
+    "row_key": "blades",
+    "label": "Łopaty i piasta",
+    "title": "Łopaty",
+    "text": "Inspekcje zewnętrzne i wewnętrzne, weryfikacja instalacji odgromowej, ochrona krawędzi natarcia, naprawy laminatu i prace na połączeniu łopata–piasta. Realizuje windhunter service."
+   },
+   {
+    "row_key": "main-bearing",
+    "label": "Łożyska wału głównego",
+    "title": "Łożyska układu napędowego",
+    "text": "Wymiana łożysk w gondoli oraz inspekcje boroskopowe łożysk wału głównego i łopat bez demontażu."
+   },
+   {
+    "row_key": "main-shaft",
+    "label": "Wał główny",
+    "title": "Wał główny",
+    "text": "Regeneracja zużytych powierzchni napawaniem laserowym i obróbką mechaniczną albo wymiana wału wraz z demontażem wirnika i przekładni."
+   },
+   {
+    "row_key": "gearbox",
+    "label": "Przekładnia główna",
+    "title": "Przekładnia główna",
+    "text": "Remonty, próby pod obciążeniem, własna przekładnia GearoX 2.0 i przekładnie zamienne w magazynie."
+   },
+   {
+    "row_key": "hss",
+    "label": "Wał HSS",
+    "title": "Wał szybkoobrotowy (HSS)",
+    "text": "Wymiana elementów HSS bezpośrednio w turbinie oraz ocena łożysk HSS inspekcją boroskopową."
+   },
+   {
+    "row_key": "generator",
+    "label": "Generator",
+    "title": "Generator",
+    "text": "Dostawa i wymiana głównych komponentów oraz remonty mechaniczne, elektryczne i hydrauliczne."
+   },
+   {
+    "row_key": "tower",
+    "label": "Wieża",
+    "title": "Wieża",
+    "text": "Inspekcje i naprawy powłok wieży, uszczelnianie kołnierzy i czyszczenie wewnętrzne oraz zewnętrzne w dostępie linowym."
+   },
+   {
+    "row_key": "cms",
+    "label": "Monitoring CMS",
+    "title": "Monitoring stanu (CMS)",
+    "text": "Drgania, temperatura, smarowanie i zanieczyszczenia oleju, analiza danych i rekomendacje serwisowe."
+   }
+  ],
+  "hotspot_cta": "Zapytaj o ten element"
+ },
+ "stories": [
+  {
+   "row_key": "gearbox",
+   "id": "remonty-przekladni",
+   "eyebrow": "Przekładnie",
+   "title": "Remont przekładni od oględzin po próbę pod obciążeniem",
+   "text": "Przekładnię rozbieramy, oceniamy i mierzymy, a dopiero potem przedstawiamy raport techniczny i wycenę. Naprawy prowadzimy we własnym zakładzie, który ma obróbkę mechaniczną, obróbkę cieplną i kontrolę na maszynach pomiarowych ZEISS.",
+   "points": [
+    {
+     "text": "Raport techniczny i wycena przed rozpoczęciem remontu"
+    },
+    {
+     "text": "Regeneracja lub wymiana elementów, wymiana łożysk, ponowne szlifowanie uzębień"
+    },
+    {
+     "text": "Docieranie i badania na stanowisku prób"
+    }
+   ],
+   "services": [
+    {
+     "text": "gearbox-overhaul"
+    },
+    {
+     "text": "gearbox-testing"
+    }
+   ],
+   "cta": "Zapytaj o remont przekładni"
+  },
+  {
+   "row_key": "shaft",
+   "id": "walki-glowne",
+   "eyebrow": "Wały główne i łożyska",
+   "title": "Wał główny: regeneracja zamiast czekania na nowy",
+   "text": "Zrobotyzowane stanowisko do napawania laserowego odtwarza zużyte powierzchnie i gniazda łożysk. Napawanie ogranicza wpływ cieplny na materiał, a obróbka i pomiary kończą proces.",
+   "points": [
+    {
+     "text": "Elementy do Ø 2 500 mm, długości 4 000 mm i masy 20 t"
+    },
+    {
+     "text": "Hartowanie laserowe powierzchniowe do ok. 1,5 mm"
+    },
+    {
+     "text": "Wymiana wału i łożysk, gdy regeneracja nie wystarcza"
+    }
+   ],
+   "services": [
+    {
+     "text": "main-shaft"
+    }
+   ],
+   "cta": "Zapytaj o wał główny"
+  },
+  {
+   "row_key": "uptower",
+   "id": "serwis-up-tower",
+   "eyebrow": "Serwis up-tower",
+   "title": "Naprawy w gondoli, bez zdejmowania przekładni",
+   "text": "Wymianę łożysk, elementów wału HSS i osiowanie układu napędowego wykonujemy bezpośrednio w turbinie. Przekładnia GearoX 2.0 ma dzielony korpus części walcowej, który ułatwia takie prace.",
+   "points": [
+    {
+     "text": "Wymiana łożysk układu napędowego"
+    },
+    {
+     "text": "Wymiana elementów wału HSS w turbinie"
+    },
+    {
+     "text": "Precyzyjne osiowanie układu napędowego"
+    }
+   ],
+   "services": [
+    {
+     "text": "uptower"
+    }
+   ],
+   "cta": "Zapytaj o naprawę up-tower"
+  },
+  {
+   "row_key": "exchange",
+   "id": "wymiana-komponentow",
+   "eyebrow": "Wymiana komponentów",
+   "title": "Przekładnia zamienna zamiast czekania na produkcję nowej",
+   "text": "Dostarczamy główne komponenty i wymieniamy je siłami techników serwisu. Mamy dostęp do przekładni zamiennych wytwarzanych we własnym zakładzie. Dostępność dla konkretnego typu turbiny potwierdzamy w odpowiedzi na zapytanie.",
+   "points": [
+    {
+     "text": "Dostawa głównych komponentów, w tym przekładni zamiennych"
+    },
+    {
+     "text": "Wymiana na turbinie przez wykwalifikowanych techników"
+    },
+    {
+     "text": "Zaplecze remontowe: mechaniczne, elektryczne i hydrauliczne"
+    }
+   ],
+   "services": [
+    {
+     "text": "component-exchange"
+    }
+   ],
+   "cta": "Zapytaj o wymianę komponentu"
+  },
+  {
+   "row_key": "diagnostics",
+   "id": "diagnostyka",
+   "eyebrow": "Diagnostyka i monitoring",
+   "title": "Zobacz wnętrze przekładni bez demontażu",
+   "text": "Inspekcja boroskopowa pozwala ocenić łożyska i uzębienia bez rozbierania przekładni. Wyniki pomagają zdecydować o dalszej eksploatacji i zaplanować prace. System CMS uzupełnia je ciągłą obserwacją pracy turbiny.",
+   "points": [
+    {
+     "text": "Inspekcje przekładni głównych, łożysk wałów głównych i łopat"
+    },
+    {
+     "text": "Raport z inspekcji i propozycje remontu lub modernizacji"
+    },
+    {
+     "text": "Monitoring drgań, temperatury, smarowania i zanieczyszczeń"
+    }
+   ],
+   "services": [
+    {
+     "text": "diagnostics"
+    },
+    {
+     "text": "cms"
+    }
+   ],
+   "cta": "Zapytaj o inspekcję"
+  },
+  {
+   "row_key": "blades",
+   "id": "lopaty-i-inne",
+   "eyebrow": "Łopaty i pozostałe usługi Grupy",
+   "title": "Łopaty, wieża i usługi towarzyszące",
+   "text": "Spółki Grupy FAMUR Gearo obsługują także inspekcje i naprawy łopat, prace linowe, montaż turbin, pomiary wiatru i szkolenia GWO. To odrębne kompetencje: przy każdej usłudze podajemy, kto ją realizuje.",
+   "points": [
+    {
+     "text": "Inspekcje i naprawy łopat oraz prace w dostępie linowym (windhunter service)"
+    },
+    {
+     "text": "Transport, instalacja i serwis turbin (Total Wind PL)"
+    },
+    {
+     "text": "Szkolenia GWO (windhunter academy)"
+    }
+   ],
+   "services": [
+    {
+     "text": "blade-service"
+    },
+    {
+     "text": "rope-access"
+    },
+    {
+     "text": "installation"
+    }
+   ],
+   "cta": "Zapytaj o łopaty i wieżę"
+  }
+ ],
+ "catalogue": {
+  "id": "uslugi",
+  "title": "Katalog usług",
+  "intro": "Wybierz usługę, aby zobaczyć zakres. Każdą z nich możesz od razu wpisać w zapytanie.",
+  "groups": [
+   {
+    "row_key": "gearboxes",
+    "value": "Przekładnie"
+   },
+   {
+    "row_key": "shafts",
+    "value": "Wały główne i łożyska"
+   },
+   {
+    "row_key": "turbine-service",
+    "value": "Serwis turbin"
+   },
+   {
+    "row_key": "height",
+    "value": "Łopaty i prace na wysokości"
+   },
+   {
+    "row_key": "group",
+    "value": "Pozostałe usługi Grupy"
+   }
+  ],
+  "scope_title": "Zakres",
+  "cta_service": "Zapytaj o tę usługę",
+  "services": [
+   {
+    "row_key": "gearbox-overhaul",
+    "title": "Remonty przekładni turbin wiatrowych",
+    "summary": "Pełny remont w zakładzie: oględziny, demontaż, pomiary, naprawa lub wymiana elementów, montaż i próby.",
+    "scope": [
+     {
+      "text": "Oględziny przed demontażem, demontaż i wizualna inspekcja podzespołów"
+     },
+     {
+      "text": "Pomiary węzłów łożyskowych, elementów uzębionych i korpusu, badania materiałowe"
+     },
+     {
+      "text": "Raport techniczny i wycena przed rozpoczęciem remontu"
+     },
+     {
+      "text": "Regeneracja lub wymiana elementów, wymiana łożysk, optymalizacja mikrogeometrii przez ponowne szlifowanie uzębień"
+     },
+     {
+      "text": "Regeneracja czopów, gniazd łożyskowych i korpusu przekładni"
+     },
+     {
+      "text": "Docieranie i badania na stanowisku prób"
+     }
+    ],
+    "proof": "Remont obejmuje własną obróbkę mechaniczną i cieplną oraz kontrolę uzębień na maszynach pomiarowych ZEISS."
+   },
+   {
+    "row_key": "gearbox-testing",
+    "title": "Próby i docieranie przekładni pod obciążeniem",
+    "summary": "Przekładnie nowe i po remoncie sprawdzamy na własnym stanowisku prób przed zwrotem do klienta.",
+    "scope": [
+     {
+      "text": "Próby pod obciążeniem"
+     },
+     {
+      "text": "Pomiary drgań i temperatur"
+     },
+     {
+      "text": "Kontrola ciśnienia w układzie smarowania"
+     },
+     {
+      "text": "Pomiar natężenia dźwięku"
+     },
+     {
+      "text": "Zwrot energii do sieci"
+     },
+     {
+      "text": "Ocena stanu technicznego"
+     }
+    ],
+    "proof": "Moc znamionowa stanowiska 5,4 MW, moc szczytowa do 8,0 MW."
+   },
+   {
+    "row_key": "gearbox-manufacturing",
+    "title": "Produkcja przekładni: GearoX 2.0",
+    "summary": "Własna przekładnia główna do turbin o mocy do 2 MW, zaprojektowana według IEC 61400-4.",
+    "scope": [
+     {
+      "text": "Moc znamionowa 2 000 kW, przełożenie 100,536 z możliwością dostosowania do aplikacji"
+     },
+     {
+      "text": "Klasyczny podział korpusu części walcowej, który umożliwia prace up-tower bez demontażu całej przekładni"
+     },
+     {
+      "text": "Zgodność: Vestas V80, V90, V100 oraz Gamesa G80, G87, G90, G97"
+     },
+     {
+      "text": "Możliwość wyposażenia w filtrację bocznikową, wibrodiagnostykę i systemy klasy CMS"
+     },
+     {
+      "text": "Masa 15 350 kg, 310 l oleju, temperatura pracy od −20°C do +45°C wewnątrz gondoli"
+     }
+    ],
+    "proof": "Pierwsza polska przekładnia główna do turbin wiatrowych o mocy do 2 MW, wyprodukowana w 2024 r."
+   },
+   {
+    "row_key": "engineering",
+    "title": "Inżynieria i analiza przyczyn awarii",
+    "summary": "Ustalamy, dlaczego przekładnia się uszkodziła, i modyfikujemy konstrukcję tak, by usunąć przyczynę.",
+    "scope": [
+     {
+      "text": "Analiza przyczyn awarii"
+     },
+     {
+      "text": "Projektowanie i modernizacja przekładni, inżynieria odwrotna"
+     },
+     {
+      "text": "Obliczenia sprawdzające: wytrzymałość materiałów, przepływ ciepła, mechanika płynów"
+     },
+     {
+      "text": "Doradztwo w zakresie napraw i wsparcie inżynierskie przy ewentualnych roszczeniach"
+     },
+     {
+      "text": "Autorskie systemy diagnostyczne w konfiguracji uzgodnionej z klientem"
+     }
+    ],
+    "proof": "Projekty powstają w środowisku CAD 3D, a rozwiązania weryfikujemy m.in. metodą elementów skończonych."
+   },
+   {
+    "row_key": "main-shaft",
+    "title": "Regeneracja wałów głównych",
+    "summary": "Zużyte powierzchnie i gniazda łożysk odtwarzamy na zrobotyzowanym stanowisku do napawania laserowego.",
+    "scope": [
+     {
+      "text": "Inspekcja i ocena stanu wału"
+     },
+     {
+      "text": "Napawanie laserowe zużytych powierzchni i gniazd łożysk"
+     },
+     {
+      "text": "Obróbka mechaniczna i weryfikacja wymiarów"
+     },
+     {
+      "text": "Zabezpieczenie powierzchni i ponowny montaż zespołu"
+     },
+     {
+      "text": "Hartowanie laserowe powierzchniowe do ok. 1,5 mm"
+     }
+    ],
+    "proof": "Elementy do Ø 2 500 mm, długości 4 000 mm i masy 20 t."
+   },
+   {
+    "row_key": "uptower",
+    "title": "Naprawy w gondoli (up-tower)",
+    "summary": "Wymiana łożysk, elementów wału HSS i osiowanie układu napędowego w turbinie, bez demontażu przekładni.",
+    "scope": [
+     {
+      "text": "Wymiana łożysk układu napędowego"
+     },
+     {
+      "text": "Wymiana elementów wału szybkoobrotowego (HSS) bezpośrednio w turbinie"
+     },
+     {
+      "text": "Precyzyjne osiowanie układu napędowego"
+     }
+    ],
+    "proof": "Prace opieramy na doświadczeniu w projektowaniu i serwisie przekładni oraz dostępie do własnego zaplecza produkcyjnego."
+   },
+   {
+    "row_key": "technical-service",
+    "title": "Serwis techniczny turbin",
+    "summary": "Przeglądy, naprawy awaryjne, oceny stanu technicznego i wsparcie na miejscu w całej Europie.",
+    "scope": [
+     {
+      "text": "Przeglądy zgodne z wytycznymi producenta, raportowanie, serwis wind i wciągników, wsparcie przy inspekcjach UDT"
+     },
+     {
+      "text": "Serwis korygujący: dyspozycyjność personelu 24/7, diagnoza usterek, naprawy i wsparcie inżynierskie"
+     },
+     {
+      "text": "Oceny stanu technicznego z raportem i rekomendacjami remontowymi"
+     },
+     {
+      "text": "Wsparcie techniczne na miejscu i specjalistyczne naprawy"
+     }
+    ],
+    "proof": "Autoryzowany serwis turbin wiatrowych w Polsce z certyfikatem UDT."
+   },
+   {
+    "row_key": "component-exchange",
+    "title": "Wymiana głównych komponentów",
+    "summary": "Dostawa i wymiana przekładni oraz innych głównych komponentów, z dostępem do przekładni zamiennych.",
+    "scope": [
+     {
+      "text": "Dostawa głównych komponentów, w tym przekładni zamiennych z własnej produkcji"
+     },
+     {
+      "text": "Wymiana na miejscu przez wykwalifikowanych techników"
+     },
+     {
+      "text": "Remonty mechaniczne, elektryczne i hydrauliczne"
+     },
+     {
+      "text": "Zarządzanie magazynem części zamiennych"
+     }
+    ],
+    "proof": "Dostępność przekładni zamiennej dla konkretnego modelu potwierdzamy w odpowiedzi na zapytanie."
+   },
+   {
+    "row_key": "diagnostics",
+    "title": "Inspekcje boroskopowe i oceny stanu",
+    "summary": "Ocena wnętrza przekładni i łożysk bez demontażu, z raportem i rekomendacjami.",
+    "scope": [
+     {
+      "text": "Kontrola przekładni głównej, łożysk wału głównego i łożyska łopaty"
+     },
+     {
+      "text": "Szczegółowy raport z inspekcji"
+     },
+     {
+      "text": "Propozycje remontu lub modernizacji"
+     },
+     {
+      "text": "Wsparcie inżynierskie przy ewentualnych roszczeniach"
+     }
+    ],
+    "proof": "Inspekcje pomagają wcześnie wykryć uszkodzenia i zaplanować prace serwisowe."
+   },
+   {
+    "row_key": "cms",
+    "title": "Monitoring stanu turbin (CMS) i OCC",
+    "summary": "Wczesne wykrywanie nieprawidłowości na podstawie danych z turbiny.",
+    "scope": [
+     {
+      "text": "Monitoring drgań, temperatury, smarowania i zanieczyszczeń"
+     },
+     {
+      "text": "Analiza danych eksploatacyjnych i rekomendacje serwisowe"
+     },
+     {
+      "text": "Zdalny monitoring, raportowanie i koordynacja serwisu"
+     }
+    ],
+    "proof": "Systemy CMS są projektowane przez FAMUR Gearo."
+   },
+   {
+    "row_key": "om-contracts",
+    "title": "Kontrakty serwisowe O&M",
+    "summary": "Trzy modele umów: pełny zakres, główne komponenty albo zakres dopasowany do potrzeb.",
+    "scope": [
+     {
+      "text": "Full Scope O&M: przeglądy, naprawy, monitoring i raportowanie"
+     },
+     {
+      "text": "Major Component O&M: naprawy i wymiana głównych komponentów"
+     },
+     {
+      "text": "Customised O&M: umowa dopasowana do wymagań klienta"
+     },
+     {
+      "text": "Gotowość serwisowa 24/7 i zdalny monitoring pracy turbin"
+     }
+    ],
+    "proof": "Ponad 100 turbin pod opieką, o łącznej mocy ponad 200 MW."
+   },
+   {
+    "row_key": "blade-service",
+    "title": "Inspekcje i naprawy łopat",
+    "summary": "Inspekcje, naprawy i ochrona łopat wykonywane na wysokości przez techników windhunter service.",
+    "scope": [
+     {
+      "text": "Inspekcje zewnętrzne i wewnętrzne łopat"
+     },
+     {
+      "text": "Weryfikacja instalacji odgromowej (LPS)"
+     },
+     {
+      "text": "Ochrona krawędzi natarcia i powłoki ochronne"
+     },
+     {
+      "text": "Naprawy laminatu łopat, gondoli i owiewki piasty"
+     },
+     {
+      "text": "Generatory wirów i serracje"
+     },
+     {
+      "text": "Naprawy tulei połączenia łopata–piasta, fazowanie"
+     }
+    ],
+    "proof": "Usługę realizuje windhunter service, spółka Grupy FAMUR Gearo."
+   },
+   {
+    "row_key": "rope-access",
+    "title": "Prace na wysokości (dostęp linowy)",
+    "summary": "Inspekcje, naprawy i czyszczenie wież, gondoli i łopat.",
+    "scope": [
+     {
+      "text": "Inspekcje i naprawy w dostępie linowym"
+     },
+     {
+      "text": "Inspekcja i naprawa powłok wieży"
+     },
+     {
+      "text": "Naprawa uszczelnień kołnierzy wieży"
+     },
+     {
+      "text": "Czyszczenie wewnętrzne i zewnętrzne"
+     },
+     {
+      "text": "Malowanie i oklejanie turbin (rebranding)"
+     }
+    ],
+    "proof": "Usługę realizuje windhunter service, spółka Grupy FAMUR Gearo."
+   },
+   {
+    "row_key": "installation",
+    "title": "Transport, instalacja i serwis turbin",
+    "summary": "Pełen zakres prac instalacyjnych i serwisowych realizuje Total Wind PL.",
+    "scope": [
+     {
+      "text": "Transport komponentów, w tym łopat, wież, generatorów i przekładni"
+     },
+     {
+      "text": "Instalacja turbin dla producentów Gamesa, Enercon, Siemens, Nordex, Vestas i GE"
+     },
+     {
+      "text": "Wymiana głównych komponentów, modernizacje i przeglądy"
+     },
+     {
+      "text": "Obsługa dźwigowa i zarządzanie projektami"
+     }
+    ],
+    "proof": "Ponad 1 000 zainstalowanych turbin w Europie, Afryce i Azji."
+   },
+   {
+    "row_key": "wind-measurement",
+    "title": "Pomiary wiatru i serwis wyposażenia",
+    "summary": "Maszty pomiarowe, urządzenia LiDAR i SoDAR oraz montaż wyposażenia specjalnego realizuje windhunter service.",
+    "scope": [
+     {
+      "text": "Instalacja, konfiguracja i demontaż masztów pomiarowych"
+     },
+     {
+      "text": "Obsługa urządzeń teledetekcyjnych LiDAR/SoDAR"
+     },
+     {
+      "text": "Montaż wyposażenia turbin, m.in. lamp przeszkodowych i systemów monitorowania ptaków i nietoperzy"
+     }
+    ],
+    "proof": "Usługę realizuje windhunter service, spółka Grupy FAMUR Gearo."
+   },
+   {
+    "row_key": "training",
+    "title": "Szkolenia dla branży wiatrowej",
+    "summary": "Kursy certyfikowane przez Global Wind Organisation prowadzi windhunter academy.",
+    "scope": [
+     {
+      "text": "GWO BST: podstawowe szkolenia z bezpieczeństwa"
+     },
+     {
+      "text": "GWO BTT: szkolenia techniczne"
+     },
+     {
+      "text": "GWO Advanced: ewakuacja i ratownictwo"
+     },
+     {
+      "text": "Środki ochrony indywidualnej: doradztwo, sprzedaż, wynajem i inspekcje"
+     }
+    ],
+    "proof": "Usługę realizuje windhunter academy, spółka Grupy FAMUR Gearo."
+   }
+  ]
+ },
+ "platforms": {
+  "eyebrow": "Platformy turbin",
+  "id": "platformy",
+  "title": "Turbiny, które znamy z praktyki",
+  "intro": "Lista obejmuje platformy potwierdzone w naszych materiałach. Brak modelu na liście nie oznacza, że nie możemy pomóc.",
+  "search_label": "Szukaj producenta lub modelu",
+  "search_placeholder": "np. Vestas V90",
+  "filter_label": "Filtruj według zakresu",
+  "tags": [
+   {
+    "row_key": "gearox",
+    "value": "Zgodność z GearoX 2.0"
+   },
+   {
+    "row_key": "om",
+    "value": "Pełny zakres O&M"
+   },
+   {
+    "row_key": "mcr",
+    "value": "Umowa ramowa MCR"
+   },
+   {
+    "row_key": "mainshaft",
+    "value": "Wał główny: realizacja"
+   },
+   {
+    "row_key": "inspection",
+    "value": "Inspekcje boroskopowe"
+   },
+   {
+    "row_key": "install",
+    "value": "Instalacja (Total Wind PL)"
+   },
+   {
+    "row_key": "service",
+    "value": "Doświadczenie serwisowe"
+   }
+  ],
+  "empty": "Nie znaleziono takiego modelu na liście.",
+  "empty_cta": "Napisz do nas z modelem turbiny",
+  "count": "Pozycje na liście",
+  "note": "MCR: umowa ramowa na wymianę głównych komponentów."
+ },
+ "technology": {
+  "id": "technologia",
+  "title": "Zaplecze technologiczne",
+  "intro": "Siedem etapów, które prowadzimy we własnym zakładzie w Katowicach i u klienta.",
+  "process_title": "Ścieżka komponentu",
+  "steps": [
+   {
+    "title": "Diagnostyka",
+    "text": "Oględziny, inspekcja i ocena stanu przed decyzją o zakresie."
+   },
+   {
+    "title": "Demontaż",
+    "text": "Rozbiórka, czyszczenie i wizualna inspekcja podzespołów."
+   },
+   {
+    "title": "Weryfikacja",
+    "text": "Pomiary łożysk, uzębień i korpusu, badania materiałowe, raport techniczny."
+   },
+   {
+    "title": "Regeneracja lub wymiana",
+    "text": "Obróbka mechaniczna i cieplna, napawanie laserowe, nowe części na bazie inżynierii odwrotnej."
+   },
+   {
+    "title": "Montaż",
+    "text": "Składanie zespołu, weryfikacja wymiarowa i kontrola jakości."
+   },
+   {
+    "title": "Próby",
+    "text": "Docieranie i badania pod obciążeniem z pomiarem parametrów pracy."
+   },
+   {
+    "title": "Dostawa",
+    "text": "Zwrot do klienta, wymiana na turbinie lub dostawa przekładni zamiennej."
+   }
+  ],
+  "facilities_title": "Wydziały i maszyny",
+  "facilities": [
+   {
+    "id": "machining",
+    "title": "Obróbka mechaniczna",
+    "image": "machining-center",
+    "text": "Wytaczarki CNC Juaristi i Union obrabiają korpusy o masie do 20 t w zakresie do 7 050 × 3 000 × 2 500 mm. Tokarki CNC przyjmują wały do Ø 1 000 mm i 2 500 mm długości, a centrum DMG MORI DMU 270 FDS toczy detale do Ø 3 000 mm.",
+    "figures": [
+     {
+      "text": "do 20 t"
+     },
+     {
+      "text": "7 050 × 3 000 × 2 500 mm"
+     }
+    ]
+   },
+   {
+    "id": "gears",
+    "title": "Uzębienia",
+    "image": "cmm-measurement",
+    "text": "Frezarki i szlifierki Gleason-Pfauter wykonują koła w 4. klasie dokładności wg DIN, z modułem frezowanym do 25. Wszystkie elementy uzębione mierzymy na maszynach ZEISS i potwierdzamy protokołami.",
+    "figures": [
+     {
+      "text": "DIN 4"
+     },
+     {
+      "text": "moduł do 25"
+     }
+    ]
+   },
+   {
+    "id": "heat",
+    "title": "Obróbka cieplna",
+    "image": "heat-treatment",
+    "text": "Piece wgłębne z atmosferą ochronną do wsadów do 5 t brutto. Nawęglanie gazowe warstwą 1–4 mm i hartowanie indukcyjne na głębokość 1–5 mm.",
+    "figures": [
+     {
+      "text": "do 5 t"
+     },
+     {
+      "text": "1–4 mm"
+     }
+    ]
+   },
+   {
+    "id": "laser",
+    "title": "Napawanie laserowe",
+    "image": "laser-cladding",
+    "text": "Zrobotyzowane stanowisko do regeneracji zużytych elementów i napawania prewencyjnego. Obsługuje elementy do Ø 2 500 mm, 4 000 mm długości i 20 t.",
+    "figures": [
+     {
+      "text": "Ø 2 500 mm"
+     },
+     {
+      "text": "20 t"
+     }
+    ]
+   },
+   {
+    "id": "test",
+    "title": "Stanowisko prób",
+    "image": "test-stand",
+    "text": "Próby pod obciążeniem, pomiary drgań, temperatur i ciśnienia smarowania oraz pomiar natężenia dźwięku. Energia wraca do sieci.",
+    "figures": [
+     {
+      "text": "5,4 MW"
+     },
+     {
+      "text": "do 8,0 MW"
+     }
+    ]
+   }
+  ],
+  "funds_alt": "Fundusze Europejskie dla Śląska, Rzeczpospolita Polska, Unia Europejska, Województwo Śląskie"
+ },
+ "gearox": {
+  "id": "gearox",
+  "eyebrow": "Własny produkt",
+  "title": "GearoX 2.0: przekładnia główna do turbin do 2 MW",
+  "text": "Zaprojektowana według IEC 61400-4 i wyprodukowana w 2024 r. Dzielony korpus części walcowej pozwala wykonywać prace serwisowe w gondoli bez zdejmowania całej przekładni.",
+  "spec_title": "Parametry",
+  "specs": [
+   {
+    "label": "Moc znamionowa",
+    "value": "2 000 kW"
+   },
+   {
+    "label": "Przełożenie",
+    "value": "100,536 (do dostosowania)"
+   },
+   {
+    "label": "Masa",
+    "value": "15 350 kg"
+   },
+   {
+    "label": "Ilość oleju",
+    "value": "310 l"
+   },
+   {
+    "label": "Temperatura pracy",
+    "value": "−20°C do +45°C w gondoli"
+   },
+   {
+    "label": "Kompatybilność",
+    "value": "Vestas V80, V90, V100; Gamesa G80, G87, G90, G97"
+   }
+  ],
+  "cta": "Zapytaj o GearoX 2.0"
+ },
+ "cases": {
+  "id": "realizacje",
+  "title": "Realizacje",
+  "intro": "Wybrane projekty. Nie podajemy nazw klientów ani farm.",
+  "filter_label": "Zakres",
+  "filters": [
+   {
+    "row_key": "inspection",
+    "value": "Inspekcje"
+   },
+   {
+    "row_key": "shaft",
+    "value": "Wały główne"
+   },
+   {
+    "row_key": "exchange",
+    "value": "Wymiana komponentów"
+   },
+   {
+    "row_key": "blades",
+    "value": "Łopaty"
+   },
+   {
+    "row_key": "service",
+    "value": "Serwis"
+   }
+  ],
+  "labels": {
+   "scope": "Zakres",
+   "result": "Wynik",
+   "owner": "Realizuje"
+  },
+  "countries": [
+   {
+    "row_key": "PL",
+    "value": "Polska"
+   },
+   {
+    "row_key": "HR",
+    "value": "Chorwacja"
+   },
+   {
+    "row_key": "AT",
+    "value": "Austria"
+   },
+   {
+    "row_key": "DE",
+    "value": "Niemcy"
+   },
+   {
+    "row_key": "MA",
+    "value": "Maroko"
+   }
+  ],
+  "items": [
+   {
+    "row_key": "n117-comparison",
+    "title": "Ten sam model turbiny, różny stan przekładni",
+    "scope": "Inspekcje boroskopowe przekładni głównych w dwóch turbinach Nordex N117 w województwie wielkopolskim.",
+    "result": "Pierwsza przekładnia w dobrym stanie, bez uszkodzeń. W drugiej liczne rysy obwodowe na łożyskach wału HSS i łożyskach satelit drugiego stopnia planetarnego."
+   },
+   {
+    "row_key": "croatia-borescope",
+    "title": "Inspekcje boroskopowe na farmach wiatrowych w Chorwacji",
+    "scope": "Kontrola przekładni głównej, 5 łożysk wałów głównych i łożyska łopaty w turbinach Nordex N149 i N131.",
+    "result": "W części komponentów wykryto pęknięcia elementów tocznych łożysk i duże fragmenty metalu wewnątrz łożyska."
+   },
+   {
+    "row_key": "laser-cladding-ge15",
+    "title": "Wał główny turbiny GE 1.5 zregenerowany napawaniem laserowym",
+    "scope": "Demontaż zespołu układu napędowego, regeneracja powierzchni osadzenia łożyska napawaniem laserowym i gniazda w oprawie natryskiwaniem cieplnym, zabezpieczenie antykorozyjne, nowe łożysko, połączenie z nową przekładnią.",
+    "result": "Kompletny zespół układu napędowego ze zregenerowanym wałem głównym, przygotowany do dostawy do klienta."
+   },
+   {
+    "row_key": "main-shaft-replacement",
+    "title": "Wymiana wałów głównych w turbinach G90 i MM92",
+    "scope": "Kompletna wymiana wału głównego z demontażem wirnika i przekładni w turbinach G90 i MM92 na farmach w Polsce.",
+    "result": "Wały główne wymienione w turbinach G90 i MM92."
+   },
+   {
+    "row_key": "austria-gearbox",
+    "title": "Dostawa i wymiana przekładni Rexroth GPV 442",
+    "scope": "Dostawa przekładni i jej kompletna wymiana w turbinie. Przekładnia była wcześniej zregenerowana w Katowicach.",
+    "result": "Przekładnia dostarczona i wymieniona w Austrii."
+   },
+   {
+    "row_key": "germany-inspections",
+    "title": "Przeglądy roczne i półroczne 25 turbin",
+    "scope": "Kontrole mechaniczne, hydrauliczne i elektryczne 25 turbin w Niemczech.",
+    "result": "Cykliczny serwis prowadzony przez zespoły FAMUR Gearo."
+   },
+   {
+    "row_key": "morocco-bearing",
+    "title": "Wymiana łożyska głównego na farmie z 40 turbinami",
+    "scope": "Wymiana łożyska głównego na farmie wiatrowej z 40 turbinami w Maroku.",
+    "result": "Projekt zrealizowany przez Total Wind PL."
+   },
+   {
+    "row_key": "poland-lps",
+    "title": "Inspekcje łopat z weryfikacją instalacji odgromowej na 60 turbinach",
+    "scope": "Inspekcje łopat, w tym weryfikacja systemu ochrony odgromowej (LPS), w Polsce.",
+    "result": "Inspekcje wykonane na 60 turbinach."
+   }
+  ],
+  "note": "Przykłady pochodzą z materiałów FAMUR Gearo. Dane projektów wymagają ostatecznej akceptacji przed publikacją produkcyjną."
+ },
+ "why": {
+  "id": "dlaczego",
+  "title": "Dlaczego FAMUR Gearo",
+  "items": [
+   {
+    "title": "Jeden partner od inspekcji do próby",
+    "text": "Diagnostyka, remont, obróbka, montaż i próby pod obciążeniem odbywają się u nas. Mniej przekazań między firmami."
+   },
+   {
+    "title": "40 lat z przekładniami",
+    "text": "Projektujemy, produkujemy i remontujemy przekładnie zębate od ponad 40 lat, także dla górnictwa i energetyki."
+   },
+   {
+    "title": "Własny produkt i zaplecze",
+    "text": "Przekładnia GearoX 2.0, przekładnie zamienne, obróbka cieplna i napawanie laserowe w jednym zakładzie."
+   },
+   {
+    "title": "Serwis w całej Europie",
+    "text": "Zespoły serwisowe i samochody 4×4 pracują w terenie, a FAMUR Gearo działa m.in. w Niemczech, Chorwacji, Grecji, Polsce i Austrii."
+   },
+   {
+    "title": "Jakość potwierdzona dokumentami",
+    "text": "Autoryzowany serwis z certyfikatem UDT, normy ISO 9001, 14001 i 45001, członkostwo w APQP4Wind."
+   },
+   {
+    "title": "Grupa z kompetencjami wokół turbiny",
+    "text": "Total Wind PL, windhunter service i windhunter academy rozszerzają ofertę o instalację, łopaty, pomiary i szkolenia."
+   }
+  ]
+ },
+ "faq": {
+  "id": "faq",
+  "title": "Najczęstsze pytania",
+  "items": [
+   {
+    "q": "Jak wygląda standardowy remont przekładni turbiny wiatrowej?",
+    "a": "Zaczynamy od oględzin i demontażu, potem prowadzimy wizualną inspekcję, pomiary łożysk, uzębień i korpusu oraz badania materiałowe. Wynikiem jest raport techniczny i wycena. Po uzgodnieniu zakresu wykonujemy remont, a na końcu docieranie i badania na stanowisku prób."
+   },
+   {
+    "q": "Czy naprawa wymaga zdjęcia przekładni z turbiny?",
+    "a": "To zależy od uszkodzenia. Wymianę łożysk, elementów wału HSS i osiowanie układu napędowego wykonujemy bezpośrednio w turbinie, bez demontażu przekładni. Pełny remont przekładni prowadzimy w zakładzie. Zakres zalecamy po diagnostyce."
+   },
+   {
+    "q": "Co daje inspekcja boroskopowa?",
+    "a": "Pozwala obejrzeć wnętrze przekładni i łożysk bez rozbierania. Pomaga to ocenić stan podzespołów, wcześnie wykryć uszkodzenia i zaplanować prace. Wynik zależy od konkretnej turbiny, dlatego każdą przekładnię oceniamy indywidualnie."
+   },
+   {
+    "q": "Czy macie przekładnie zamienne?",
+    "a": "Mamy dostęp do przekładni zamiennych wytwarzanych w naszym zakładzie. Dostępność dla konkretnego typu turbiny potwierdzamy po otrzymaniu zapytania."
+   },
+   {
+    "q": "Co to jest GearoX 2.0?",
+    "a": "To nasza przekładnia główna do turbin wiatrowych o mocy znamionowej do 2 MW, zaprojektowana według IEC 61400-4. Jest zgodna z Vestas V80, V90, V100 oraz Gamesa G80, G87, G90 i G97. Przełożenie można dostosować do aplikacji."
+   },
+   {
+    "q": "Czy regenerujecie wały główne?",
+    "a": "Tak. Na zrobotyzowanym stanowisku napawamy laserowo zużyte powierzchnie i gniazda łożysk elementów do Ø 2 500 mm, długości 4 000 mm i masy 20 t. Gdy regeneracja nie wystarcza, wymieniamy wał."
+   },
+   {
+    "q": "Z jakimi turbinami pracujecie?",
+    "a": "W materiałach mamy potwierdzone m.in. Vestas V80, V90, V100, Gamesa G80, G87, G90, G97, Nordex N117, N131, N149 i GE 1.5. Mamy też doświadczenie serwisowe przy turbinach Siemens, Senvion i Fuhrländer. Napisz z modelem swojej turbiny, a sprawdzimy zakres."
+   },
+   {
+    "q": "Jakie umowy serwisowe oferujecie?",
+    "a": "Trzy modele O&M: pełny zakres, główne komponenty albo umowa dopasowana do potrzeb. Kontrakty obejmują gotowość serwisową 24/7, zdalny monitoring oraz działania prewencyjne i naprawcze."
+   },
+   {
+    "q": "Gdzie pracujecie?",
+    "a": "Serwis prowadzimy w całej Europie. Zespoły FAMUR Gearo pracowały m.in. w Polsce, Niemczech, Austrii i Chorwacji, a Total Wind PL i windhunter service działają na kolejnych rynkach."
+   },
+   {
+    "q": "Co podać w zapytaniu?",
+    "a": "Producenta i model turbiny, element, którego dotyczy problem, objawy lub wyniki inspekcji, lokalizację i oczekiwany termin. Pomocne są zdjęcia i raporty. Jeśli nie znasz części danych, wyślij to, co masz."
+   }
+  ]
+ },
+ "contact": {
+  "id": "kontakt",
+  "title": "Opisz problem. Odpowiemy, od czego zacząć.",
+  "intro": "Wystarczą cztery pola. Dane techniczne możesz dodać teraz albo w odpowiedzi.",
+  "demo_notice": "Wersja testowa: formularz sprawdza dane, ale ich nie wysyła.",
+  "success_title": "Zapytanie wysłane",
+  "success_text": "Dziękujemy. Odezwiemy się na podany adres e-mail.",
+  "error_title": "Nie udało się wysłać zapytania",
+  "error_text": "Spróbuj ponownie albo napisz bezpośrednio na adres e-mail obok.",
+  "demo_result_title": "Tryb demonstracyjny",
+  "demo_result_text": "Dane są poprawne, ale ta wersja strony niczego nie wysyła. Formularz zadziała po podłączeniu do systemu zapytań.",
+  "fields": {
+   "name": "Imię i nazwisko",
+   "company": "Firma",
+   "email": "Służbowy adres e-mail",
+   "problem": "Czego dotyczy zapytanie?",
+   "message": "Opis sytuacji",
+   "message_hint": "Objawy, wyniki inspekcji, termin. Bez danych osobowych osób trzecich.",
+   "more_toggle": "Dodaj dane techniczne (opcjonalnie)",
+   "more_toggle_hide": "Ukryj dane techniczne",
+   "phone": "Telefon",
+   "country": "Kraj turbiny",
+   "manufacturer": "Producent turbiny",
+   "model": "Model turbiny",
+   "component": "Element",
+   "component_model": "Model lub oznaczenie elementu",
+   "count": "Liczba turbin",
+   "date": "Oczekiwany termin",
+   "status": "Stan problemu",
+   "attachments": "Załączniki (zdjęcia, raporty)",
+   "attachments_hint": "W wersji testowej pliki nie są wysyłane.",
+   "consent": "Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie.",
+   "consent_required": "Zgoda jest wymagana",
+   "privacy": "Polityka prywatności",
+   "submit": "Wyślij zapytanie",
+   "sending": "Wysyłanie…"
+  },
+  "problem_options": [
+   {
+    "row_key": "suspected-damage",
+    "value": "Podejrzenie uszkodzenia"
+   },
+   {
+    "row_key": "overhaul",
+    "value": "Remont przekładni"
+   },
+   {
+    "row_key": "exchange",
+    "value": "Przekładnia zamienna lub wymiana komponentu"
+   },
+   {
+    "row_key": "shaft-bearing",
+    "value": "Wał główny lub łożysko"
+   },
+   {
+    "row_key": "uptower",
+    "value": "Naprawa up-tower"
+   },
+   {
+    "row_key": "om",
+    "value": "Serwis lub kontrakt O&M"
+   },
+   {
+    "row_key": "blades-tower",
+    "value": "Łopaty lub wieża"
+   },
+   {
+    "row_key": "monitoring",
+    "value": "Monitoring i diagnostyka"
+   },
+   {
+    "row_key": "other",
+    "value": "Inne"
+   }
+  ],
+  "status_options": [
+   {
+    "row_key": "suspected",
+    "value": "Podejrzenie, brak potwierdzenia"
+   },
+   {
+    "row_key": "failure",
+    "value": "Awaria, turbina stoi"
+   },
+   {
+    "row_key": "planned",
+    "value": "Planowe prace"
+   }
+  ],
+  "choose": "Wybierz",
+  "errors": {
+   "required": "To pole jest wymagane",
+   "email": "Podaj poprawny adres e-mail",
+   "min_message": "Opisz sytuację w kilku słowach",
+   "consent": "Zgoda jest wymagana, aby wysłać zapytanie"
+  },
+  "direct_title": "Kontakt bezpośredni",
+  "address": [
+   {
+    "text": "FAMUR Gearo, Oddział w Katowicach"
+   },
+   {
+    "text": "ul. T. Kościuszki 245"
+   },
+   {
+    "text": "40-608 Katowice"
+   }
+  ],
+  "email_label": "E-mail",
+  "phone_label": "Telefon",
+  "emergency_label": "Linia awaryjna 24/7"
+ },
+ "footer": {
+  "company": "GRENEVIA SA, FAMUR Gearo Oddział w Katowicach",
+  "legal": "Strona w wersji testowej. Treści wymagają ostatecznej akceptacji przed publikacją.",
+  "privacy": "Polityka prywatności",
+  "cookies": "Ustawienia cookies",
+  "back_to_top": "Do góry"
+ },
+ "cta_prefill": {
+  "hero": "Zapytanie ze strony głównej",
+  "floating": "Pilne wsparcie techniczne",
+  "bottom_bar": "Zapytanie z paska mobilnego"
+ },
+ "schema": {
+  "org_name": "FAMUR Gearo",
+  "service_name": "Remonty i serwis przekładni oraz głównych komponentów turbin wiatrowych",
+  "service_type": "Serwis turbin wiatrowych",
+  "area": "Europa"
+ }
+}

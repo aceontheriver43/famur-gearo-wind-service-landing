@@ -1,0 +1,557 @@
+{
+  "key": "group_famur_gearo_services",
+  "title": "FG · Usługi (historie i katalog)",
+  "fields": [
+    {
+      "key": "field_fg_8943bced0659",
+      "label": "Stories",
+      "name": "stories",
+      "instructions": "Ścieżka w treści: stories. Klucz wiersza musi odpowiadać identyfikatorowi z data/structure.json.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "type": "repeater",
+      "layout": "block",
+      "min": 0,
+      "max": 0,
+      "button_label": "Dodaj pozycję",
+      "collapsed": "",
+      "sub_fields": [
+        {
+          "key": "field_fg_4ae3e93235d1",
+          "label": "Klucz (id)",
+          "name": "row_key",
+          "type": "text",
+          "instructions": "Nie zmieniaj: łączy wiersz z danymi w data/structure.json",
+          "required": 1,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "25",
+            "class": "",
+            "id": ""
+          },
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_c998fd4d6eda",
+          "label": "Identyfikator / kotwica",
+          "name": "id",
+          "instructions": "Ścieżka w treści: stories.id",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_2935a5818f7e",
+          "label": "Nadtytuł",
+          "name": "eyebrow",
+          "instructions": "Ścieżka w treści: stories.eyebrow",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_660581f4c8db",
+          "label": "Tytuł",
+          "name": "title",
+          "instructions": "Ścieżka w treści: stories.title",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_4268362cd89a",
+          "label": "Tekst",
+          "name": "text",
+          "instructions": "Ścieżka w treści: stories.text",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "textarea",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": "",
+          "rows": 3,
+          "new_lines": ""
+        },
+        {
+          "key": "field_fg_16e5cfd5134f",
+          "label": "Punkty",
+          "name": "points",
+          "instructions": "Ścieżka w treści: stories.points",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "table",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_533bc6e640b6",
+              "label": "Tekst",
+              "name": "text",
+              "instructions": "Ścieżka w treści: stories.points",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "textarea",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": "",
+              "rows": 3,
+              "new_lines": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_8d8539ba2323",
+          "label": "Powiązane usługi",
+          "name": "services",
+          "instructions": "Ścieżka w treści: stories.services",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "table",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_35d9fcc43b40",
+              "label": "Tekst",
+              "name": "text",
+              "instructions": "Ścieżka w treści: stories.services",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_43e4b07d4de2",
+          "label": "Przycisk (CTA)",
+          "name": "cta",
+          "instructions": "Ścieżka w treści: stories.cta",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        }
+      ]
+    },
+    {
+      "key": "field_fg_996e2c96a7a5",
+      "label": "Catalogue",
+      "name": "catalogue",
+      "instructions": "Ścieżka w treści: catalogue",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "type": "group",
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_fg_b6f77db0b328",
+          "label": "Identyfikator / kotwica",
+          "name": "id",
+          "instructions": "Ścieżka w treści: catalogue.id",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_76e9bc7f8b7a",
+          "label": "Tytuł",
+          "name": "title",
+          "instructions": "Ścieżka w treści: catalogue.title",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_6a9cc1159d42",
+          "label": "Wstęp",
+          "name": "intro",
+          "instructions": "Ścieżka w treści: catalogue.intro",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_fcaf00a558f7",
+          "label": "Groups",
+          "name": "groups",
+          "instructions": "Ścieżka w treści: catalogue.groups",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "table",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_7bd5849eb11f",
+              "label": "Klucz (id)",
+              "name": "row_key",
+              "type": "text",
+              "instructions": "Nie zmieniaj: łączy wiersz z danymi w data/structure.json",
+              "required": 1,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+              },
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_1197ebb13ee4",
+              "label": "Wartość",
+              "name": "value",
+              "instructions": "Ścieżka w treści: catalogue.groups{}",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
+        },
+        {
+          "key": "field_fg_6fd01762c555",
+          "label": "Scope Title",
+          "name": "scope_title",
+          "instructions": "Ścieżka w treści: catalogue.scopeTitle",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_78823a2a3b84",
+          "label": "Cta Service",
+          "name": "cta_service",
+          "instructions": "Ścieżka w treści: catalogue.ctaService",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_2033eb108ef1",
+          "label": "Powiązane usługi",
+          "name": "services",
+          "instructions": "Ścieżka w treści: catalogue.services. Klucz wiersza musi odpowiadać identyfikatorowi z data/structure.json.",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "block",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "",
+          "sub_fields": [
+            {
+              "key": "field_fg_32b7a5cfb2d8",
+              "label": "Klucz (id)",
+              "name": "row_key",
+              "type": "text",
+              "instructions": "Nie zmieniaj: łączy wiersz z danymi w data/structure.json",
+              "required": 1,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+              },
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_7c5fb1ef6f6a",
+              "label": "Tytuł",
+              "name": "title",
+              "instructions": "Ścieżka w treści: catalogue.services.title",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_7ff09f6d31e0",
+              "label": "Streszczenie",
+              "name": "summary",
+              "instructions": "Ścieżka w treści: catalogue.services.summary",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "textarea",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": "",
+              "rows": 3,
+              "new_lines": ""
+            },
+            {
+              "key": "field_fg_30d90fdb0d7a",
+              "label": "Zakres",
+              "name": "scope",
+              "instructions": "Ścieżka w treści: catalogue.services.scope",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "repeater",
+              "layout": "table",
+              "min": 0,
+              "max": 0,
+              "button_label": "Dodaj pozycję",
+              "collapsed": "",
+              "sub_fields": [
+                {
+                  "key": "field_fg_5304f1450f36",
+                  "label": "Tekst",
+                  "name": "text",
+                  "instructions": "Ścieżka w treści: catalogue.services.scope",
+                  "required": 0,
+                  "conditional_logic": 0,
+                  "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                  },
+                  "type": "textarea",
+                  "default_value": "",
+                  "placeholder": "",
+                  "prepend": "",
+                  "append": "",
+                  "maxlength": "",
+                  "rows": 3,
+                  "new_lines": ""
+                }
+              ]
+            },
+            {
+              "key": "field_fg_f06d946d271a",
+              "label": "Uzasadnienie",
+              "name": "proof",
+              "instructions": "Ścieżka w treści: catalogue.services.proof",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "textarea",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": "",
+              "rows": 3,
+              "new_lines": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "famur-gearo-landing.php"
+      }
+    ]
+  ],
+  "menu_order": 50,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Wygenerowane przez wordpress/tools/generate.mjs. Nie edytuj ręcznie: zmiany w treści strony wprowadzaj w src/i18n lub w tym polu.",
+  "show_in_rest": 0
+}

@@ -1,0 +1,22 @@
+---
+import type { Content } from '@/lib/content';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+---
+<section class="famur-gearo-section famur-gearo-section--light" id={t.faq.id} aria-labelledby="fg-faq-title" data-faq>
+  <div class="famur-gearo-container">
+    <div class="famur-gearo-head" data-reveal>
+      <p class="famur-gearo-eyebrow">FAQ</p>
+      <h2 class="famur-gearo-h2" id="fg-faq-title">{t.faq.title}</h2>
+    </div>
+    <div class="famur-gearo-faq__list">
+      {t.faq.items.map((i: any, n: number) => (
+        <div class="famur-gearo-faq__item" data-open="false" data-faq-item={n}>
+          <h3 class="famur-gearo-faq__q"><button type="button" class="famur-gearo-faq__btn" aria-expanded="false" aria-controls={`fg-faq-a-${n}`} id={`fg-faq-q-${n}`}>{i.q}</button></h3>
+          <div class="famur-gearo-faq__a" id={`fg-faq-a-${n}`} role="region" aria-labelledby={`fg-faq-q-${n}`}><p>{i.a}</p></div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+---
+import type { Content } from '@/lib/content';
+import { config } from '@/lib/content';
+import Icon from './Icon.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+---
+<div class="famur-gearo-float" data-float data-visible="false" role="complementary" aria-label={t.ui.floatingCta}>
+  <p>{t.ui.floatingCta}</p>
+  <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="floating" data-prefill-context="floating" tabindex="-1" data-track="request_quote_click" data-track-location="floating">{t.ui.floatingCtaAction}</a>
+</div>
+<div class="famur-gearo-bar" data-bar data-visible="false">
+  <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="bottom-bar" data-prefill-context="bottomBar" tabindex="-1" data-track="request_quote_click" data-track-location="bottom_bar">{t.ui.requestQuote}</a>
+  <a class="famur-gearo-btn famur-gearo-btn--ghost famur-gearo-bar__tel" href={`tel:${config.phoneHref}`} aria-label={`${t.contact.phoneLabel} ${config.phone}`} tabindex="-1" data-track="contact_phone_click" data-track-location="bottom_bar"><Icon name="phone" /></a>
+</div>

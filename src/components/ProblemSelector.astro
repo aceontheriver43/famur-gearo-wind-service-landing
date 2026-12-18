@@ -1,0 +1,49 @@
+---
+import type { Content } from '@/lib/content';
+import Icon from './Icon.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+const p = t.problem;
+---
+<section class="famur-gearo-section famur-gearo-section--light" id={p.id} aria-labelledby="fg-problem-title" data-problem>
+  <div class="famur-gearo-container">
+    <div class="famur-gearo-head" data-reveal>
+      <p class="famur-gearo-eyebrow">{t.nav.items[0].label}</p>
+      <h2 class="famur-gearo-h2" id="fg-problem-title">{p.title}</h2>
+      <p class="famur-gearo-lead">{p.intro}</p>
+    </div>
+    <div class="famur-gearo-problem__grid" role="group" aria-label={p.title} data-problem-options>
+      {c.problems.map((o: any) => (
+        <button type="button" class="famur-gearo-problem__opt" aria-pressed="false" data-problem-id={o.id}>
+          <Icon name={o.icon} />
+          <strong>{o.label}</strong>
+          <span>{o.hint}</span>
+        </button>
+      ))}
+    </div>
+    <div class="famur-gearo-result-wrap" aria-live="polite" data-problem-live>
+      {c.problems.map((o: any) => (
+        <div class="famur-gearo-result" data-problem-result={o.id} data-component={o.component}>
+          <h3 class="famur-gearo-result__title">{o.label}</h3>
+          <p class="famur-gearo-lead" style="margin-top:0.6rem">{o.hint}</p>
+          <p class="famur-gearo-result__title" style="margin-top:1.6rem">{p.resultTitle}</p>
+          <ul class="famur-gearo-result__list">
+            {o.serviceItems.map((s: any) => (
+              <li class="famur-gearo-result__card">
+                <strong class="famur-gearo-h3" style="font-size:1.05rem">{s.title}</strong>
+                <p>{s.summary}</p>
+                <a class="famur-gearo-btn--text famur-gearo-btn" href={`#svc-${s.id}`} data-service-link={s.id} data-track="service_selected" data-track-service={s.id} data-track-origin="problem_selector">{t.ui.readMore}</a>
+              </li>
+            ))}
+          </ul>
+          <div class="famur-gearo-result__foot">
+            <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="problem" data-prefill-problem={o.id} data-prefill-component={o.component} data-prefill-context={`problem:${o.id}`} data-track="request_quote_click" data-track-location="problem_selector">{p.cta}</a>
+            <button type="button" class="famur-gearo-btn famur-gearo-btn--text" data-problem-reset>{p.reset}</button>
+            <p class="famur-gearo-result__note">{p.resultNote}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

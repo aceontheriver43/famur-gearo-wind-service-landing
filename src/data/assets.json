@@ -1,0 +1,336 @@
+{
+  "_note": "Rejestr zdjęć użytych na stronie. status=pending-approval oznacza materiał z wewnętrznych materiałów FAMUR, niezatwierdzony do publicznego użycia (wymaga zgody; zdjęcia z osobami także zgody na wizerunek). Skrypt `npm run check:assets` blokuje publikację, jeśli w paczce zostanie plik lub odwołanie do takiego zdjęcia.",
+  "images": [
+    {
+      "id": "turbines-field",
+      "source": "image100.jpeg",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Turbiny wiatrowe na polu, zachmurzone niebo",
+        "en": "Wind turbines in a field under an overcast sky"
+      },
+      "generatedWidths": [
+        640,
+        1280,
+        1920
+      ],
+      "ratio": 1.5
+    },
+    {
+      "id": "production-hall",
+      "source": "image33.jpeg",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Hala produkcyjna FAMUR Gearo w Katowicach z przekładniami w trakcie montażu",
+        "en": "FAMUR Gearo production hall in Katowice with gearboxes under assembly"
+      },
+      "generatedWidths": [
+        640,
+        1280,
+        1920
+      ],
+      "ratio": 1.7778
+    },
+    {
+      "id": "machining-center",
+      "source": "image47.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Pięcioosiowe centrum obróbcze CNC w hali produkcyjnej",
+        "en": "Five-axis CNC machining centre in the production hall"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 1.5013
+    },
+    {
+      "id": "cmm-measurement",
+      "source": "image48.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": true,
+      "alt": {
+        "pl": "Pomiar koła zębatego na współrzędnościowej maszynie pomiarowej",
+        "en": "Gear wheel measured on a coordinate measuring machine"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 1.5
+    },
+    {
+      "id": "gearox-gearbox",
+      "source": "image49.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Przekładnia główna GearoX 2.0 na stanowisku",
+        "en": "GearoX 2.0 main gearbox on its stand"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 1.5
+    },
+    {
+      "id": "gearbox-overhaul",
+      "source": "image52.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": true,
+      "alt": {
+        "pl": "Pracownik podczas prac przy przekładni planetarnej",
+        "en": "Technician working on a planetary gearbox"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 1.5013
+    },
+    {
+      "id": "heat-treatment",
+      "source": "image51.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Piece do obróbki cieplnej i cieplno-chemicznej",
+        "en": "Heat and thermo-chemical treatment furnaces"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 1.7769
+    },
+    {
+      "id": "test-stand",
+      "source": "image53.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Stanowisko prób przekładni pod obciążeniem",
+        "en": "Gearbox load test stand"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 1.5
+    },
+    {
+      "id": "laser-cladding",
+      "source": "image56.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Robot do napawania laserowego w trakcie pracy",
+        "en": "Laser cladding robot at work"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 1.5
+    },
+    {
+      "id": "main-shaft",
+      "source": "image58.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Wał główny turbiny wiatrowej po regeneracji",
+        "en": "Wind turbine main shaft after refurbishment"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 0.7528
+    },
+    {
+      "id": "main-shaft-2",
+      "source": "image57.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "alt": {
+        "pl": "Zregenerowany wał główny na stanowisku w hali",
+        "en": "Refurbished main shaft on a stand in the hall"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 0.75
+    },
+    {
+      "id": "service-team",
+      "source": "image62.jpeg",
+      "widths": [
+        640,
+        1280,
+        1920
+      ],
+      "status": "pending-approval",
+      "people": true,
+      "alt": {
+        "pl": "Zespół serwisowy FAMUR Gearo przy samochodzie serwisowym",
+        "en": "FAMUR Gearo service team next to a service van"
+      },
+      "generatedWidths": [
+        640,
+        1280,
+        1920
+      ],
+      "ratio": 1.5
+    },
+    {
+      "id": "rope-access-1",
+      "source": "image79.jpeg",
+      "widths": [
+        640
+      ],
+      "status": "pending-approval",
+      "people": true,
+      "alt": {
+        "pl": "Technicy w dostępie linowym przy łopacie turbiny wiatrowej",
+        "en": "Rope access technicians working on a wind turbine blade"
+      },
+      "generatedWidths": [
+        640
+      ],
+      "ratio": 1.3009
+    },
+    {
+      "id": "rope-access-2",
+      "source": "image81.jpeg",
+      "widths": [
+        640
+      ],
+      "status": "pending-approval",
+      "people": true,
+      "alt": {
+        "pl": "Naprawa łopaty turbiny w dostępie linowym",
+        "en": "Blade repair using rope access"
+      },
+      "generatedWidths": [
+        640
+      ],
+      "ratio": 1.3297
+    },
+    {
+      "id": "uptower-technician",
+      "source": "image87.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": true,
+      "alt": {
+        "pl": "Technik przy szafie sterowniczej w gondoli turbiny",
+        "en": "Technician at a control cabinet inside a turbine nacelle"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 0.75
+    },
+    {
+      "id": "engineering-desk",
+      "source": "image74.jpg",
+      "widths": [
+        640,
+        1280
+      ],
+      "status": "pending-approval",
+      "people": true,
+      "alt": {
+        "pl": "Inżynier przy stanowisku projektowym CAD",
+        "en": "Engineer at a CAD workstation"
+      },
+      "generatedWidths": [
+        640,
+        1280
+      ],
+      "ratio": 1.5
+    },
+    {
+      "id": "eu-funds",
+      "source": "eu-funds.png",
+      "widths": [
+        1024
+      ],
+      "status": "pending-approval",
+      "people": false,
+      "quality": 90,
+      "alt": {
+        "pl": "Fundusze Europejskie dla Śląska, Rzeczpospolita Polska, Unia Europejska, Województwo Śląskie",
+        "en": "European Funds for Silesia, Republic of Poland, European Union, Silesian Voivodeship"
+      },
+      "generatedWidths": [
+        1024
+      ],
+      "ratio": 9.4815
+    }
+  ],
+  "ogImage": {
+    "file": "famur-gearo-landing-og.jpg",
+    "placeholder": "famur-gearo-landing-og-placeholder.png",
+    "source": "turbines-field",
+    "status": "pending-approval",
+    "note": "Obraz udostępniania (og:image) czeka na zgodę FAMUR; do tego czasu w środowisku publicznym używana jest neutralna karta z logotypem."
+  }
+}

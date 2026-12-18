@@ -1,0 +1,36 @@
+---
+import { url, langUrl, otherLang, config } from '@/lib/content';
+import type { Content } from '@/lib/content';
+import Icon from './Icon.astro';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t, lang } = c;
+const other = otherLang(lang);
+const logo = url('assets/logo/famur-gearo-horizontal-white.svg');
+---
+<header class="famur-gearo-header" data-header>
+  <div class="famur-gearo-container famur-gearo-header__in">
+    <a class="famur-gearo-header__logo" href="#top" aria-label="FAMUR Gearo">
+      <img src={logo} alt="" width="412" height="103" />
+    </a>
+    <nav class="famur-gearo-nav" aria-label={t.nav.aria}>
+      <ul>
+        {t.nav.items.map((i: any) => <li><a href={i.href} data-nav={i.href.slice(1)}>{i.label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="famur-gearo-header__tools">
+      <div class="famur-gearo-lang" role="group" aria-label="Language / Język">
+        <span aria-current="true" lang={lang}>{t.ui.langCurrent}</span>
+        <a href={langUrl(other)} hreflang={other} lang={other} aria-label={t.ui.langSwitch} data-lang-switch data-sections={JSON.stringify(c.sectionMap)}>{t.ui.langOther}</a>
+      </div>
+      <a class="famur-gearo-btn famur-gearo-btn--primary famur-gearo-header__cta" href={`#${t.contact.id}`} data-cta="header" data-track="request_quote_click" data-track-location="header">{t.ui.requestQuote}</a>
+      <button class="famur-gearo-burger" type="button" aria-expanded="false" aria-controls="famur-gearo-drawer" data-burger aria-label={t.ui.menu}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="famur-gearo-drawer" id="famur-gearo-drawer" hidden data-drawer>
+    {t.nav.items.map((i: any) => <a href={i.href} data-drawer-link>{i.label}</a>)}
+    <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="header-drawer" data-track="request_quote_click" data-track-location="drawer" data-drawer-link>{t.ui.requestQuote}</a>
+  </div>
+</header>

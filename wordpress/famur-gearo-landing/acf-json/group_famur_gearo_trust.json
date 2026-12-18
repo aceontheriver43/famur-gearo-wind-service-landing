@@ -1,0 +1,138 @@
+{
+  "key": "group_famur_gearo_trust",
+  "title": "FG · Wskaźniki zaufania",
+  "fields": [
+    {
+      "key": "field_fg_d6d0c55053e5",
+      "label": "Trust",
+      "name": "trust",
+      "instructions": "Ścieżka w treści: trust",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "type": "group",
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_fg_9ca5cdeb61ed",
+          "label": "Tytuł",
+          "name": "title",
+          "instructions": "Ścieżka w treści: trust.title",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "text",
+          "default_value": "",
+          "placeholder": "",
+          "prepend": "",
+          "append": "",
+          "maxlength": ""
+        },
+        {
+          "key": "field_fg_0da808de744c",
+          "label": "Pozycje",
+          "name": "items",
+          "instructions": "Ścieżka w treści: trust.items",
+          "required": 0,
+          "conditional_logic": 0,
+          "wrapper": {
+            "width": "",
+            "class": "",
+            "id": ""
+          },
+          "type": "repeater",
+          "layout": "block",
+          "min": 0,
+          "max": 0,
+          "button_label": "Dodaj pozycję",
+          "collapsed": "field_fg_adb742d6c870",
+          "sub_fields": [
+            {
+              "key": "field_fg_adb742d6c870",
+              "label": "Identyfikator / kotwica",
+              "name": "id",
+              "instructions": "Ścieżka w treści: trust.items.id",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_e20cf1268c56",
+              "label": "Wartość",
+              "name": "value",
+              "instructions": "Ścieżka w treści: trust.items.value",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            },
+            {
+              "key": "field_fg_3c797dc62cf0",
+              "label": "Etykieta",
+              "name": "label",
+              "instructions": "Ścieżka w treści: trust.items.label",
+              "required": 0,
+              "conditional_logic": 0,
+              "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+              },
+              "type": "text",
+              "default_value": "",
+              "placeholder": "",
+              "prepend": "",
+              "append": "",
+              "maxlength": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "famur-gearo-landing.php"
+      }
+    ]
+  ],
+  "menu_order": 20,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "Wygenerowane przez wordpress/tools/generate.mjs. Nie edytuj ręcznie: zmiany w treści strony wprowadzaj w src/i18n lub w tym polu.",
+  "show_in_rest": 0
+}

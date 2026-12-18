@@ -1,0 +1,61 @@
+---
+import '@/styles/tokens.css';
+import '@/styles/base.css';
+import '@/styles/sections.css';
+import '@/styles/blocks.css';
+import font400 from '@/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2?url';
+import font800 from '@/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2?url';
+import { SITE, SITE_ENV, IS_TEST_ENV, IMAGE_MODE, config, absUrl, langUrl, url, otherLang } from '@/lib/content';
+import type { Lang } from '@/lib/content';
+
+interface Props { lang: Lang; t: any; jsonLd: any[]; }
+const { lang, t, jsonLd } = Astro.props;
+const canonical = absUrl(`${lang}/`);
+const alt = otherLang(lang);
+// W trybie "placeholder" obraz udostępniania to neutralna karta z logotypem (zdjęcie turbin czeka na zgodę, patrz src/data/assets.json → ogImage).
+const ogPlaceholder = IMAGE_MODE === 'placeholder';
+const ogImage = absUrl(ogPlaceholder ? 'assets/og/famur-gearo-landing-og-placeholder.png' : 'assets/og/famur-gearo-landing-og.jpg');
+const ogAlt = ogPlaceholder ? 'FAMUR Gearo' : t.meta.ogImageAlt;
+const noindex = IS_TEST_ENV;
+---
+<!doctype html>
+<html lang={lang} class="famur-gearo-html">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.meta.title}</title>
+    <meta name="description" content={t.meta.description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="pl" href={absUrl('pl/')} />
+    <link rel="alternate" hreflang="en" href={absUrl('en/')} />
+    <link rel="alternate" hreflang="x-default" href={absUrl('pl/')} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="theme-color" content="#00405e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FAMUR Gearo" />
+    <meta property="og:locale" content={t.locale} />
+    <meta property="og:locale:alternate" content={lang === 'pl' ? 'en_GB' : 'pl_PL'} />
+    <meta property="og:title" content={t.meta.ogTitle} />
+    <meta property="og:description" content={t.meta.ogDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={ogAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href={url('assets/favicon.svg')} type="image/svg+xml" />
+    <link rel="preload" as="font" type="font/woff2" href={font400} crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href={font800} crossorigin />
+    {jsonLd.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
+    <script is:inline define:vars={{ gtmId: config.gtmId }}>
+      window.dataLayer = window.dataLayer || [];
+      // GTM ładuje się wyłącznie, gdy PUBLIC_GTM_ID jest ustawione (w środowisku testowym zostaje puste).
+      if (gtmId) {
+        window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(gtmId);
+        document.head.appendChild(s);
+      }
+    </script>
+  </head>
+  <body style="margin:0">
+    <slot />
+  </body>
+</html>

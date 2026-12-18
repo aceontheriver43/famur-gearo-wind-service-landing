@@ -1,0 +1,201 @@
+/* Style bazowe i komponenty wspólne. Wszystkie selektory są ograniczone do #famur-gearo-landing
+   albo mają prefiks .famur-gearo-, więc nie nadpisują stylów motywu WordPress. */
+
+:where(#famur-gearo-landing),
+:where(#famur-gearo-landing) *,
+:where(#famur-gearo-landing) *::before,
+:where(#famur-gearo-landing) *::after { box-sizing: border-box; }
+
+#famur-gearo-landing {
+  font-family: var(--famur-gearo-font);
+  font-size: var(--famur-gearo-fs-body);
+  line-height: 1.6;
+  color: var(--famur-gearo-text);
+  background: var(--famur-gearo-white);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  position: relative;
+  overflow-x: clip;
+}
+:where(#famur-gearo-landing) img,
+:where(#famur-gearo-landing) svg,
+:where(#famur-gearo-landing) canvas { max-width: 100%; display: block; }
+:where(#famur-gearo-landing) h1,
+:where(#famur-gearo-landing) h2,
+:where(#famur-gearo-landing) h3,
+:where(#famur-gearo-landing) p,
+:where(#famur-gearo-landing) ul,
+:where(#famur-gearo-landing) ol,
+:where(#famur-gearo-landing) figure,
+:where(#famur-gearo-landing) dl,
+:where(#famur-gearo-landing) dd { margin: 0; padding: 0; }
+:where(#famur-gearo-landing) ul,
+:where(#famur-gearo-landing) ol { list-style: none; }
+:where(#famur-gearo-landing) a { color: inherit; }
+:where(#famur-gearo-landing) button,
+:where(#famur-gearo-landing) input,
+:where(#famur-gearo-landing) select,
+:where(#famur-gearo-landing) textarea { font: inherit; color: inherit; }
+:where(#famur-gearo-landing) button { cursor: pointer; }
+:where(#famur-gearo-landing) [hidden] { display: none !important; }
+
+:where(#famur-gearo-landing) :focus-visible {
+  outline: 3px solid var(--famur-gearo-focus);
+  outline-offset: 3px;
+}
+#famur-gearo-landing .famur-gearo-dark { --famur-gearo-focus: var(--famur-gearo-cyan); }
+
+.famur-gearo-sr-only {
+  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* ---------- Sekcje i kontener ---------- */
+.famur-gearo-section { padding-block: var(--famur-gearo-section-y); position: relative; scroll-margin-top: calc(var(--famur-gearo-header-h) - 1px); }
+.famur-gearo-section--light { background: var(--famur-gearo-white); color: var(--famur-gearo-text); }
+.famur-gearo-section--mist { background: var(--famur-gearo-mist); color: var(--famur-gearo-text); }
+.famur-gearo-section--navy { background: var(--famur-gearo-navy); color: var(--famur-gearo-white); --famur-gearo-focus: var(--famur-gearo-cyan); }
+.famur-gearo-container { width: 100%; max-width: var(--famur-gearo-max); margin-inline: auto; padding-inline: var(--famur-gearo-gutter); }
+
+.famur-gearo-eyebrow {
+  font-size: var(--famur-gearo-fs-eyebrow); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--famur-gearo-navy); margin-bottom: 0.9rem; display: flex; align-items: center; gap: 0.75rem;
+}
+.famur-gearo-eyebrow::before { content: ''; width: 28px; height: 2px; background: var(--famur-gearo-cyan); flex: none; }
+.famur-gearo-section--navy .famur-gearo-eyebrow { color: var(--famur-gearo-cyan); }
+
+.famur-gearo-h2 { font-size: var(--famur-gearo-fs-h2); line-height: 1.12; font-weight: 700; letter-spacing: -0.015em; max-width: 24ch; text-wrap: balance; }
+.famur-gearo-h3 { font-size: var(--famur-gearo-fs-h3); line-height: 1.25; font-weight: 700; letter-spacing: -0.005em; }
+.famur-gearo-lead { font-size: var(--famur-gearo-fs-lead); line-height: 1.55; max-width: 62ch; color: var(--famur-gearo-text-soft); margin-top: 1.1rem; }
+.famur-gearo-section--navy .famur-gearo-lead { color: rgba(255, 255, 255, 0.82); }
+.famur-gearo-head { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+
+/* ---------- Przyciski ---------- */
+.famur-gearo-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  min-height: 48px; padding: 0.8rem 1.5rem; border: 2px solid transparent; border-radius: var(--famur-gearo-radius);
+  font-weight: 700; font-size: 0.98rem; line-height: 1.2; text-decoration: none; text-align: center;
+  transition: background-color 0.18s var(--famur-gearo-ease), color 0.18s var(--famur-gearo-ease), border-color 0.18s var(--famur-gearo-ease);
+}
+.famur-gearo-btn--primary { background: var(--famur-gearo-cyan); color: var(--famur-gearo-navy); }
+.famur-gearo-btn--primary:hover { background: var(--famur-gearo-white); }
+.famur-gearo-section--light .famur-gearo-btn--primary,
+.famur-gearo-section--mist .famur-gearo-btn--primary { background: var(--famur-gearo-navy); color: var(--famur-gearo-white); }
+.famur-gearo-section--light .famur-gearo-btn--primary:hover,
+.famur-gearo-section--mist .famur-gearo-btn--primary:hover { background: var(--famur-gearo-navy-deep); }
+.famur-gearo-btn--ghost { border-color: currentColor; background: transparent; }
+.famur-gearo-btn--ghost:hover { background: rgba(82, 195, 241, 0.15); }
+.famur-gearo-btn--text {
+  min-height: 0; padding: 0.25rem 0; border: 0; background: none; font-weight: 700; color: var(--famur-gearo-navy);
+  text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; text-decoration-color: var(--famur-gearo-cyan);
+}
+.famur-gearo-section--navy .famur-gearo-btn--text { color: var(--famur-gearo-white); }
+.famur-gearo-btn svg { width: 1.1em; height: 1.1em; flex: none; }
+
+.famur-gearo-icon { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; stroke-linejoin: miter; flex: none; }
+
+.famur-gearo-badge {
+  display: inline-block; padding: 0.18rem 0.55rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em;
+  border: 1px solid var(--famur-gearo-line); color: var(--famur-gearo-navy); background: var(--famur-gearo-white);
+}
+.famur-gearo-section--navy .famur-gearo-badge { border-color: var(--famur-gearo-line-dark); color: var(--famur-gearo-cyan); background: transparent; }
+
+/* ---------- Zdjęcia ---------- */
+.famur-gearo-pic { display: block; width: 100%; height: auto; background: var(--famur-gearo-mist); object-fit: cover; }
+.famur-gearo-pic--placeholder { display: flex; align-items: center; justify-content: center; height: auto; background: var(--famur-gearo-mist); color: var(--famur-gearo-navy); border: 1px dashed var(--famur-gearo-line); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; text-align: center; padding: 1rem; }
+.famur-gearo-figure { position: relative; }
+.famur-gearo-figure::after {
+  content: ''; position: absolute; inset: 0; border: 1px solid rgba(0, 64, 94, 0.15); pointer-events: none;
+}
+
+/* ---------- Pasek testowy ---------- */
+.famur-gearo-testbar {
+  background: var(--famur-gearo-ink); color: var(--famur-gearo-white); font-size: 0.8rem; text-align: center; padding: 0.45rem var(--famur-gearo-gutter);
+}
+.famur-gearo-testbar strong { color: var(--famur-gearo-cyan); letter-spacing: 0.08em; text-transform: uppercase; margin-right: 0.5rem; }
+
+/* ---------- Postęp przewijania ---------- */
+.famur-gearo-progress { position: fixed; z-index: 61; left: 0; right: 0; top: 0; height: 3px; background: transparent; pointer-events: none; }
+.famur-gearo-progress__bar { height: 100%; background: var(--famur-gearo-cyan); transform-origin: left center; transform: scaleX(var(--famur-gearo-p, 0)); }
+
+/* ---------- Nagłówek ---------- */
+.famur-gearo-header {
+  position: sticky; top: 0; z-index: 60; height: var(--famur-gearo-header-h);
+  background: var(--famur-gearo-navy); color: var(--famur-gearo-white);
+  border-bottom: 1px solid var(--famur-gearo-line-dark); --famur-gearo-focus: var(--famur-gearo-cyan);
+}
+.famur-gearo-header__in { height: 100%; display: flex; align-items: center; gap: clamp(1rem, 2.5vw, 2.5rem); }
+.famur-gearo-header__logo { --w: 172px; display: block; flex: none; width: var(--w); height: calc(var(--w) / 8.09); overflow: hidden; position: relative; }
+.famur-gearo-header__logo img { position: absolute; left: calc(var(--w) * -0.0787); top: calc(var(--w) * -0.0843); width: calc(var(--w) * 1.1594); height: auto; max-width: none; }
+.famur-gearo-nav { display: none; margin-left: auto; }
+.famur-gearo-nav ul { display: flex; gap: clamp(1rem, 2vw, 2.2rem); }
+.famur-gearo-nav a { text-decoration: none; font-weight: 600; font-size: 0.92rem; padding: 0.5rem 0; border-bottom: 2px solid transparent; }
+.famur-gearo-nav a:hover, .famur-gearo-nav a[aria-current='true'] { border-bottom-color: var(--famur-gearo-cyan); }
+.famur-gearo-header__tools { display: flex; align-items: center; gap: 0.6rem; margin-left: auto; }
+.famur-gearo-lang { display: inline-flex; align-items: center; font-weight: 700; font-size: 0.85rem; border: 1px solid var(--famur-gearo-line-dark); }
+.famur-gearo-lang span, .famur-gearo-lang a { padding: 0.4rem 0.6rem; text-decoration: none; line-height: 1; }
+.famur-gearo-lang [aria-current] { background: var(--famur-gearo-cyan); color: var(--famur-gearo-navy); }
+.famur-gearo-lang a:hover { background: rgba(255, 255, 255, 0.12); }
+.famur-gearo-header__cta { display: none; min-height: 44px; padding: 0.55rem 1.1rem; font-size: 0.92rem; }
+.famur-gearo-burger {
+  display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; background: transparent;
+  border: 1px solid var(--famur-gearo-line-dark); color: var(--famur-gearo-white);
+}
+.famur-gearo-burger svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: square; }
+.famur-gearo-drawer {
+  position: fixed; inset: var(--famur-gearo-header-h) 0 0 0; z-index: 59; background: var(--famur-gearo-navy-deep); color: var(--famur-gearo-white);
+  padding: 1.5rem var(--famur-gearo-gutter) 2rem; overflow-y: auto; --famur-gearo-focus: var(--famur-gearo-cyan);
+}
+.famur-gearo-drawer a { display: block; text-decoration: none; font-size: 1.35rem; font-weight: 700; padding: 0.9rem 0; border-bottom: 1px solid var(--famur-gearo-line-dark); }
+.famur-gearo-drawer .famur-gearo-btn { margin-top: 1.5rem; width: 100%; border-bottom: 2px solid transparent; font-size: 1.05rem; }
+@media (min-width: 1040px) {
+  .famur-gearo-nav { display: block; }
+  .famur-gearo-header__tools { margin-left: 0; }
+  .famur-gearo-header__cta { display: inline-flex; }
+  .famur-gearo-burger, .famur-gearo-drawer { display: none !important; }
+}
+@media (min-width: 640px) { .famur-gearo-header__logo { --w: 236px; } }
+
+/* ---------- Pływające CTA ---------- */
+.famur-gearo-float {
+  position: fixed; z-index: 55; right: clamp(1rem, 2vw, 2rem); bottom: clamp(1rem, 2vw, 2rem); display: none;
+  align-items: center; gap: 1rem; padding: 0.8rem 0.8rem 0.8rem 1.2rem; background: var(--famur-gearo-navy); color: var(--famur-gearo-white);
+  border: 1px solid var(--famur-gearo-line-dark); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.28); --famur-gearo-focus: var(--famur-gearo-cyan);
+  transform: translateY(24px); opacity: 0; pointer-events: none; visibility: hidden; transition: transform 0.3s var(--famur-gearo-ease), opacity 0.3s var(--famur-gearo-ease), visibility 0s 0.3s;
+}
+.famur-gearo-float[data-visible='true'] { transform: none; opacity: 1; pointer-events: auto; visibility: visible; transition-delay: 0s; }
+.famur-gearo-float p { font-weight: 600; font-size: 0.92rem; max-width: 16ch; line-height: 1.3; }
+.famur-gearo-float .famur-gearo-btn { min-height: 44px; padding: 0.5rem 1rem; font-size: 0.9rem; }
+@media (min-width: 900px) { .famur-gearo-float { display: flex; } }
+
+.famur-gearo-bar {
+  position: fixed; z-index: 55; left: 0; right: 0; bottom: 0; display: flex; gap: 0.5rem; padding: 0.6rem var(--famur-gearo-gutter) calc(0.6rem + env(safe-area-inset-bottom));
+  background: var(--famur-gearo-navy); border-top: 1px solid var(--famur-gearo-line-dark); --famur-gearo-focus: var(--famur-gearo-cyan);
+  transform: translateY(100%); visibility: hidden; transition: transform 0.3s var(--famur-gearo-ease), visibility 0s 0.3s;
+}
+.famur-gearo-bar[data-visible='true'] { transform: none; visibility: visible; transition-delay: 0s; }
+.famur-gearo-bar .famur-gearo-btn { flex: 1; min-height: 46px; }
+.famur-gearo-bar__tel { flex: none !important; width: 52px; padding: 0; color: var(--famur-gearo-white); border-color: var(--famur-gearo-line-dark); }
+@media (min-width: 900px) { .famur-gearo-bar { display: none; } }
+@media (max-width: 899px) { #famur-gearo-landing { padding-bottom: 66px; } }
+
+/* ---------- Animacje wejścia (tylko gdy JS działa i użytkownik nie ogranicza ruchu) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  #famur-gearo-landing.famur-gearo-reveal [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity 0.7s var(--famur-gearo-ease), transform 0.7s var(--famur-gearo-ease); }
+  #famur-gearo-landing.famur-gearo-reveal [data-reveal].is-in { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #famur-gearo-landing *, #famur-gearo-landing *::before, #famur-gearo-landing *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+/* Ciemne tła spoza .famur-gearo-section--navy (hero, podróż, kontakt) używają tych samych kolorów tekstu */
+.famur-gearo-hero .famur-gearo-eyebrow, .famur-gearo-journey .famur-gearo-eyebrow, .famur-gearo-contact .famur-gearo-eyebrow { color: var(--famur-gearo-cyan); }
+.famur-gearo-journey .famur-gearo-lead, .famur-gearo-contact .famur-gearo-lead { color: rgba(255, 255, 255, 0.82); }
+.famur-gearo-journey .famur-gearo-btn--text, .famur-gearo-contact .famur-gearo-btn--text, .famur-gearo-hero .famur-gearo-btn--text { color: var(--famur-gearo-white); }
+.famur-gearo-journey .famur-gearo-badge, .famur-gearo-contact .famur-gearo-badge { border-color: var(--famur-gearo-line-dark); color: var(--famur-gearo-cyan); background: transparent; }
+.famur-gearo-form .famur-gearo-btn--text { color: var(--famur-gearo-navy); }
+.famur-gearo-journey .famur-gearo-btn--primary, .famur-gearo-contact .famur-gearo-btn--primary { background: var(--famur-gearo-cyan); color: var(--famur-gearo-navy); }
+.famur-gearo-journey .famur-gearo-btn--primary:hover { background: var(--famur-gearo-white); }
+
+a.famur-gearo-badge { text-decoration: none; }
+a.famur-gearo-badge:hover { border-color: currentColor; }

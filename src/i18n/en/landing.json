@@ -1,0 +1,947 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "meta": {
+    "title": "Wind Turbine Gearbox Overhaul & Service | FAMUR Gearo",
+    "description": "Gearbox and main shaft overhaul, up-tower repairs, major component exchange and diagnostics for wind turbines. In-house workshop and load test stand. Request a quote.",
+    "ogTitle": "FAMUR Gearo: wind turbine gearboxes and main components",
+    "ogDescription": "Diagnostics, overhaul, exchange and service. From nacelle inspections to gearbox load testing.",
+    "ogImageAlt": "Wind turbines in a field"
+  },
+  "ui": {
+    "skipToContent": "Skip to content",
+    "skipJourney": "Skip the animation and go to services",
+    "requestQuote": "Request a quote",
+    "requestQuoteShort": "Quote",
+    "menu": "Menu",
+    "menuClose": "Close menu",
+    "langSwitch": "Switch language to Polish",
+    "langCurrent": "EN",
+    "langOther": "PL",
+    "scrollProgress": "Page scroll progress",
+    "floatingCta": "Need technical support?",
+    "floatingCtaAction": "Describe the problem",
+    "close": "Close",
+    "readMore": "See scope",
+    "source": "Source",
+    "performedBy": "Delivered by",
+    "demoBadge": "Test version",
+    "demoNotice": "Test version of the page. The 3D model is illustrative and does not depict FAMUR Gearo designs.",
+    "modelDisclaimer": "The 3D model is illustrative: it shows the turbine layout, not the design of specific equipment.",
+    "noWebgl": "The 3D view could not be started. The same scope of services is shown below as text.",
+    "reducedMotion": "Animation is off, following your system settings. Select a turbine element to see the service scope.",
+    "journeyProgress": "Step",
+    "of": "of",
+    "next": "Next",
+    "prev": "Back",
+    "all": "All",
+    "owners": {
+      "famur-gearo": "FAMUR Gearo",
+      "total-wind": "Total Wind PL (FAMUR Gearo Group)",
+      "windhunter-service": "windhunter service (FAMUR Gearo Group)",
+      "windhunter-academy": "windhunter academy (FAMUR Gearo Group)"
+    },
+    "components": {
+      "gearbox": "Main gearbox",
+      "main-shaft": "Main shaft",
+      "main-bearing": "Main shaft bearings",
+      "hss": "High-speed shaft (HSS)",
+      "generator": "Generator",
+      "blades": "Blades",
+      "tower": "Tower",
+      "other": "Other / not sure"
+    }
+  },
+  "nav": {
+    "aria": "Main navigation",
+    "items": [
+      {
+        "id": "solutions",
+        "label": "Solutions",
+        "href": "#solutions"
+      },
+      {
+        "id": "services",
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "id": "technology",
+        "label": "Technology",
+        "href": "#technology"
+      },
+      {
+        "id": "cases",
+        "label": "Case studies",
+        "href": "#case-studies"
+      },
+      {
+        "id": "contact",
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "FAMUR Gearo · wind energy service",
+    "title": "Wind turbine gearboxes and main components: diagnostics, overhaul, service",
+    "lead": "We overhaul gearboxes and main shafts in our own workshop in Katowice, replace bearings and HSS components inside the nacelle, and load-test gearboxes on our test stand.",
+    "ctaPrimary": "Request a quote",
+    "ctaSecondary": "Choose your problem",
+    "scrollHint": "Scroll to look inside the nacelle",
+    "sceneLabel": "Illustrative wind turbine model",
+    "chips": [
+      "Gearbox overhaul",
+      "Main shafts",
+      "Up-tower service",
+      "Spare gearboxes"
+    ]
+  },
+  "trust": {
+    "title": "Facts, not claims",
+    "items": [
+      {
+        "id": "experience",
+        "value": "40+",
+        "label": "years of experience in designing, manufacturing and repairing gearboxes"
+      },
+      {
+        "id": "installed",
+        "value": "1,000+",
+        "label": "turbines installed (Total Wind PL, FAMUR Gearo Group)"
+      },
+      {
+        "id": "teams",
+        "value": "20",
+        "label": "independent service teams across Europe"
+      },
+      {
+        "id": "udt",
+        "value": "UDT",
+        "label": "authorised wind turbine service provider in Poland"
+      },
+      {
+        "id": "iso",
+        "value": "ISO",
+        "label": "9001 · 14001 · 45001"
+      }
+    ]
+  },
+  "problem": {
+    "id": "solutions",
+    "title": "What is happening with your turbine?",
+    "intro": "Pick the situation closest to yours. We will show which services may help and prepare an enquiry with your problem described.",
+    "options": {
+      "suspected-damage": {
+        "label": "I suspect gearbox or bearing damage",
+        "hint": "We start with inspection and diagnostics to establish condition and scope of work."
+      },
+      "overhaul": {
+        "label": "My gearbox needs an overhaul",
+        "hint": "Workshop overhaul with dimensional checks and a load test."
+      },
+      "exchange": {
+        "label": "I need a spare gearbox or a component exchange",
+        "hint": "Supply and replacement by service technicians, with access to our own spare gearboxes."
+      },
+      "shaft-bearing": {
+        "label": "Damaged main shaft or bearing",
+        "hint": "Shaft refurbishment by laser cladding, or bearing replacement in the nacelle."
+      },
+      "uptower": {
+        "label": "I want to repair the drivetrain without removing the gearbox",
+        "hint": "Bearing and HSS replacement and alignment directly in the turbine."
+      },
+      "om": {
+        "label": "I need service or an O&M contract for a wind farm",
+        "hint": "Maintenance, corrective repairs and contracts matched to the scope you need."
+      },
+      "blades-tower": {
+        "label": "Blades or tower need inspection",
+        "hint": "Inspection and repair at height, including lightning protection verification."
+      },
+      "monitoring": {
+        "label": "I want to detect failures earlier",
+        "hint": "Monitoring of vibration, temperature, lubrication and oil contamination."
+      }
+    },
+    "resultTitle": "Services that may fit",
+    "resultNote": "We confirm the scope after reviewing your enquiry. This selection is neither an offer nor a diagnosis.",
+    "cta": "Describe the problem in an enquiry",
+    "reset": "Choose another situation"
+  },
+  "journey": {
+    "id": "turbine",
+    "title": "Inside the wind turbine",
+    "intro": "Scroll to enter the nacelle. Each step shows a drivetrain element and the services we deliver around it.",
+    "legendTitle": "Service scope",
+    "hotspotsTitle": "Select a turbine element",
+    "hotspotsHint": "Click a point on the model or choose an element from the list.",
+    "states": {
+      "overview": {
+        "title": "The complete turbine",
+        "text": "Tower, nacelle, hub and blades. Most of our services concern the drivetrain inside the nacelle."
+      },
+      "nacelle": {
+        "title": "The nacelle",
+        "text": "The drivetrain works here: bearings, main shaft, gearbox, high-speed shaft and generator."
+      },
+      "cutaway": {
+        "title": "Nacelle cutaway",
+        "text": "We remove the cover to show the drivetrain in the order of torque flow."
+      },
+      "drivetrain": {
+        "title": "The drivetrain",
+        "text": "The main shaft, running on bearings, carries torque from the hub to the gearbox. Behind the gearbox, the HSS connects to the generator."
+      },
+      "gearbox": {
+        "title": "Main gearbox",
+        "text": "We overhaul it in our Katowice workshop and test it on the test stand. We also build our own GearoX 2.0 gearbox for turbines up to 2 MW."
+      },
+      "gearbox-exploded": {
+        "title": "Overhaul, element by element",
+        "text": "Disassembly, visual inspection, measurement of bearings, gearing and housing, material tests and a technical report. Only then comes the quote and repair scope."
+      },
+      "main-shaft": {
+        "title": "Main shaft and bearings",
+        "text": "The shaft carries rotor loads. Worn surfaces and bearing seats can be restored in the workshop, or bearings can be replaced in the nacelle."
+      },
+      "main-shaft-exploded": {
+        "title": "Shaft refurbishment",
+        "text": "Robotised laser cladding restores worn surfaces on shafts up to Ø2,500 mm and 20 t, with low thermal impact on the component."
+      },
+      "service-view": {
+        "title": "Repairs inside the nacelle",
+        "text": "Bearing and HSS replacement and drivetrain alignment are carried out directly in the turbine, without removing the gearbox."
+      },
+      "other-areas": {
+        "title": "Blades, tower and monitoring",
+        "text": "Rope access teams inspect blades and the tower. CMS tracks vibration, temperature, lubrication and contamination."
+      },
+      "reassembly": {
+        "title": "Back together",
+        "text": "Refurbished or new elements return to the drivetrain. Gearboxes go through load testing before they are returned to the customer."
+      },
+      "final": {
+        "title": "Describe your turbine",
+        "text": "Give us the manufacturer, model and symptoms. We will tell you what scope makes sense and where to start."
+      }
+    },
+    "hotspots": {
+      "blades": {
+        "label": "Blades and hub",
+        "title": "Blades",
+        "text": "External and internal inspections, lightning protection verification, leading edge protection, laminate repair and blade-to-hub bushing repair. Delivered by windhunter service."
+      },
+      "main-bearing": {
+        "label": "Main shaft bearings",
+        "title": "Drivetrain bearings",
+        "text": "Bearing replacement in the nacelle and borescope inspection of main shaft and blade bearings without disassembly."
+      },
+      "main-shaft": {
+        "label": "Main shaft",
+        "title": "Main shaft",
+        "text": "Refurbishment of worn surfaces by laser cladding and machining, or shaft replacement including rotor and gearbox removal."
+      },
+      "gearbox": {
+        "label": "Main gearbox",
+        "title": "Main gearbox",
+        "text": "Overhaul, load testing, our own GearoX 2.0 gearbox and spare gearboxes from stock."
+      },
+      "hss": {
+        "label": "HSS",
+        "title": "High-speed shaft (HSS)",
+        "text": "HSS component replacement directly in the turbine and borescope assessment of HSS bearings."
+      },
+      "generator": {
+        "label": "Generator",
+        "title": "Generator",
+        "text": "Supply and replacement of major components, and mechanical, electrical and hydraulic overhauls."
+      },
+      "tower": {
+        "label": "Tower",
+        "title": "Tower",
+        "text": "Inspection and repair of tower coatings, flange sealing repair and internal and external cleaning by rope access."
+      },
+      "cms": {
+        "label": "CMS monitoring",
+        "title": "Condition monitoring (CMS)",
+        "text": "Vibration, temperature, lubrication and oil contamination, with data analysis and service recommendations."
+      }
+    },
+    "hotspotCta": "Ask about this element"
+  },
+  "stories": {
+    "gearbox": {
+      "id": "gearbox-overhaul",
+      "eyebrow": "Gearboxes",
+      "title": "Gearbox overhaul from first inspection to load test",
+      "text": "We disassemble, assess and measure the gearbox, and only then present a technical report and quote. Repairs happen in our own plant, which has machining, heat treatment and ZEISS coordinate measuring machines.",
+      "points": [
+        "Technical report and quote before the overhaul starts",
+        "Component refurbishment or replacement, bearing replacement, re-grinding of gear teeth",
+        "Running-in and testing on the test stand"
+      ],
+      "services": [
+        "gearbox-overhaul",
+        "gearbox-testing"
+      ],
+      "cta": "Ask about gearbox overhaul"
+    },
+    "shaft": {
+      "id": "main-shafts",
+      "eyebrow": "Main shafts and bearings",
+      "title": "Main shaft: refurbished instead of waiting for a new one",
+      "text": "A robotised laser cladding station restores worn surfaces and bearing seats. Cladding limits thermal impact on the material, and machining and measurement complete the process.",
+      "points": [
+        "Components up to Ø2,500 mm, 4,000 mm long and 20 t",
+        "Laser surface hardening to about 1.5 mm depth",
+        "Shaft and bearing replacement when refurbishment is not enough"
+      ],
+      "services": [
+        "main-shaft"
+      ],
+      "cta": "Ask about the main shaft"
+    },
+    "uptower": {
+      "id": "up-tower-service",
+      "eyebrow": "Up-tower service",
+      "title": "Repairs in the nacelle, without removing the gearbox",
+      "text": "We replace bearings and HSS components and align the drivetrain directly in the turbine. The GearoX 2.0 gearbox has a split housing in its cylindrical section, which makes such work easier.",
+      "points": [
+        "Drivetrain bearing replacement",
+        "HSS component replacement in the turbine",
+        "Precision drivetrain alignment"
+      ],
+      "services": [
+        "uptower"
+      ],
+      "cta": "Ask about up-tower repairs"
+    },
+    "exchange": {
+      "id": "component-exchange",
+      "eyebrow": "Component exchange",
+      "title": "A spare gearbox instead of waiting for a new one to be built",
+      "text": "We supply major components and replace them with our own service technicians. We have access to spare gearboxes made in our plant. We confirm availability for a specific turbine type when we answer your enquiry.",
+      "points": [
+        "Supply of major components, including spare gearboxes",
+        "Replacement on the turbine by qualified technicians",
+        "Overhaul back-up: mechanical, electrical and hydraulic"
+      ],
+      "services": [
+        "component-exchange"
+      ],
+      "cta": "Ask about component exchange"
+    },
+    "diagnostics": {
+      "id": "diagnostics",
+      "eyebrow": "Diagnostics and monitoring",
+      "title": "See inside the gearbox without taking it apart",
+      "text": "Borescope inspection lets us assess bearings and gearing without disassembling the gearbox. The results help decide on continued operation and plan the work. CMS adds continuous observation of the turbine.",
+      "points": [
+        "Inspection of main gearboxes, main shaft bearings and blade bearings",
+        "Inspection report with overhaul or modernisation proposals",
+        "Monitoring of vibration, temperature, lubrication and contamination"
+      ],
+      "services": [
+        "diagnostics",
+        "cms"
+      ],
+      "cta": "Ask about inspection"
+    },
+    "blades": {
+      "id": "blades-and-more",
+      "eyebrow": "Blades and other Group services",
+      "title": "Blades, tower and related services",
+      "text": "FAMUR Gearo Group companies also handle blade inspection and repair, rope access work, turbine installation, wind measurement and GWO training. These are separate competences: for each service we state who delivers it.",
+      "points": [
+        "Blade inspection and repair and rope access work (windhunter service)",
+        "Transport, installation and service of turbines (Total Wind PL)",
+        "GWO training (windhunter academy)"
+      ],
+      "services": [
+        "blade-service",
+        "rope-access",
+        "installation"
+      ],
+      "cta": "Ask about blades and tower"
+    }
+  },
+  "catalogue": {
+    "id": "services",
+    "title": "Service catalogue",
+    "intro": "Select a service to see its scope. You can add any of them straight to an enquiry.",
+    "groups": {
+      "gearboxes": "Gearboxes",
+      "shafts": "Main shafts and bearings",
+      "turbine-service": "Turbine service",
+      "height": "Blades and work at height",
+      "group": "Other Group services"
+    },
+    "scopeTitle": "Scope",
+    "ctaService": "Ask about this service",
+    "services": {
+      "gearbox-overhaul": {
+        "title": "Wind turbine gearbox overhaul",
+        "summary": "Complete workshop overhaul: inspection, disassembly, measurement, component repair or replacement, assembly and testing.",
+        "scope": [
+          "Inspection before disassembly, disassembly and visual inspection of components",
+          "Measurement of bearing assemblies, gear elements and housing, material tests",
+          "Technical report and quote before the overhaul starts",
+          "Component refurbishment or replacement, bearing replacement, microgeometry optimisation by re-grinding gear teeth",
+          "Refurbishment of journals, bearing seats and the gearbox housing",
+          "Running-in and testing on the test stand"
+        ],
+        "proof": "The overhaul uses our own machining and heat treatment, and gear elements are inspected on ZEISS measuring machines."
+      },
+      "gearbox-testing": {
+        "title": "Gearbox load testing and running-in",
+        "summary": "New and overhauled gearboxes are checked on our own test stand before they go back to the customer.",
+        "scope": [
+          "Testing under load",
+          "Vibration and temperature measurements",
+          "Lubrication system pressure monitoring",
+          "Sound intensity testing",
+          "Energy return to the grid",
+          "Technical condition assessment"
+        ],
+        "proof": "Test stand rated at 5.4 MW, with peak power up to 8.0 MW."
+      },
+      "gearbox-manufacturing": {
+        "title": "Gearbox manufacturing: GearoX 2.0",
+        "summary": "Our own main gearbox for turbines up to 2 MW, designed to IEC 61400-4.",
+        "scope": [
+          "Rated power 2,000 kW, gear ratio 100.536, adjustable to the application",
+          "Classic split housing of the cylindrical section, enabling up-tower work without removing the whole gearbox",
+          "Compatibility: Vestas V80, V90, V100 and Gamesa G80, G87, G90, G97",
+          "Can be fitted with side-stream filtration, vibration diagnostics and CMS-class systems",
+          "Weight 15,350 kg, 310 l of oil, operating temperature −20°C to +45°C inside the nacelle"
+        ],
+        "proof": "The first Polish main gearbox for wind turbines up to 2 MW rated power, produced in 2024."
+      },
+      "engineering": {
+        "title": "Engineering and failure root-cause analysis",
+        "summary": "We establish why a gearbox failed and modify the design to remove the cause.",
+        "scope": [
+          "Failure root-cause analysis",
+          "Gearbox design and modernisation, reverse engineering",
+          "Verification calculations: strength of materials, heat transfer, fluid mechanics",
+          "Repair advice and engineering support in case of claims",
+          "Proprietary diagnostic systems in a configuration agreed with the customer"
+        ],
+        "proof": "Designs are developed in 3D CAD, and solutions are verified, among other methods, by finite element analysis."
+      },
+      "main-shaft": {
+        "title": "Main shaft refurbishment",
+        "summary": "Worn surfaces and bearing seats are restored at a robotised laser cladding station.",
+        "scope": [
+          "Shaft inspection and condition assessment",
+          "Laser cladding of worn surfaces and bearing seats",
+          "Machining and dimensional verification",
+          "Surface protection and reassembly of the unit",
+          "Laser surface hardening to about 1.5 mm"
+        ],
+        "proof": "Components up to Ø2,500 mm, 4,000 mm in length and 20 t."
+      },
+      "uptower": {
+        "title": "Repairs inside the nacelle (up-tower)",
+        "summary": "Bearing and HSS component replacement and drivetrain alignment in the turbine, without removing the gearbox.",
+        "scope": [
+          "Drivetrain bearing replacement",
+          "High-speed shaft (HSS) component replacement directly in the turbine",
+          "Precision drivetrain alignment"
+        ],
+        "proof": "The work draws on our experience in gearbox design and service and on access to our own production facilities."
+      },
+      "technical-service": {
+        "title": "Wind turbine technical service",
+        "summary": "Maintenance, corrective repairs, condition assessments and on-site support across Europe.",
+        "scope": [
+          "Maintenance to manufacturer guidelines, reporting, lift and hoist servicing, support during UDT inspections",
+          "Corrective maintenance: 24/7 service personnel availability, fault diagnosis, repairs and engineering support",
+          "Technical condition assessments with reports and refurbishment recommendations",
+          "On-site technical support and specialised repairs"
+        ],
+        "proof": "Authorised wind turbine service provider in Poland with a UDT certificate."
+      },
+      "component-exchange": {
+        "title": "Major component exchange",
+        "summary": "Supply and replacement of gearboxes and other major components, with access to spare gearboxes.",
+        "scope": [
+          "Supply of major components, including our own spare gearboxes",
+          "On-site replacement by qualified technicians",
+          "Mechanical, electrical and hydraulic overhauls",
+          "Spare parts warehouse management"
+        ],
+        "proof": "We confirm spare gearbox availability for a specific model when we answer your enquiry."
+      },
+      "diagnostics": {
+        "title": "Borescope inspections and condition assessment",
+        "summary": "Assessment of the inside of gearboxes and bearings without disassembly, with a report and recommendations.",
+        "scope": [
+          "Inspection of the main gearbox, main shaft bearings and the blade bearing",
+          "Detailed inspection report",
+          "Overhaul or modernisation proposals",
+          "Engineering support in case of claims"
+        ],
+        "proof": "Inspections help detect damage early and plan service work."
+      },
+      "cms": {
+        "title": "Condition monitoring (CMS) and OCC",
+        "summary": "Early detection of abnormalities based on turbine data.",
+        "scope": [
+          "Monitoring of vibration, temperature, lubrication and contamination",
+          "Analysis of operating data and service recommendations",
+          "Remote monitoring, reporting and service coordination"
+        ],
+        "proof": "CMS solutions are designed by FAMUR Gearo."
+      },
+      "om-contracts": {
+        "title": "O&M service contracts",
+        "summary": "Three contract models: full scope, major components, or scope tailored to your needs.",
+        "scope": [
+          "Full Scope O&M: maintenance, repairs, monitoring and reporting",
+          "Major Component O&M: repair and replacement of major components",
+          "Customised O&M: agreement tailored to customer requirements",
+          "24/7 service readiness and remote turbine monitoring"
+        ],
+        "proof": "Over 100 turbines under care, with a total capacity above 200 MW."
+      },
+      "blade-service": {
+        "title": "Blade inspection and repair",
+        "summary": "Blade inspection, repair and protection carried out at height by windhunter service technicians.",
+        "scope": [
+          "External and internal blade inspections",
+          "Lightning protection system (LPS) verification",
+          "Leading edge protection and protective coatings",
+          "Fibreglass repair of blades, nacelle and spinner",
+          "Vortex generators and serrations",
+          "Blade-to-hub bushing repairs, chamfering"
+        ],
+        "proof": "Delivered by windhunter service, a FAMUR Gearo Group company."
+      },
+      "rope-access": {
+        "title": "Work at height (rope access)",
+        "summary": "Inspection, repair and cleaning of towers, nacelles and blades.",
+        "scope": [
+          "Rope access inspection and repair",
+          "Tower coating inspection and repair",
+          "Tower flange sealing repair",
+          "Internal and external turbine cleaning",
+          "Turbine rebranding: painting and wrapping"
+        ],
+        "proof": "Delivered by windhunter service, a FAMUR Gearo Group company."
+      },
+      "installation": {
+        "title": "Transport, installation and turbine service",
+        "summary": "The full scope of installation and service work is delivered by Total Wind PL.",
+        "scope": [
+          "Transport of components, including blades, towers, generators and gearboxes",
+          "Turbine installation for Gamesa, Enercon, Siemens, Nordex, Vestas and GE",
+          "Major component exchange, upgrades and periodic inspections",
+          "Crane services and project management"
+        ],
+        "proof": "Over 1,000 turbines installed in Europe, Africa and Asia."
+      },
+      "wind-measurement": {
+        "title": "Wind measurement and equipment service",
+        "summary": "Measurement masts, LiDAR and SoDAR devices and installation of special equipment, delivered by windhunter service.",
+        "scope": [
+          "Installation, configuration and removal of measurement masts",
+          "Service of LiDAR/SoDAR remote sensing devices",
+          "Installation of turbine equipment, including obstruction lights and bird and bat monitoring systems"
+        ],
+        "proof": "Delivered by windhunter service, a FAMUR Gearo Group company."
+      },
+      "training": {
+        "title": "Training for the wind industry",
+        "summary": "Courses certified by the Global Wind Organisation, delivered by windhunter academy.",
+        "scope": [
+          "GWO BST: basic safety training",
+          "GWO BTT: basic technical training",
+          "GWO Advanced: evacuation and rescue",
+          "Personal protective equipment: advice, sales, rental and inspection"
+        ],
+        "proof": "Delivered by windhunter academy, a FAMUR Gearo Group company."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Turbine platforms",
+    "id": "platforms",
+    "title": "Turbines we know from practice",
+    "intro": "The list covers platforms confirmed in our materials. A model missing from the list does not mean we cannot help.",
+    "searchLabel": "Search manufacturer or model",
+    "searchPlaceholder": "e.g. Vestas V90",
+    "filterLabel": "Filter by scope",
+    "tags": {
+      "gearox": "GearoX 2.0 compatible",
+      "om": "Full scope O&M",
+      "mcr": "MCR framework agreement",
+      "mainshaft": "Main shaft: project delivered",
+      "inspection": "Borescope inspections",
+      "install": "Installation (Total Wind PL)",
+      "service": "Service experience"
+    },
+    "empty": "That model is not on the list.",
+    "emptyCta": "Write to us with your turbine model",
+    "count": "Entries on the list",
+    "note": "MCR: framework agreement for major component replacement."
+  },
+  "technology": {
+    "id": "technology",
+    "title": "Technology and facilities",
+    "intro": "Seven stages, carried out in our Katowice plant and at the customer's site.",
+    "processTitle": "A component's path",
+    "steps": [
+      {
+        "title": "Diagnostics",
+        "text": "Inspection and condition assessment before deciding the scope."
+      },
+      {
+        "title": "Disassembly",
+        "text": "Dismantling, cleaning and visual inspection of components."
+      },
+      {
+        "title": "Verification",
+        "text": "Measurement of bearings, gearing and housing, material tests, technical report."
+      },
+      {
+        "title": "Refurbishment or replacement",
+        "text": "Machining and heat treatment, laser cladding, new parts supported by reverse engineering."
+      },
+      {
+        "title": "Assembly",
+        "text": "Unit assembly, dimensional verification and quality control."
+      },
+      {
+        "title": "Testing",
+        "text": "Running-in and load testing with measurement of operating parameters."
+      },
+      {
+        "title": "Delivery",
+        "text": "Return to the customer, replacement on the turbine, or delivery of a spare gearbox."
+      }
+    ],
+    "facilitiesTitle": "Departments and machines",
+    "facilities": [
+      {
+        "id": "machining",
+        "title": "Machining",
+        "image": "machining-center",
+        "text": "Juaristi and Union CNC boring machines handle housings up to 20 t with travels up to 7,050 × 3,000 × 2,500 mm. CNC lathes take shafts up to Ø1,000 mm and 2,500 mm long, and the DMG MORI DMU 270 FDS turns parts up to Ø3,000 mm.",
+        "figures": [
+          "up to 20 t",
+          "7,050 × 3,000 × 2,500 mm"
+        ]
+      },
+      {
+        "id": "gears",
+        "title": "Gear production",
+        "image": "cmm-measurement",
+        "text": "Gleason-Pfauter hobbing machines and grinders produce gears to DIN accuracy class 4, with hobbed module up to 25. All gear elements are measured on ZEISS machines and confirmed with measurement reports.",
+        "figures": [
+          "DIN 4",
+          "module up to 25"
+        ]
+      },
+      {
+        "id": "heat",
+        "title": "Heat treatment",
+        "image": "heat-treatment",
+        "text": "Pit furnaces with protective atmosphere for loads up to 5 t gross. Gas carburising with a 1–4 mm case and induction hardening to a depth of 1–5 mm.",
+        "figures": [
+          "up to 5 t",
+          "1–4 mm"
+        ]
+      },
+      {
+        "id": "laser",
+        "title": "Laser cladding",
+        "image": "laser-cladding",
+        "text": "A robotised station for refurbishing worn components and preventive cladding. It handles components up to Ø2,500 mm, 4,000 mm in length and 20 t.",
+        "figures": [
+          "Ø2,500 mm",
+          "20 t"
+        ]
+      },
+      {
+        "id": "test",
+        "title": "Test stand",
+        "image": "test-stand",
+        "text": "Load testing, vibration, temperature and lubrication pressure measurements, and sound intensity testing. Energy is returned to the grid.",
+        "figures": [
+          "5.4 MW",
+          "up to 8.0 MW"
+        ]
+      }
+    ],
+    "fundsAlt": "European Funds for Silesia, Republic of Poland, European Union, Silesian Voivodeship"
+  },
+  "gearox": {
+    "id": "gearox",
+    "eyebrow": "Our own product",
+    "title": "GearoX 2.0: main gearbox for turbines up to 2 MW",
+    "text": "Designed to IEC 61400-4 and produced in 2024. The split housing of the cylindrical section lets us carry out service work in the nacelle without removing the whole gearbox.",
+    "specTitle": "Specification",
+    "specs": [
+      {
+        "label": "Rated power",
+        "value": "2,000 kW"
+      },
+      {
+        "label": "Gear ratio",
+        "value": "100.536 (adjustable)"
+      },
+      {
+        "label": "Weight",
+        "value": "15,350 kg"
+      },
+      {
+        "label": "Oil volume",
+        "value": "310 l"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "−20°C to +45°C in the nacelle"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Vestas V80, V90, V100; Gamesa G80, G87, G90, G97"
+      }
+    ],
+    "cta": "Ask about GearoX 2.0"
+  },
+  "cases": {
+    "id": "case-studies",
+    "title": "Case studies",
+    "intro": "Selected projects. We do not name clients or wind farms.",
+    "filterLabel": "Scope",
+    "filters": {
+      "inspection": "Inspections",
+      "shaft": "Main shafts",
+      "exchange": "Component exchange",
+      "blades": "Blades",
+      "service": "Service"
+    },
+    "labels": {
+      "scope": "Scope",
+      "result": "Result",
+      "owner": "Delivered by"
+    },
+    "countries": {
+      "PL": "Poland",
+      "HR": "Croatia",
+      "AT": "Austria",
+      "DE": "Germany",
+      "MA": "Morocco"
+    },
+    "items": {
+      "n117-comparison": {
+        "title": "Same turbine model, different gearbox condition",
+        "scope": "Borescope inspections of the main gearboxes in two Nordex N117 turbines in the Greater Poland region.",
+        "result": "The first gearbox was in good condition with no damage. The second showed numerous circumferential scratches on the HSS bearings and on the planet bearings of the second planetary stage."
+      },
+      "croatia-borescope": {
+        "title": "Borescope inspections at wind farms in Croatia",
+        "scope": "Inspection of the main gearbox, 5 main shaft bearings and a blade bearing on Nordex N149 and N131 turbines.",
+        "result": "Serious defects were found in some components, including cracks in bearing rolling elements and large metal fragments inside a bearing."
+      },
+      "laser-cladding-ge15": {
+        "title": "GE 1.5 main shaft refurbished by laser cladding",
+        "scope": "Drivetrain disassembly, laser cladding of the bearing seating surface, thermal spraying of the bearing housing seat, corrosion protection, a new bearing, and connection to a new gearbox.",
+        "result": "A complete drivetrain assembly with a refurbished main shaft, prepared for delivery to the customer."
+      },
+      "main-shaft-replacement": {
+        "title": "Main shaft replacement on G90 and MM92 turbines",
+        "scope": "Complete main shaft replacement, including rotor and gearbox removal, on G90 and MM92 turbines at wind farms in Poland.",
+        "result": "Main shafts replaced on G90 and MM92 turbines."
+      },
+      "austria-gearbox": {
+        "title": "Rexroth GPV 442 gearbox delivery and replacement",
+        "scope": "Delivery of a gearbox and its complete replacement in the turbine. The gearbox had earlier been refurbished in Katowice.",
+        "result": "Gearbox delivered and replaced in Austria."
+      },
+      "germany-inspections": {
+        "title": "Annual and semi-annual inspections of 25 turbines",
+        "scope": "Mechanical, hydraulic and electrical checks of 25 turbines in Germany.",
+        "result": "Recurring service carried out by FAMUR Gearo teams."
+      },
+      "morocco-bearing": {
+        "title": "Main bearing replacement at a wind farm with 40 turbines",
+        "scope": "Main bearing replacement at a wind farm with 40 turbines in Morocco.",
+        "result": "Project delivered by Total Wind PL."
+      },
+      "poland-lps": {
+        "title": "Blade inspections with lightning protection verification on 60 turbines",
+        "scope": "Blade inspections, including lightning protection system (LPS) verification, in Poland.",
+        "result": "Inspections carried out on 60 turbines."
+      }
+    },
+    "note": "Examples come from FAMUR Gearo materials. Project data needs final approval before production publication."
+  },
+  "why": {
+    "id": "why-famur-gearo",
+    "title": "Why FAMUR Gearo",
+    "items": [
+      {
+        "title": "One partner from inspection to test",
+        "text": "Diagnostics, overhaul, machining, assembly and load testing happen with us. Fewer handovers between companies."
+      },
+      {
+        "title": "40 years with gearboxes",
+        "text": "We have designed, manufactured and repaired gears and gearboxes for over 40 years, including for mining and power generation."
+      },
+      {
+        "title": "Our own product and facilities",
+        "text": "The GearoX 2.0 gearbox, spare gearboxes, heat treatment and laser cladding in one plant."
+      },
+      {
+        "title": "Service across Europe",
+        "text": "Service teams and 4×4 vehicles work in the field, and FAMUR Gearo operates in Germany, Croatia, Greece, Poland and Austria, among others."
+      },
+      {
+        "title": "Quality backed by documents",
+        "text": "Authorised service with a UDT certificate, ISO 9001, 14001 and 45001 standards, and APQP4Wind membership."
+      },
+      {
+        "title": "A Group with competences around the turbine",
+        "text": "Total Wind PL, windhunter service and windhunter academy extend the offer to installation, blades, measurement and training."
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "What does a standard wind turbine gearbox overhaul look like?",
+        "a": "We start with inspection and disassembly, then carry out visual inspection, measurement of bearings, gearing and housing, and material tests. The result is a technical report and a quote. After the scope is agreed we carry out the overhaul, and finish with running-in and testing on the test stand."
+      },
+      {
+        "q": "Does a repair require removing the gearbox from the turbine?",
+        "a": "It depends on the damage. We replace bearings and HSS components and align the drivetrain directly in the turbine, without removing the gearbox. A full gearbox overhaul is done in our workshop. We recommend the scope after diagnostics."
+      },
+      {
+        "q": "What does a borescope inspection give me?",
+        "a": "It lets us look inside the gearbox and bearings without disassembly. This helps assess the condition of components, detect damage early and plan the work. Results depend on the individual turbine, so we assess every gearbox separately."
+      },
+      {
+        "q": "Do you have spare gearboxes?",
+        "a": "We have access to spare gearboxes made in our plant. We confirm availability for a specific turbine type once we receive your enquiry."
+      },
+      {
+        "q": "What is GearoX 2.0?",
+        "a": "It is our main gearbox for wind turbines with rated power up to 2 MW, designed to IEC 61400-4. It is compatible with Vestas V80, V90, V100 and Gamesa G80, G87, G90 and G97. The gear ratio can be adjusted to the application."
+      },
+      {
+        "q": "Do you refurbish main shafts?",
+        "a": "Yes. At a robotised station we laser-clad worn surfaces and bearing seats on components up to Ø2,500 mm, 4,000 mm long and 20 t. When refurbishment is not enough, we replace the shaft."
+      },
+      {
+        "q": "Which turbines do you work with?",
+        "a": "Our materials confirm, among others, Vestas V80, V90, V100, Gamesa G80, G87, G90, G97, Nordex N117, N131, N149 and GE 1.5. We also have service experience with Siemens, Senvion and Fuhrländer turbines. Send us your turbine model and we will check the scope."
+      },
+      {
+        "q": "What service contracts do you offer?",
+        "a": "Three O&M models: full scope, major components, or a contract tailored to your needs. Contracts include 24/7 service readiness, remote monitoring, and preventive and corrective work."
+      },
+      {
+        "q": "Where do you work?",
+        "a": "We provide service across Europe. FAMUR Gearo teams have worked in Poland, Germany, Austria and Croatia, among others, and Total Wind PL and windhunter service operate in further markets."
+      },
+      {
+        "q": "What should I include in an enquiry?",
+        "a": "The turbine manufacturer and model, the element affected, symptoms or inspection results, location and the date you need. Photos and reports help. If you do not know some of the details, send what you have."
+      }
+    ]
+  },
+  "contact": {
+    "id": "contact",
+    "title": "Describe the problem. We will tell you where to start.",
+    "intro": "Four fields are enough. You can add technical details now or in your reply.",
+    "demoNotice": "Test version: the form validates your data but does not send it.",
+    "successTitle": "Enquiry sent",
+    "successText": "Thank you. We will reply to the e-mail address you provided.",
+    "errorTitle": "We could not send your enquiry",
+    "errorText": "Try again or write directly to the e-mail address next to the form.",
+    "demoResultTitle": "Demo mode",
+    "demoResultText": "The data is valid, but this version of the page sends nothing. The form will work once it is connected to an enquiry system.",
+    "fields": {
+      "name": "Full name",
+      "company": "Company",
+      "email": "Business e-mail",
+      "problem": "What is your enquiry about?",
+      "message": "Description of the situation",
+      "messageHint": "Symptoms, inspection results, timing. No personal data of third parties.",
+      "moreToggle": "Add technical details (optional)",
+      "moreToggleHide": "Hide technical details",
+      "phone": "Phone",
+      "country": "Turbine country",
+      "manufacturer": "Turbine manufacturer",
+      "model": "Turbine model",
+      "component": "Component",
+      "componentModel": "Component model or designation",
+      "count": "Number of turbines",
+      "date": "Required date",
+      "status": "Problem status",
+      "attachments": "Attachments (photos, reports)",
+      "attachmentsHint": "In the test version files are not sent.",
+      "consent": "I consent to the processing of my data in order to reply to my enquiry.",
+      "consentRequired": "Consent is required",
+      "privacy": "Privacy policy",
+      "submit": "Send enquiry",
+      "sending": "Sending…"
+    },
+    "problemOptions": {
+      "suspected-damage": "Suspected damage",
+      "overhaul": "Gearbox overhaul",
+      "exchange": "Spare gearbox or component exchange",
+      "shaft-bearing": "Main shaft or bearing",
+      "uptower": "Up-tower repair",
+      "om": "Service or O&M contract",
+      "blades-tower": "Blades or tower",
+      "monitoring": "Monitoring and diagnostics",
+      "other": "Other"
+    },
+    "statusOptions": {
+      "suspected": "Suspected, not confirmed",
+      "failure": "Failure, turbine stopped",
+      "planned": "Planned work"
+    },
+    "choose": "Select",
+    "errors": {
+      "required": "This field is required",
+      "email": "Enter a valid e-mail address",
+      "minMessage": "Describe the situation in a few words",
+      "consent": "Consent is required to send the enquiry"
+    },
+    "directTitle": "Direct contact",
+    "address": [
+      "FAMUR Gearo, Katowice Branch",
+      "ul. T. Kościuszki 245",
+      "40-608 Katowice, Poland"
+    ],
+    "emailLabel": "E-mail",
+    "phoneLabel": "Phone",
+    "emergencyLabel": "24/7 emergency line"
+  },
+  "footer": {
+    "company": "GRENEVIA SA, FAMUR Gearo Katowice Branch",
+    "legal": "Test version of the page. Content needs final approval before publication.",
+    "privacy": "Privacy policy",
+    "cookies": "Cookie settings",
+    "backToTop": "Back to top"
+  },
+  "ctaPrefill": {
+    "hero": "Enquiry from the home page",
+    "floating": "Urgent technical support",
+    "bottomBar": "Enquiry from the mobile bar"
+  },
+  "schema": {
+    "orgName": "FAMUR Gearo",
+    "serviceName": "Overhaul and service of wind turbine gearboxes and main components",
+    "serviceType": "Wind turbine service",
+    "area": "Europe"
+  }
+}

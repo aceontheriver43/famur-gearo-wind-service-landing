@@ -1,0 +1,45 @@
+---
+import type { Content } from '@/lib/content';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+const p = t.platforms;
+---
+<section class="famur-gearo-section famur-gearo-section--mist" id={p.id} aria-labelledby="fg-plat-title" data-platforms>
+  <div class="famur-gearo-container">
+    <div class="famur-gearo-head" data-reveal>
+      <p class="famur-gearo-eyebrow">{p.eyebrow}</p>
+      <h2 class="famur-gearo-h2" id="fg-plat-title">{p.title}</h2>
+      <p class="famur-gearo-lead">{p.intro}</p>
+    </div>
+    <div class="famur-gearo-plat__tools" data-plat-tools hidden>
+      <div class="famur-gearo-field">
+        <label for="fg-plat-search">{p.searchLabel}</label>
+        <input class="famur-gearo-input" id="fg-plat-search" type="search" placeholder={p.searchPlaceholder} autocomplete="off" data-plat-search />
+      </div>
+      <div class="famur-gearo-field">
+        <span class="famur-gearo-label" id="fg-plat-filter-label">{p.filterLabel}</span>
+        <div class="famur-gearo-chips" role="group" aria-labelledby="fg-plat-filter-label">
+          <button type="button" class="famur-gearo-chip" aria-pressed="true" data-plat-tag="">{t.ui.all}</button>
+          {c.s.platformTags.map((tag: string) => <button type="button" class="famur-gearo-chip" aria-pressed="false" data-plat-tag={tag}>{p.tags[tag]}</button>)}
+        </div>
+      </div>
+    </div>
+    <p class="famur-gearo-plat__meta" aria-live="polite">{p.count}: <span data-plat-count>{c.platforms.length}</span> / {c.platforms.length}</p>
+    <ul class="famur-gearo-plat__grid" data-plat-grid>
+      {c.platforms.map((x: any) => (
+        <li class="famur-gearo-plat__item" data-plat-item data-tags={x.tags.join(' ')} data-search={[x.manufacturer, x.model].filter(Boolean).join(' ').toLowerCase()}>
+          <span class="famur-gearo-plat__name">{x.model ? <><small>{x.manufacturer}</small>{x.model}</> : x.manufacturer}</span>
+          <span class="famur-gearo-plat__tags">
+            {x.tags.map((tag: string) => <span class="famur-gearo-badge">{p.tags[tag]}</span>)}
+          </span>
+        </li>
+      ))}
+    </ul>
+    <div class="famur-gearo-plat__empty" data-plat-empty hidden>
+      <p>{p.empty}</p>
+      <a class="famur-gearo-btn famur-gearo-btn--primary" href={`#${t.contact.id}`} data-cta="platform-empty" data-prefill-context="platform:not-listed" data-track="request_quote_click" data-track-location="platforms">{p.emptyCta}</a>
+    </div>
+    <p class="famur-gearo-plat__note">{p.note}</p>
+  </div>
+</section>

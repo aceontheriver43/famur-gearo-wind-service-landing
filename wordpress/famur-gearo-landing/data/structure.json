@@ -1,0 +1,610 @@
+{
+ "_note": "Dane niezależne od języka: identyfikatory, powiązania usług, platformy turbin, hotspoty i źródła. Teksty są w src/i18n/{pl,en}/landing.json pod tymi samymi identyfikatorami. `confirm:true` = informacja z materiałów FAMUR wymagająca potwierdzenia przed publikacją produkcyjną (zob. dokumentacja robocza poza repozytorium).",
+ "trust": [
+  {
+   "id": "experience",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.10"
+  },
+  {
+   "id": "installed",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.26 (Total Wind PL)"
+  },
+  {
+   "id": "teams",
+   "src": "materiały wewnętrzne FAMUR",
+   "confirm": true
+  },
+  {
+   "id": "udt",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.20"
+  },
+  {
+   "id": "iso",
+   "src": "materiały wewnętrzne FAMUR",
+   "confirm": true
+  }
+ ],
+ "serviceGroups": [
+  {
+   "id": "gearboxes",
+   "services": [
+    "gearbox-overhaul",
+    "gearbox-testing",
+    "gearbox-manufacturing",
+    "engineering"
+   ]
+  },
+  {
+   "id": "shafts",
+   "services": [
+    "main-shaft",
+    "uptower"
+   ]
+  },
+  {
+   "id": "turbine-service",
+   "services": [
+    "technical-service",
+    "component-exchange",
+    "diagnostics",
+    "cms",
+    "om-contracts"
+   ]
+  },
+  {
+   "id": "height",
+   "services": [
+    "blade-service",
+    "rope-access"
+   ]
+  },
+  {
+   "id": "group",
+   "services": [
+    "installation",
+    "wind-measurement",
+    "training"
+   ]
+  }
+ ],
+ "services": {
+  "gearbox-overhaul": {
+   "icon": "gearbox",
+   "component": "gearbox",
+   "owner": "famur-gearo",
+   "image": "gearbox-overhaul",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.16–18; Kompetencje (docx)"
+  },
+  "gearbox-testing": {
+   "icon": "test",
+   "component": "gearbox",
+   "owner": "famur-gearo",
+   "image": "test-stand",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.24",
+   "confirm": true
+  },
+  "gearbox-manufacturing": {
+   "icon": "gearbox",
+   "component": "gearbox",
+   "owner": "famur-gearo",
+   "image": "gearox-gearbox",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.14",
+   "confirm": true
+  },
+  "engineering": {
+   "icon": "calc",
+   "component": "gearbox",
+   "owner": "famur-gearo",
+   "image": "engineering-desk",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.21"
+  },
+  "main-shaft": {
+   "icon": "shaft",
+   "component": "main-shaft",
+   "owner": "famur-gearo",
+   "image": "laser-cladding",
+   "src": "materiały wewnętrzne FAMUR; Kompetencje (docx); post: napawanie laserowe GE 1.5"
+  },
+  "uptower": {
+   "icon": "nacelle",
+   "component": "main-bearing",
+   "owner": "famur-gearo",
+   "image": "uptower-technician",
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  "technical-service": {
+   "icon": "wrench",
+   "component": "other",
+   "owner": "famur-gearo",
+   "image": "service-team",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.20"
+  },
+  "component-exchange": {
+   "icon": "exchange",
+   "component": "gearbox",
+   "owner": "famur-gearo",
+   "image": "production-hall",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.20"
+  },
+  "diagnostics": {
+   "icon": "scope",
+   "component": "gearbox",
+   "owner": "famur-gearo",
+   "image": "cmm-measurement",
+   "src": "Posty FAMUR Gearo (inspekcje boroskopowe); folder OZE s.21; materiały wewnętrzne FAMUR"
+  },
+  "cms": {
+   "icon": "monitor",
+   "component": "gearbox",
+   "owner": "famur-gearo",
+   "image": null,
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.22"
+  },
+  "om-contracts": {
+   "icon": "contract",
+   "component": "other",
+   "owner": "famur-gearo",
+   "image": "turbines-field",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.22"
+  },
+  "blade-service": {
+   "icon": "blade",
+   "component": "blades",
+   "owner": "windhunter-service",
+   "image": "rope-access-1",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.22"
+  },
+  "rope-access": {
+   "icon": "rope",
+   "component": "tower",
+   "owner": "windhunter-service",
+   "image": "rope-access-2",
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.22"
+  },
+  "installation": {
+   "icon": "crane",
+   "component": "other",
+   "owner": "total-wind",
+   "image": null,
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.26"
+  },
+  "wind-measurement": {
+   "icon": "mast",
+   "component": "other",
+   "owner": "windhunter-service",
+   "image": null,
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.30"
+  },
+  "training": {
+   "icon": "training",
+   "component": "other",
+   "owner": "windhunter-academy",
+   "image": null,
+   "src": "Folder OZE s.28; famur.com (bez podstrony)"
+  }
+ },
+ "problems": [
+  {
+   "id": "suspected-damage",
+   "icon": "scope",
+   "services": [
+    "diagnostics",
+    "gearbox-overhaul",
+    "cms"
+   ],
+   "component": "gearbox"
+  },
+  {
+   "id": "overhaul",
+   "icon": "gearbox",
+   "services": [
+    "gearbox-overhaul",
+    "gearbox-testing",
+    "engineering"
+   ],
+   "component": "gearbox"
+  },
+  {
+   "id": "exchange",
+   "icon": "exchange",
+   "services": [
+    "component-exchange",
+    "gearbox-manufacturing"
+   ],
+   "component": "gearbox"
+  },
+  {
+   "id": "shaft-bearing",
+   "icon": "shaft",
+   "services": [
+    "main-shaft",
+    "uptower"
+   ],
+   "component": "main-shaft"
+  },
+  {
+   "id": "uptower",
+   "icon": "nacelle",
+   "services": [
+    "uptower",
+    "diagnostics"
+   ],
+   "component": "main-bearing"
+  },
+  {
+   "id": "om",
+   "icon": "contract",
+   "services": [
+    "technical-service",
+    "om-contracts",
+    "cms"
+   ],
+   "component": "other"
+  },
+  {
+   "id": "blades-tower",
+   "icon": "blade",
+   "services": [
+    "blade-service",
+    "rope-access"
+   ],
+   "component": "blades"
+  },
+  {
+   "id": "monitoring",
+   "icon": "monitor",
+   "services": [
+    "cms",
+    "diagnostics"
+   ],
+   "component": "gearbox"
+  }
+ ],
+ "hotspots": [
+  {
+   "id": "blades",
+   "services": [
+    "blade-service",
+    "rope-access"
+   ],
+   "component": "blades"
+  },
+  {
+   "id": "main-bearing",
+   "services": [
+    "uptower",
+    "diagnostics"
+   ],
+   "component": "main-bearing"
+  },
+  {
+   "id": "main-shaft",
+   "services": [
+    "main-shaft",
+    "uptower"
+   ],
+   "component": "main-shaft"
+  },
+  {
+   "id": "gearbox",
+   "services": [
+    "gearbox-overhaul",
+    "gearbox-testing",
+    "gearbox-manufacturing",
+    "component-exchange"
+   ],
+   "component": "gearbox"
+  },
+  {
+   "id": "hss",
+   "services": [
+    "uptower",
+    "diagnostics"
+   ],
+   "component": "hss"
+  },
+  {
+   "id": "generator",
+   "services": [
+    "component-exchange",
+    "technical-service"
+   ],
+   "component": "generator"
+  },
+  {
+   "id": "tower",
+   "services": [
+    "rope-access",
+    "technical-service"
+   ],
+   "component": "tower"
+  },
+  {
+   "id": "cms",
+   "services": [
+    "cms",
+    "diagnostics"
+   ],
+   "component": "gearbox"
+  }
+ ],
+ "journeyStates": [
+  "overview",
+  "nacelle",
+  "cutaway",
+  "drivetrain",
+  "gearbox",
+  "gearbox-exploded",
+  "main-shaft",
+  "main-shaft-exploded",
+  "service-view",
+  "other-areas",
+  "reassembly",
+  "final"
+ ],
+ "platforms": [
+  {
+   "id": "vestas-v80",
+   "manufacturer": "Vestas",
+   "model": "V80",
+   "tags": [
+    "gearox",
+    "om",
+    "mcr"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "vestas-v90",
+   "manufacturer": "Vestas",
+   "model": "V90",
+   "tags": [
+    "gearox",
+    "mcr"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "vestas-v100",
+   "manufacturer": "Vestas",
+   "model": "V100",
+   "tags": [
+    "gearox"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "gamesa-g80",
+   "manufacturer": "Gamesa",
+   "model": "G80",
+   "tags": [
+    "gearox"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "gamesa-g87",
+   "manufacturer": "Gamesa",
+   "model": "G87",
+   "tags": [
+    "gearox"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "gamesa-g90",
+   "manufacturer": "Gamesa",
+   "model": "G90",
+   "tags": [
+    "gearox",
+    "om",
+    "mainshaft"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "gamesa-g97",
+   "manufacturer": "Gamesa",
+   "model": "G97",
+   "tags": [
+    "gearox"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "senvion-mm92",
+   "manufacturer": "Senvion",
+   "model": "MM92",
+   "tags": [
+    "mcr",
+    "mainshaft"
+   ],
+   "src": "materiały wewnętrzne FAMUR",
+   "confirm": true
+  },
+  {
+   "id": "nordex-n117",
+   "manufacturer": "Nordex",
+   "model": "N117",
+   "tags": [
+    "inspection"
+   ],
+   "src": "Post FAMUR Gearo (inspekcje boroskopowe)"
+  },
+  {
+   "id": "nordex-n131",
+   "manufacturer": "Nordex",
+   "model": "N131",
+   "tags": [
+    "inspection"
+   ],
+   "src": "Post FAMUR Gearo (Chorwacja)"
+  },
+  {
+   "id": "nordex-n149",
+   "manufacturer": "Nordex",
+   "model": "N149",
+   "tags": [
+    "inspection"
+   ],
+   "src": "Post FAMUR Gearo (Chorwacja)"
+  },
+  {
+   "id": "nordex-n163",
+   "manufacturer": "Nordex",
+   "model": "N163/5.X",
+   "tags": [
+    "install"
+   ],
+   "src": "materiały wewnętrzne FAMUR(Total Wind PL)"
+  },
+  {
+   "id": "ge-15",
+   "manufacturer": "GE",
+   "model": "1.5",
+   "tags": [
+    "mainshaft"
+   ],
+   "src": "Post FAMUR Gearo (napawanie laserowe)"
+  },
+  {
+   "id": "siemens-gamesa",
+   "manufacturer": "Siemens Gamesa",
+   "model": "",
+   "tags": [
+    "install"
+   ],
+   "src": "materiały wewnętrzne FAMUR; folder OZE s.26"
+  },
+  {
+   "id": "enercon",
+   "manufacturer": "Enercon",
+   "model": "",
+   "tags": [
+    "install"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "fuhrlander",
+   "manufacturer": "Fuhrländer",
+   "model": "",
+   "tags": [
+    "service"
+   ],
+   "src": "Folder OZE s.22 (doświadczenie serwisowe)"
+  }
+ ],
+ "platformTags": [
+  "gearox",
+  "om",
+  "mcr",
+  "mainshaft",
+  "inspection",
+  "install",
+  "service"
+ ],
+ "cases": [
+  {
+   "id": "n117-comparison",
+   "owner": "famur-gearo",
+   "country": "PL",
+   "tags": [
+    "inspection"
+   ],
+   "src": "Post: Ten sam model turbiny, różny stan przekładni"
+  },
+  {
+   "id": "croatia-borescope",
+   "owner": "famur-gearo",
+   "country": "HR",
+   "tags": [
+    "inspection"
+   ],
+   "src": "Post: Kolejna misja serwisowa w Chorwacji"
+  },
+  {
+   "id": "laser-cladding-ge15",
+   "owner": "famur-gearo",
+   "country": "PL",
+   "tags": [
+    "shaft"
+   ],
+   "src": "Post: wał główny GE 1.5, napawanie laserowe",
+   "confirm": true
+  },
+  {
+   "id": "main-shaft-replacement",
+   "owner": "famur-gearo",
+   "country": "PL",
+   "tags": [
+    "shaft",
+    "exchange"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "austria-gearbox",
+   "owner": "famur-gearo",
+   "country": "AT",
+   "tags": [
+    "exchange"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "germany-inspections",
+   "owner": "famur-gearo",
+   "country": "DE",
+   "tags": [
+    "inspection",
+    "service"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "morocco-bearing",
+   "owner": "total-wind",
+   "country": "MA",
+   "tags": [
+    "exchange"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  },
+  {
+   "id": "poland-lps",
+   "owner": "windhunter-service",
+   "country": "PL",
+   "tags": [
+    "blades"
+   ],
+   "src": "materiały wewnętrzne FAMUR"
+  }
+ ],
+ "formProblemOptions": [
+  "suspected-damage",
+  "overhaul",
+  "exchange",
+  "shaft-bearing",
+  "uptower",
+  "om",
+  "blades-tower",
+  "monitoring",
+  "other"
+ ],
+ "formComponentOptions": [
+  "gearbox",
+  "main-shaft",
+  "main-bearing",
+  "hss",
+  "generator",
+  "blades",
+  "tower",
+  "other"
+ ],
+ "formStatusOptions": [
+  "suspected",
+  "failure",
+  "planned"
+ ]
+}

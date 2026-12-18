@@ -1,0 +1,39 @@
+---
+import type { Content } from '@/lib/content';
+import { IS_TEST_ENV } from '@/lib/content';
+interface Props { c: Content }
+const { c } = Astro.props;
+const { t } = c;
+const k = t.cases;
+const tags = [...new Set(c.cases.flatMap((x: any) => x.tags))] as string[];
+---
+<section class="famur-gearo-section famur-gearo-section--mist" id={k.id} aria-labelledby="fg-cases-title" data-cases>
+  <div class="famur-gearo-container">
+    <div class="famur-gearo-head" data-reveal>
+      <p class="famur-gearo-eyebrow">{t.nav.items[3].label}</p>
+      <h2 class="famur-gearo-h2" id="fg-cases-title">{k.title}</h2>
+      <p class="famur-gearo-lead">{k.intro}</p>
+    </div>
+    <div class="famur-gearo-cases__filters" role="group" aria-label={k.filterLabel} data-cases-filters hidden>
+      <button type="button" class="famur-gearo-chip" aria-pressed="true" data-case-tag="">{t.ui.all}</button>
+      {tags.map((tag) => <button type="button" class="famur-gearo-chip" aria-pressed="false" data-case-tag={tag}>{k.filters[tag]}</button>)}
+    </div>
+    <div class="famur-gearo-cases__grid" data-cases-grid>
+      {c.cases.map((x: any) => (
+        <article class="famur-gearo-case" data-case={x.id} data-tags={x.tags.join(' ')}>
+          <div class="famur-gearo-case__top">
+            <span class="famur-gearo-badge">{x.countryName}</span>
+            {x.tags.map((tag: string) => <span class="famur-gearo-badge">{k.filters[tag]}</span>)}
+          </div>
+          <h3>{x.title}</h3>
+          <dl>
+            <div><dt>{k.labels.scope}</dt><dd>{x.scope}</dd></div>
+            <div><dt>{k.labels.result}</dt><dd>{x.result}</dd></div>
+            <div><dt>{k.labels.owner}</dt><dd>{t.ui.owners[x.owner]}</dd></div>
+          </dl>
+        </article>
+      ))}
+    </div>
+    {IS_TEST_ENV && <p class="famur-gearo-cases__note">{k.note}</p>}
+  </div>
+</section>
