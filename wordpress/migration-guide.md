@@ -14,7 +14,7 @@ Pakiet jest w katalogu `wordpress/`. **Nie był uruchamiany na prawdziwej instal
 | Dane niezależne od języka | `data/structure.json`, `data/section-ids.json`, `data/assets.json` | Identyfikatory, powiązania problem → usługa, hotspoty, platformy turbin, metadane realizacji |
 | Treści startowe | `data/seed-pl.json`, `data/seed-en.json` | Teksty z prototypu w formacie pól ACF (import jednym poleceniem) |
 | Skompilowane zasoby | `assets/dist/` (powstają w `npm run build:wp`) | `famur-gearo-landing.js/.css`, fragmenty `chunks/` (scena 3D, GSAP), czcionki |
-| Zdjęcia | `assets/img/` (powstają w `npm run build:wp`) | **Dziś wszystkie niezatwierdzone** – patrz sekcja 8 |
+| Zdjęcia | `assets/img/` (powstają w `npm run build:wp`) | Część zatwierdzona, część nie – patrz sekcja 8 |
 | Szablon formularza | `wordpress/cf7-form-template.txt` | Pola i treść e-maila dla Contact Form 7 |
 | Generator | `wordpress/tools/generate.mjs` | Z `src/i18n/*/landing.json` i `src/data/*` tworzy pola ACF, schemat, dane i ikony |
 | Testy | `wordpress/tests/` | `npm run test:wp` (patrz sekcja 12) |
@@ -99,7 +99,7 @@ Wartość ustawienia wybierana jest w kolejności: stała w `wp-config.php` → 
 
 ## 8. Zdjęcia: nie publikuj niezatwierdzonych
 
-Wszystkie 17 zdjęć oraz obraz og:image pochodzą z wewnętrznych materiałów FAMUR (do publicznego użycia wymagają zgody) i mają status `pending-approval` w `src/data/assets.json`. Siedem zdjęć przedstawia osoby, więc potrzebna jest też zgoda na wizerunek. Skrypt `npm run build:wp` kopiuje je do `assets/img/` **na potrzeby wewnętrznego stagingu**.
+W `src/data/assets.json` 10 zdjęć i pasek z logotypami Funduszy Europejskich ma status `approved` (opublikowane foldery FAMUR; prawa fotografa i zgody na wizerunek nie były weryfikowane). Pozostałe zdjęcia (w tym wszystkie z osobami) oraz obraz og:image mają status `pending-approval` i wymagają zgody FAMUR (zdjęcia z osobami także zgody na wizerunek). Skrypt `npm run build:wp` kopiuje wszystkie do `assets/img/` **na potrzeby wewnętrznego stagingu**.
 
 Przed publicznym wdrożeniem:
 

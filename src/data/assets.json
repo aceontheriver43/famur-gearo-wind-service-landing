@@ -24,109 +24,154 @@
     },
     {
       "id": "production-hall",
-      "source": "image33.jpeg",
+      "source": "brochure-production-hall.jpg",
       "widths": [
         640,
         1280,
         1920
       ],
-      "status": "pending-approval",
+      "status": "approved",
       "people": false,
       "alt": {
-        "pl": "Hala produkcyjna FAMUR Gearo w Katowicach z przekładniami w trakcie montażu",
-        "en": "FAMUR Gearo production hall in Katowice with gearboxes under assembly"
+        "pl": "Hala produkcyjna FAMUR Gearo z przekładniami na paletach obok naczepy z logo firmy",
+        "en": "FAMUR Gearo production hall: gearboxes on pallets next to a company-branded trailer"
       },
       "generatedWidths": [
         640,
         1280,
         1920
       ],
-      "ratio": 1.7778
+      "ratio": 1.6242,
+      "origin": {
+        "document": "FAMUR Gearo – folder „Możliwości produkcyjne” (2026-05-22)",
+        "page": 3
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "machining-center",
-      "source": "image47.jpg",
+      "source": "brochure-machining-center.jpg",
       "widths": [
         640,
         1280
       ],
-      "status": "pending-approval",
+      "status": "approved",
       "people": false,
       "alt": {
-        "pl": "Pięcioosiowe centrum obróbcze CNC w hali produkcyjnej",
-        "en": "Five-axis CNC machining centre in the production hall"
+        "pl": "Pięcioosiowe centrum obróbcze CNC DMG MORI w hali produkcyjnej",
+        "en": "DMG MORI five-axis CNC machining centre in the production hall"
       },
       "generatedWidths": [
         640,
         1280
       ],
-      "ratio": 1.5013
+      "ratio": 1.599,
+      "origin": {
+        "document": "FAMUR Gearo – folder „Możliwości produkcyjne” (2026-05-22)",
+        "page": 8
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "cmm-measurement",
-      "source": "image48.jpg",
+      "source": "brochure-cmm-measurement.jpg",
       "widths": [
         640,
-        1280
+        1200
       ],
-      "status": "pending-approval",
-      "people": true,
+      "status": "approved",
+      "people": false,
       "alt": {
-        "pl": "Pomiar koła zębatego na współrzędnościowej maszynie pomiarowej",
-        "en": "Gear wheel measured on a coordinate measuring machine"
+        "pl": "Koło zębate na współrzędnościowej maszynie pomiarowej z sondą pomiarową",
+        "en": "Gear wheel on a coordinate measuring machine with a measuring probe"
       },
       "generatedWidths": [
         640,
-        1280
+        1200
       ],
-      "ratio": 1.5
+      "ratio": 1.2645,
+      "origin": {
+        "document": "FAMUR Gearo – folder „Możliwości produkcyjne” (2026-05-22)",
+        "page": 21
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "gearox-gearbox",
-      "source": "image49.jpg",
+      "source": "brochure-gearox-gearbox.jpg",
       "widths": [
         640,
-        1280
+        1190
       ],
-      "status": "pending-approval",
+      "status": "approved",
       "people": false,
       "alt": {
-        "pl": "Przekładnia główna GearoX 2.0 na stanowisku",
-        "en": "GearoX 2.0 main gearbox on its stand"
+        "pl": "Przekładnia główna turbiny wiatrowej na stanowisku w hali FAMUR Gearo",
+        "en": "Wind turbine main gearbox on a stand in the FAMUR Gearo hall"
       },
       "generatedWidths": [
         640,
-        1280
+        1190
       ],
-      "ratio": 1.5
+      "ratio": 1.3333,
+      "origin": {
+        "document": "Kompleksowe rozwiązania dla OZE / Comprehensive Renewable Energy Solutions (folder FAMUR Gearo, EN)",
+        "page": 15
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "gearbox-overhaul",
-      "source": "image52.jpg",
+      "source": "brochure-gearbox-overhaul.jpg",
       "widths": [
         640,
         1280
       ],
-      "status": "pending-approval",
-      "people": true,
+      "status": "approved",
+      "people": false,
       "alt": {
-        "pl": "Pracownik podczas prac przy przekładni planetarnej",
-        "en": "Technician working on a planetary gearbox"
+        "pl": "Przekładnia przemysłowa na stanowisku w hali FAMUR Gearo",
+        "en": "Industrial gearbox on a stand in the FAMUR Gearo hall"
       },
       "generatedWidths": [
         640,
         1280
       ],
-      "ratio": 1.5013
+      "ratio": 1.353,
+      "origin": {
+        "document": "FAMUR Gearo – folder „Możliwości produkcyjne” (2026-05-22)",
+        "page": 5
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "heat-treatment",
-      "source": "image51.jpg",
+      "source": "brochure-heat-treatment.jpg",
       "widths": [
         640,
         1280
       ],
-      "status": "pending-approval",
+      "status": "approved",
       "people": false,
       "alt": {
         "pl": "Piece do obróbki cieplnej i cieplno-chemicznej",
@@ -136,16 +181,25 @@
         640,
         1280
       ],
-      "ratio": 1.7769
+      "ratio": 1.8756,
+      "origin": {
+        "document": "FAMUR Gearo – folder „Możliwości produkcyjne” (2026-05-22)",
+        "page": 6
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "test-stand",
-      "source": "image53.jpg",
+      "source": "brochure-test-stand.jpg",
       "widths": [
         640,
         1280
       ],
-      "status": "pending-approval",
+      "status": "approved",
       "people": false,
       "alt": {
         "pl": "Stanowisko prób przekładni pod obciążeniem",
@@ -155,45 +209,72 @@
         640,
         1280
       ],
-      "ratio": 1.5
+      "ratio": 1.9698,
+      "origin": {
+        "document": "FAMUR Gearo – folder „Możliwości produkcyjne” (2026-05-22)",
+        "page": 22
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "laser-cladding",
-      "source": "image56.jpg",
+      "source": "brochure-laser-cladding.jpg",
       "widths": [
         640,
         1280
       ],
-      "status": "pending-approval",
+      "status": "approved",
       "people": false,
       "alt": {
-        "pl": "Robot do napawania laserowego w trakcie pracy",
-        "en": "Laser cladding robot at work"
+        "pl": "Zrobotyzowane stanowisko do napawania laserowego w trakcie pracy",
+        "en": "Robotic laser cladding station at work"
       },
       "generatedWidths": [
         640,
         1280
       ],
-      "ratio": 1.5
+      "ratio": 1.6002,
+      "origin": {
+        "document": "FAMUR Gearo – folder „Możliwości produkcyjne” (2026-05-22)",
+        "page": 10
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "main-shaft",
-      "source": "image58.jpg",
+      "source": "brochure-main-shaft.jpg",
       "widths": [
         640,
-        1280
+        1190
       ],
-      "status": "pending-approval",
+      "status": "approved",
       "people": false,
       "alt": {
-        "pl": "Wał główny turbiny wiatrowej po regeneracji",
-        "en": "Wind turbine main shaft after refurbishment"
+        "pl": "Wał główny turbiny wiatrowej obok przekładni w hali FAMUR Gearo",
+        "en": "Wind turbine main shaft next to a gearbox in the FAMUR Gearo hall"
       },
       "generatedWidths": [
         640,
-        1280
+        1190
       ],
-      "ratio": 0.7528
+      "ratio": 1.2407,
+      "origin": {
+        "document": "Kompleksowe rozwiązania dla OZE / Comprehensive Renewable Energy Solutions (folder FAMUR Gearo, EN)",
+        "page": 35
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "main-shaft-2",
@@ -216,24 +297,31 @@
     },
     {
       "id": "service-team",
-      "source": "image62.jpeg",
+      "source": "brochure-service-team.jpg",
       "widths": [
         640,
-        1280,
-        1920
+        1190
       ],
-      "status": "pending-approval",
-      "people": true,
+      "status": "approved",
+      "people": false,
       "alt": {
-        "pl": "Zespół serwisowy FAMUR Gearo przy samochodzie serwisowym",
-        "en": "FAMUR Gearo service team next to a service van"
+        "pl": "Samochód serwisowy FAMUR Gearo w terenie, w oddali turbina wiatrowa",
+        "en": "FAMUR Gearo service van in the field with a wind turbine in the distance"
       },
       "generatedWidths": [
         640,
-        1280,
-        1920
+        1190
       ],
-      "ratio": 1.5
+      "ratio": 1.3333,
+      "origin": {
+        "document": "Kompleksowe rozwiązania dla OZE / Comprehensive Renewable Energy Solutions (folder FAMUR Gearo, EN)",
+        "page": 21
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     },
     {
       "id": "rope-access-1",
@@ -309,11 +397,11 @@
     },
     {
       "id": "eu-funds",
-      "source": "eu-funds.png",
+      "source": "brochure-eu-funds.png",
       "widths": [
         1024
       ],
-      "status": "pending-approval",
+      "status": "approved",
       "people": false,
       "quality": 90,
       "alt": {
@@ -323,7 +411,16 @@
       "generatedWidths": [
         1024
       ],
-      "ratio": 9.4815
+      "ratio": 10.4981,
+      "origin": {
+        "document": "Kompleksowe rozwiązania dla OZE / Comprehensive Renewable Energy Solutions (folder FAMUR Gearo, EN)",
+        "page": 24
+      },
+      "approval": {
+        "by": "użytkownik (zlecenie w czacie)",
+        "date": "2026-12-18",
+        "basis": "zdjęcie z opublikowanego folderu FAMUR; prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane"
+      }
     }
   ],
   "ogImage": {

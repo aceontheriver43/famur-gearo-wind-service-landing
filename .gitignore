@@ -13,7 +13,30 @@ reports/*.json
 # Materiały z wewnętrznych materiałów FAMUR: nie trafiają do repozytorium, dopóki FAMUR nie zatwierdzi ich do publicznego użycia.
 # Lokalne kopie zostają na dysku (podgląd wewnętrzny: PUBLIC_IMAGE_MODE=real). Po zatwierdzeniu usuń te wpisy i dodaj pliki.
 assets-source/
-public/assets/img/
+# Zdjęcia: do repozytorium trafiają tylko pliki o statusie approved w src/data/assets.json (poniżej), reszta zostaje lokalnie.
+public/assets/img/*
+!public/assets/img/production-hall-640.webp
+!public/assets/img/production-hall-1280.webp
+!public/assets/img/production-hall-1920.webp
+!public/assets/img/machining-center-640.webp
+!public/assets/img/machining-center-1280.webp
+!public/assets/img/cmm-measurement-640.webp
+!public/assets/img/cmm-measurement-1200.webp
+!public/assets/img/gearox-gearbox-640.webp
+!public/assets/img/gearox-gearbox-1190.webp
+!public/assets/img/gearbox-overhaul-640.webp
+!public/assets/img/gearbox-overhaul-1280.webp
+!public/assets/img/heat-treatment-640.webp
+!public/assets/img/heat-treatment-1280.webp
+!public/assets/img/test-stand-640.webp
+!public/assets/img/test-stand-1280.webp
+!public/assets/img/laser-cladding-640.webp
+!public/assets/img/laser-cladding-1280.webp
+!public/assets/img/main-shaft-640.webp
+!public/assets/img/main-shaft-1190.webp
+!public/assets/img/service-team-640.webp
+!public/assets/img/service-team-1190.webp
+!public/assets/img/eu-funds-1024.webp
 public/assets/og/famur-gearo-landing-og.jpg
 
 # Zasoby wygenerowane (npm run build:wp). Zawierają zdjęcia kopiowane z public/assets; wtyczka do wdrożenia powstaje po zatwierdzeniu materiałów.

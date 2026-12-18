@@ -2,7 +2,7 @@
 
 Jednostronicowa strona usług serwisowych dla energetyki wiatrowej (PL i EN) z przewijaną sceną 3D „Wewnątrz turbiny wiatrowej”. Cel: zapytania ofertowe B2B (ścieżka: problem → rozwiązanie → kompetencje → dowody → zaufanie → kontakt).
 
-**Status: działający prototyp.** Wdrożenie testowe uruchamiane jest ręcznie (patrz „Wdrożenie testowe na GitHub Pages”); samo repozytorium nie oznacza, że strona jest opublikowana. Zdjęcia pochodzą z wewnętrznych materiałów FAMUR i czekają na zgodę FAMUR (patrz „Materiały i poufność”). Brandbook FAMUR Gearo nie został dostarczony, więc prototyp **nie deklaruje zgodności z brandbookiem** (użyto palety i fontu z briefu oraz niezmienionych logotypów z projektu).
+**Status: działający prototyp.** Wdrożenie testowe na GitHub Pages uruchamia się ręcznie (patrz „Wdrożenie testowe na GitHub Pages”); samo repozytorium nie oznacza, że strona jest opublikowana. Użyto zdjęć z opublikowanych folderów FAMUR, pozostałe czekają na zgodę (patrz „Materiały i poufność”). Brandbook FAMUR Gearo nie został dostarczony, więc prototyp **nie deklaruje zgodności z brandbookiem** (użyto palety i fontu z briefu oraz niezmienionych logotypów z projektu).
 
 ## Najważniejsze cechy
 
@@ -73,7 +73,7 @@ src/
   scripts/         zachowania strony (analityka, formularz, selektor, katalog, 3D…); scene/ to niezależny moduł 3D
   styles/          tokens, base, sections, blocks (zmienne CSS, style w zasięgu #famur-gearo-landing)
   pages/           /pl/, /en/, robots.txt, sitemap.xml
-public/assets/     logotypy (oryginalne SVG), favicon, og; zdjęcia lokalnie (nie w repozytorium)
+public/assets/     logotypy (oryginalne SVG), favicon, og; zdjęcia: do repozytorium trafiają tylko pliki ze statusem approved
 scripts/           kontrola materiałów, usuwanie niezatwierdzonych plików, Lighthouse, optymalizacja zdjęć
 tests/e2e.mjs      testy Playwright
 wordpress/         wtyczka WP, migracja, testy, szablon CF7
@@ -87,8 +87,8 @@ Dokumentacja robocza (mapa treści i rozbieżności źródeł, rejestr źródeł
 
 ## Materiały i poufność
 
-- Materiały wewnętrzne FAMUR (w tym zdjęcia) **nie są w repozytorium**. Zdjęcia (17 + obraz og:image) są w `src/data/assets.json` ze statusem `pending-approval`; siedem przedstawia osoby, więc potrzebna jest też zgoda na wizerunek.
-- Katalogi `assets-source/` i `public/assets/img/` oraz oryginalny obraz og:image są w `.gitignore`: nie trafiają do repozytorium. Lokalnie zostają do podglądu wewnętrznego (`PUBLIC_IMAGE_MODE=real`).
+- Zdjęcia: 10 zdjęć i pasek z logotypami Funduszy Europejskich pochodzi z opublikowanych folderów FAMUR i ma w `src/data/assets.json` status `approved` (pola `origin` i `approval`). Prawa autorskie fotografa i zgody na wizerunek nie były weryfikowane. Pozostałe zdjęcia (w tym wszystkie z osobami) oraz obraz og:image mają status `pending-approval`: w wersji publicznej są polami zastępczymi, a ich plików nie ma w repozytorium.
+- Katalog `assets-source/` oraz niezatwierdzone pliki z `public/assets/img/` i oryginalny obraz og:image są w `.gitignore`: nie trafiają do repozytorium. Lokalnie zostają do podglądu wewnętrznego (`PUBLIC_IMAGE_MODE=real`).
 - Strona nie zawiera nazw klientów, kluczy API, danych dostępowych ani identyfikatorów produkcyjnych GTM/GA.
 - Po zgodzie FAMUR: zmień status na `approved` w `src/data/assets.json`, usuń odpowiednie wpisy z `.gitignore`, dodaj pliki i zbuduj ponownie.
 - Teksty są propozycjami roboczymi do zatwierdzenia; pozycje do potwierdzenia faktów (moc stanowiska prób, aktualność ISO i UDT, „20 zespołów”, GearoX 2.0, kontakt, adres, linia awaryjna) są w dokumentacji roboczej.

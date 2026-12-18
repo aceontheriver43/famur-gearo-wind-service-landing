@@ -20,117 +20,117 @@
     1280,
     1920
    ],
-   "ratio": 1.7778,
+   "ratio": 1.6242,
    "alt": {
-    "pl": "Hala produkcyjna FAMUR Gearo w Katowicach z przekładniami w trakcie montażu",
-    "en": "FAMUR Gearo production hall in Katowice with gearboxes under assembly"
+    "pl": "Hala produkcyjna FAMUR Gearo z przekładniami na paletach obok naczepy z logo firmy",
+    "en": "FAMUR Gearo production hall: gearboxes on pallets next to a company-branded trailer"
    },
    "people": false,
-   "status": "pending-approval"
+   "status": "approved"
   },
   "machining-center": {
    "widths": [
     640,
     1280
    ],
-   "ratio": 1.5013,
+   "ratio": 1.599,
    "alt": {
-    "pl": "Pięcioosiowe centrum obróbcze CNC w hali produkcyjnej",
-    "en": "Five-axis CNC machining centre in the production hall"
+    "pl": "Pięcioosiowe centrum obróbcze CNC DMG MORI w hali produkcyjnej",
+    "en": "DMG MORI five-axis CNC machining centre in the production hall"
    },
    "people": false,
-   "status": "pending-approval"
+   "status": "approved"
   },
   "cmm-measurement": {
    "widths": [
     640,
-    1280
+    1200
    ],
-   "ratio": 1.5,
+   "ratio": 1.2645,
    "alt": {
-    "pl": "Pomiar koła zębatego na współrzędnościowej maszynie pomiarowej",
-    "en": "Gear wheel measured on a coordinate measuring machine"
+    "pl": "Koło zębate na współrzędnościowej maszynie pomiarowej z sondą pomiarową",
+    "en": "Gear wheel on a coordinate measuring machine with a measuring probe"
    },
-   "people": true,
-   "status": "pending-approval"
+   "people": false,
+   "status": "approved"
   },
   "gearox-gearbox": {
    "widths": [
     640,
-    1280
+    1190
    ],
-   "ratio": 1.5,
+   "ratio": 1.3333,
    "alt": {
-    "pl": "Przekładnia główna GearoX 2.0 na stanowisku",
-    "en": "GearoX 2.0 main gearbox on its stand"
+    "pl": "Przekładnia główna turbiny wiatrowej na stanowisku w hali FAMUR Gearo",
+    "en": "Wind turbine main gearbox on a stand in the FAMUR Gearo hall"
    },
    "people": false,
-   "status": "pending-approval"
+   "status": "approved"
   },
   "gearbox-overhaul": {
    "widths": [
     640,
     1280
    ],
-   "ratio": 1.5013,
+   "ratio": 1.353,
    "alt": {
-    "pl": "Pracownik podczas prac przy przekładni planetarnej",
-    "en": "Technician working on a planetary gearbox"
+    "pl": "Przekładnia przemysłowa na stanowisku w hali FAMUR Gearo",
+    "en": "Industrial gearbox on a stand in the FAMUR Gearo hall"
    },
-   "people": true,
-   "status": "pending-approval"
+   "people": false,
+   "status": "approved"
   },
   "heat-treatment": {
    "widths": [
     640,
     1280
    ],
-   "ratio": 1.7769,
+   "ratio": 1.8756,
    "alt": {
     "pl": "Piece do obróbki cieplnej i cieplno-chemicznej",
     "en": "Heat and thermo-chemical treatment furnaces"
    },
    "people": false,
-   "status": "pending-approval"
+   "status": "approved"
   },
   "test-stand": {
    "widths": [
     640,
     1280
    ],
-   "ratio": 1.5,
+   "ratio": 1.9698,
    "alt": {
     "pl": "Stanowisko prób przekładni pod obciążeniem",
     "en": "Gearbox load test stand"
    },
    "people": false,
-   "status": "pending-approval"
+   "status": "approved"
   },
   "laser-cladding": {
    "widths": [
     640,
     1280
    ],
-   "ratio": 1.5,
+   "ratio": 1.6002,
    "alt": {
-    "pl": "Robot do napawania laserowego w trakcie pracy",
-    "en": "Laser cladding robot at work"
+    "pl": "Zrobotyzowane stanowisko do napawania laserowego w trakcie pracy",
+    "en": "Robotic laser cladding station at work"
    },
    "people": false,
-   "status": "pending-approval"
+   "status": "approved"
   },
   "main-shaft": {
    "widths": [
     640,
-    1280
+    1190
    ],
-   "ratio": 0.7528,
+   "ratio": 1.2407,
    "alt": {
-    "pl": "Wał główny turbiny wiatrowej po regeneracji",
-    "en": "Wind turbine main shaft after refurbishment"
+    "pl": "Wał główny turbiny wiatrowej obok przekładni w hali FAMUR Gearo",
+    "en": "Wind turbine main shaft next to a gearbox in the FAMUR Gearo hall"
    },
    "people": false,
-   "status": "pending-approval"
+   "status": "approved"
   },
   "main-shaft-2": {
    "widths": [
@@ -148,16 +148,15 @@
   "service-team": {
    "widths": [
     640,
-    1280,
-    1920
+    1190
    ],
-   "ratio": 1.5,
+   "ratio": 1.3333,
    "alt": {
-    "pl": "Zespół serwisowy FAMUR Gearo przy samochodzie serwisowym",
-    "en": "FAMUR Gearo service team next to a service van"
+    "pl": "Samochód serwisowy FAMUR Gearo w terenie, w oddali turbina wiatrowa",
+    "en": "FAMUR Gearo service van in the field with a wind turbine in the distance"
    },
-   "people": true,
-   "status": "pending-approval"
+   "people": false,
+   "status": "approved"
   },
   "rope-access-1": {
    "widths": [
@@ -213,13 +212,13 @@
    "widths": [
     1024
    ],
-   "ratio": 9.4815,
+   "ratio": 10.4981,
    "alt": {
     "pl": "Fundusze Europejskie dla Śląska, Rzeczpospolita Polska, Unia Europejska, Województwo Śląskie",
     "en": "European Funds for Silesia, Republic of Poland, European Union, Silesian Voivodeship"
    },
    "people": false,
-   "status": "pending-approval"
+   "status": "approved"
   }
  }
 }
