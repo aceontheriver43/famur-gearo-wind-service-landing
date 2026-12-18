@@ -26,8 +26,8 @@
   "source": "Źródło",
   "performed_by": "Realizuje",
   "demo_badge": "Wersja testowa",
-  "demo_notice": "Wersja testowa strony. Rysunki turbiny pochodzą z materiałów FAMUR (karta FGearo 4.8 126); treści i zdjęcia czekają na akceptację.",
-  "model_disclaimer": "Rysunki techniczne układu napędowego turbiny FGearo 4.8 126 z materiałów FAMUR. Odstępy między elementami i podpisy części są schematyczne.",
+  "demo_notice": "Wersja testowa strony. Rysunki turbiny pochodzą z materiałów FAMUR; treści i zdjęcia czekają na akceptację.",
+  "model_disclaimer": "Rysunki techniczne układu napędowego turbiny wiatrowej z materiałów FAMUR. Odstępy między elementami i podpisy części są schematyczne.",
   "no_webgl": "Nie udało się uruchomić animacji. Poniżej ten sam zakres usług w formie tekstu.",
   "reduced_motion": "Wyłączyliśmy animację zgodnie z ustawieniami systemu. Wybierz element układu, aby zobaczyć zakres usług.",
   "journey_progress": "Etap",
@@ -225,34 +225,21 @@
  "journey": {
   "id": "turbina",
   "title": "Wewnątrz turbiny wiatrowej",
-  "intro": "Przewijaj stronę, aby wejść do gondoli turbiny FGearo 4.8 126. Każdy etap pokazuje element układu napędowego i usługi, które wokół niego realizujemy.",
+  "intro": "Przewijaj stronę, aby wejść do gondoli turbiny wiatrowej. Każdy etap pokazuje element układu napędowego i usługi, które wokół niego realizujemy.",
   "legend_title": "Zakres usług",
   "hotspots_title": "Wybierz element turbiny",
   "hotspots_hint": "Kliknij punkt na rysunku albo wybierz element z listy.",
   "states": [
    {
     "row_key": "overview",
-    "title": "Turbina FGearo 4.8 126",
-    "text": "Turbina o mocy 4,8 MW, produkowana na licencji Enovation. Na tym rysunku pokazujemy ją w całości, bo większość naszych usług dotyczy zespołów w gondoli.",
-    "chips": [
-     {
-      "text": "4,8 MW"
-     },
-     {
-      "text": "wirnik Ø 126 m"
-     },
-     {
-      "text": "łopaty 61,6 m"
-     },
-     {
-      "text": "wieża 82–162 m"
-     }
-    ]
+    "title": "Turbina wiatrowa",
+    "text": "Na tym rysunku pokazujemy turbinę w całości, bo większość naszych usług dotyczy zespołów w gondoli.",
+    "chips": []
    },
    {
     "row_key": "nacelle",
     "title": "Gondola",
-    "text": "W gondoli pracuje układ napędowy: wał główny na łożyskach, przekładnia i generator. Przekładnia tej turbiny jest planetarno-walcowa, o przełożeniu ok. 1:126.",
+    "text": "W gondoli pracuje układ napędowy: wał główny na łożyskach, przekładnia i generator.",
     "chips": []
    },
    {
@@ -288,7 +275,7 @@
    {
     "row_key": "gearbox",
     "title": "Przekładnia główna",
-    "text": "Remontujemy przekładnie w zakładzie w Katowicach i sprawdzamy je na stanowisku prób pod obciążeniem. Rysunek przedstawia przekładnię turbiny FGearo 4.8 126.",
+    "text": "Remontujemy przekładnie w zakładzie w Katowicach i sprawdzamy je na stanowisku prób pod obciążeniem.",
     "chips": []
    },
    {

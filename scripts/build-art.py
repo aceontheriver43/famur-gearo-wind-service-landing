@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Składa rysunki techniczne turbiny FGearo 4.8 126 (rotor + gondola, wał główny z łożyskowaniem, przekładnia)
+Składa rysunki techniczne turbiny wiatrowej (rotor + gondola, wał główny z łożyskowaniem, przekładnia)
 w jeden zoptymalizowany plik SVG dla sceny „Wewnątrz turbiny”.
 
 Wejście (assets-source/art/, poza repozytorium): trzy rysunki dostarczone przez dział marketingu
@@ -8,10 +8,10 @@ Wejście (assets-source/art/, poza repozytorium): trzy rysunki dostarczone przez
   shaft-asset3.svg   – wał główny z łożyskowaniem i kołnierzem piasty
   gearbox-asset2.svg – przekładnia
 Wyjście (public/assets/art/):
-  fgearo-4-8-126.svg         – warstwy do animacji (ładowane leniwie przez scenę)
-  fgearo-4-8-126-poster.svg  – statyczny plakat (lżejszy; hero, brak JS, ograniczony ruch)
+  turbine-scene.svg         – warstwy do animacji (ładowane leniwie przez scenę)
+  turbine-scene-poster.svg  – statyczny plakat (lżejszy; hero, brak JS, ograniczony ruch)
 
-Położenie i skala rysunków względem siebie pochodzą z okładki karty technicznej FGearo 4.8 126
+Położenie i skala rysunków względem siebie pochodzą z okładki materiału dostarczonego z rysunkami
 (odczytane z wektorów okładki; patrz COVER poniżej), więc kompozycja jest taka, jak ułożył ją projektant.
 Skrypt nie zmienia geometrii rysunków: łączy odcinki w polilinie, upraszcza je z tolerancją 0,1 jednostki
 rysunku (niewidoczne nawet przy największym zbliżeniu) i zaokrągla współrzędne do 0,1.
@@ -330,7 +330,7 @@ def master_svg(gb, rotor, sh):
             + '<linearGradient id="fg-fw" gradientUnits="userSpaceOnUse" x1="0" y1="7300" x2="0" y2="8650"><stop offset="0" stop-color="#52c3f1"/><stop offset="1" stop-color="#52c3f1" stop-opacity="0"/></linearGradient></defs>')
     PF = lambda g, d: f'<path class="ln" style="stroke:url(#{g})" d="{d}"/>'
     parts = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" data-art="fgearo-4-8-126">', defs,
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" data-art="turbine-scene">', defs,
         f'<g data-part="tower">{PF("fg-fw", rotor["tower"])}</g>',
         f'<g data-part="blades">{P("ln", rotor["blades"])}{PF("fg-fl", rotor["blade_l"])}{PF("fg-ft", rotor["blade_t"])}{PF("fg-fb", rotor["blade_b"])}</g>',
         f'<g data-part="shaft"><g transform="{tf("shaft")}">{P("occ", sh["occ"])}{P("ln", sh["ln"])}{P("hid", sh["hid"])}</g></g>',
@@ -361,10 +361,10 @@ if __name__ == '__main__':
     rotor = build_rotor()
     sh = shaft_parts()
     print('przekładnia: ciągłe', len(gb['ln']) // 1024, 'KB, przerywane', len(gb['hid']) // 1024, 'KB, sylweta', len(gb['occ']) // 1024, 'KB; wał: śrub', sh['n_bolts'])
-    (OUT / 'fgearo-4-8-126.svg').write_text(master_svg(gb, rotor, sh), encoding='utf8')
+    (OUT / 'turbine-scene.svg').write_text(master_svg(gb, rotor, sh), encoding='utf8')
     gbp = build_gearbox(0.4, 7.0)
     ptxt, box = poster_svg(gbp, sh)
-    (OUT / 'fgearo-4-8-126-drivetrain.svg').write_text(ptxt, encoding='utf8')
-    json.dump({'posterViewBox': [round(v) for v in box]}, open(OUT / 'fgearo-4-8-126.meta.json', 'w'))
-    for f in sorted(OUT.glob('fgearo-4-8-126*')):
+    (OUT / 'turbine-scene-drivetrain.svg').write_text(ptxt, encoding='utf8')
+    json.dump({'posterViewBox': [round(v) for v in box]}, open(OUT / 'turbine-scene.meta.json', 'w'))
+    for f in sorted(OUT.glob('turbine-scene*')):
         print(f.name, f.stat().st_size // 1024, 'KB')

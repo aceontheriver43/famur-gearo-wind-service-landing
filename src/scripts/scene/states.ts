@@ -1,5 +1,5 @@
-// Etapy podróży przez turbinę FGearo 4.8 126. Kolejność odpowiada structure.json → journeyStates.
-// Współrzędne podano w jednostkach rysunku (public/assets/art/fgearo-4-8-126.svg, viewBox 10647 × 9448).
+// Etapy podróży przez turbinę. Kolejność odpowiada structure.json → journeyStates.
+// Współrzędne podano w jednostkach rysunku (public/assets/art/turbine-scene.svg, viewBox 10647 × 9448).
 // Kamera = prostokąt rysunku, który ma się zmieścić w kadrze: [środek x, środek y, szerokość, wysokość].
 
 export type PartId = 'tower' | 'blades' | 'hub' | 'nacelle' | 'shaft' | 'bolts' | 'gearbox';

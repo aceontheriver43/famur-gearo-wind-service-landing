@@ -354,7 +354,7 @@ await check('podróż: błąd pobrania rysunku → wersja statyczna, strona dzia
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message.slice(0, 160)));
-  await page.route(/fgearo-4-8-126\.svg$/, (route) => route.abort());
+  await page.route(/turbine-scene\.svg$/, (route) => route.abort());
   await page.goto(`${BASE}/pl/`, { waitUntil: 'networkidle' });
   const y = await page.evaluate(() => document.querySelector('[data-journey]').getBoundingClientRect().top + scrollY);
   await page.evaluate((v) => scrollTo(0, v - 300), y);

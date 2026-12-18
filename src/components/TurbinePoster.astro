@@ -1,8 +1,8 @@
 ---
-// Statyczny rysunek układu napędowego (wał główny z łożyskami i przekładnia turbiny FGearo 4.8 126): przed załadowaniem sceny,
+// Statyczny rysunek układu napędowego (wał główny z łożyskami i przekładnia turbiny wiatrowej): przed załadowaniem sceny,
 // bez JS i w trybie ograniczonego ruchu. Plik z kreską w kolorze palety strony, bez rastra.
 import { url } from '@/lib/content';
 interface Props { variant?: 'hero' | 'journey'; label: string }
 const { variant = 'hero', label } = Astro.props;
 ---
-<img class="famur-gearo-poster" src={url('assets/art/fgearo-4-8-126-drivetrain.svg')} alt={label} width="2988" height="2439" decoding="async" data-poster={variant} fetchpriority={variant === 'hero' ? 'high' : 'low'} loading={variant === 'hero' ? 'eager' : 'lazy'} />
+<img class="famur-gearo-poster" src={url('assets/art/turbine-scene-drivetrain.svg')} alt={label} width="2988" height="2439" decoding="async" data-poster={variant} fetchpriority={variant === 'hero' ? 'high' : 'low'} loading={variant === 'hero' ? 'eager' : 'lazy'} />

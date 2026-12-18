@@ -1,4 +1,4 @@
-// Scena SVG: rysunki techniczne turbiny FGearo 4.8 126 (wirnik i gondola, wał główny z łożyskami, przekładnia).
+// Scena SVG: rysunki techniczne turbiny wiatrowej (wirnik i gondola, wał główny z łożyskami, przekładnia).
 // Kamera to viewBox, rozsuwanie elementów to przesunięcia wzdłuż osi układu napędowego. Bez WebGL, bez zależności od DOM strony poza kontenerem.
 import { ANCHORS, AXIS, HOTSPOT_PART, PARTS, SPREAD, STATES, type PartId, type SceneState } from './states';
 
@@ -95,10 +95,13 @@ export class SvgScene {
     this.raf = requestAnimationFrame(this.tick);
   }
 
-  private tick = (now: number) => {
+  private tick = () => {
     this.raf = 0;
     if (this.disposed) return;
-    const dt = Math.min(0.1, (now - this.last) / 1000); this.last = now;
+    // Czas między klatkami liczymy zegarem strony, nie znacznikiem requestAnimationFrame: w części przeglądarek znacznik bywa wcześniejszy niż
+    // moment zaplanowania klatki, a ujemny lub zerowy krok zatrzymywałby wygładzanie (scena zostawała na pierwszym etapie). Minimalny krok gwarantuje zbieżność.
+    const t = performance.now();
+    const dt = Math.min(0.1, Math.max(1 / 120, (t - this.last) / 1000)); this.last = t;
     const d = this.target - this.cur;
     if (Math.abs(d) < 0.0005) this.cur = this.target;
     else this.cur += d * (1 - Math.exp(-dt * 7));

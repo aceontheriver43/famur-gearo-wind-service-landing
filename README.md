@@ -1,6 +1,6 @@
 # FAMUR Gearo – Wind Service Experience (landing page)
 
-Jednostronicowa strona usług serwisowych dla energetyki wiatrowej (PL i EN) z przewijaną animacją „rozbieranie turbiny”, zbudowaną z rysunków technicznych układu napędowego turbiny z przekładnią FGearo 4.8 126. Cel: zapytania ofertowe B2B (ścieżka: problem → rozwiązanie → kompetencje → dowody → zaufanie → kontakt).
+Jednostronicowa strona usług serwisowych dla energetyki wiatrowej (PL i EN) z przewijaną animacją „rozbieranie turbiny”, zbudowaną z rysunków technicznych układu napędowego turbiny wiatrowej. Cel: zapytania ofertowe B2B (ścieżka: problem → rozwiązanie → kompetencje → dowody → zaufanie → kontakt).
 
 **Status: działający prototyp.** Wdrożenie testowe na GitHub Pages uruchamia się ręcznie (patrz „Wdrożenie testowe na GitHub Pages”); samo repozytorium nie oznacza, że strona jest opublikowana. Użyto zdjęć z opublikowanych folderów FAMUR, pozostałe czekają na zgodę (patrz „Materiały i poufność”). Brandbook FAMUR Gearo nie został dostarczony, więc prototyp **nie deklaruje zgodności z brandbookiem** (użyto palety i fontu z briefu oraz niezmienionych logotypów z projektu).
 
@@ -8,7 +8,7 @@ Jednostronicowa strona usług serwisowych dla energetyki wiatrowej (PL i EN) z p
 
 - Astro 5 (statyczny HTML) + TypeScript, GSAP + ScrollTrigger; animacja to inline SVG (rysunki liniowe), bez WebGL i bez Three.js.
 - Dwa statyczne, indeksowalne adresy: `/pl/` i `/en/` (przełącznik języka prowadzi do odpowiadającej sekcji). Treści w JSON osobno dla każdego języka.
-- Animacja przewijana: 12 stanów, odwracalna, nie blokuje przewijania ani dostępu do oferty i formularza; kamera przesuwa się po rysunku, a części (łopaty, wał główny, śruby, przekładnia) rozsuwają się wzdłuż osi napędu; hotspoty i podpisy; wersja statyczna na słabym sprzęcie, przy oszczędzaniu danych, błędzie pobrania rysunku i `prefers-reduced-motion`. Rysunki (`public/assets/art/`) dostarczył użytkownik; dane z karty FGearo 4.8 126. Opisy części (stopień planetarny, układ smarowania, wał wyjściowy) są odczytem z rysunku i **wymagają weryfikacji przez inżyniera FAMUR Gearo**; rozsunięcie części jest schematyczne.
+- Animacja przewijana: 12 stanów, odwracalna, nie blokuje przewijania ani dostępu do oferty i formularza; kamera przesuwa się po rysunku, a części (łopaty, wał główny, śruby, przekładnia) rozsuwają się wzdłuż osi napędu; hotspoty i podpisy; wersja statyczna na słabym sprzęcie, przy oszczędzaniu danych, błędzie pobrania rysunku i `prefers-reduced-motion`. Rysunki (`public/assets/art/`) dostarczył użytkownik; ze strony nie korzystamy z żadnych danych technicznych z materiałów towarzyszących (moc, wymiary, model turbiny), tylko z samych rysunków. Opisy części (stopień planetarny, układ smarowania, wał wyjściowy) są odczytem z rysunku i **wymagają weryfikacji przez inżyniera FAMUR Gearo**; rozsunięcie części jest schematyczne.
 - Pełna treść w HTML bez JavaScriptu (progressive enhancement).
 - Formularz zapytania: w trybie demo nic nie wysyła i nie pokazuje fałszywego sukcesu; adaptery CF7 i JSON; antyspam; zgoda RODO.
 - Zdarzenia GTM/GA4 w `dataLayer` bez danych osobowych (plan analityki: dokumentacja robocza poza repozytorium).

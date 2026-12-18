@@ -9,7 +9,7 @@ $stepTarget = [
 ];
 $total = count($c['states']);
 ?>
-<section class="famur-gearo-journey" id="<?= esc_attr($j['id']) ?>" aria-labelledby="fg-journey-title" data-journey data-mode="static" data-art-src="<?= esc_url(FAMUR_GEARO_URL . 'assets/art/fgearo-4-8-126.svg') ?>" style="--fg-steps:<?= (int) $total ?>">
+<section class="famur-gearo-journey" id="<?= esc_attr($j['id']) ?>" aria-labelledby="fg-journey-title" data-journey data-mode="static" data-art-src="<?= esc_url(FAMUR_GEARO_URL . 'assets/art/turbine-scene.svg') ?>" style="--fg-steps:<?= (int) $total ?>">
   <div class="famur-gearo-container famur-gearo-journey__head">
     <p class="famur-gearo-eyebrow">FAMUR Gearo</p>
     <h2 class="famur-gearo-h2" id="fg-journey-title"><?= esc_html($j['title']) ?></h2>

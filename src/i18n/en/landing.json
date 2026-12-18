@@ -26,8 +26,8 @@
     "source": "Source",
     "performedBy": "Delivered by",
     "demoBadge": "Test version",
-    "demoNotice": "Test version of the page. The turbine drawings come from FAMUR materials (FGearo 4.8 126 data sheet); copy and photos are awaiting approval.",
-    "modelDisclaimer": "Technical drawings of the FGearo 4.8 126 turbine drivetrain from FAMUR materials. Spacing between elements and part labels are schematic.",
+    "demoNotice": "Test version of the page. The turbine drawings come from FAMUR materials; copy and photos are awaiting approval.",
+    "modelDisclaimer": "Technical drawings of a wind turbine drivetrain from FAMUR materials. Spacing between elements and part labels are schematic.",
     "noWebgl": "The animation could not be started. The same scope of services is shown below as text.",
     "reducedMotion": "Animation is off, following your system settings. Select a turbine element to see the service scope.",
     "journeyProgress": "Step",
@@ -173,24 +173,19 @@
   "journey": {
     "id": "turbine",
     "title": "Inside the wind turbine",
-    "intro": "Scroll to enter the nacelle of the FGearo 4.8 126 turbine. Each step shows a drivetrain element and the services we deliver around it.",
+    "intro": "Scroll to enter the nacelle of the wind turbine. Each step shows a drivetrain element and the services we deliver around it.",
     "legendTitle": "Service scope",
     "hotspotsTitle": "Select a turbine element",
     "hotspotsHint": "Click a point on the drawing or choose an element from the list.",
     "states": {
       "overview": {
-        "title": "The FGearo 4.8 126 turbine",
-        "text": "A 4.8 MW turbine built under licence from Enovation. We show the whole machine here because most of our services concern the components inside the nacelle.",
-        "chips": [
-          "4.8 MW",
-          "Ø 126 m rotor",
-          "61.6 m blades",
-          "82–162 m hub height"
-        ]
+        "title": "The wind turbine",
+        "text": "We show the whole machine here because most of our services concern the components inside the nacelle.",
+        "chips": []
       },
       "nacelle": {
         "title": "The nacelle",
-        "text": "The drivetrain works inside the nacelle: the main shaft on its bearings, the gearbox and the generator. This turbine's gearbox is planetary/spur, with a ratio of about 1:126.",
+        "text": "The drivetrain works inside the nacelle: the main shaft on its bearings, the gearbox and the generator.",
         "chips": []
       },
       "cutaway": {
@@ -220,7 +215,7 @@
       },
       "gearbox": {
         "title": "Main gearbox",
-        "text": "We overhaul gearboxes in our Katowice workshop and load-test them on the test stand. The drawing shows the gearbox of the FGearo 4.8 126 turbine.",
+        "text": "We overhaul gearboxes in our Katowice workshop and load-test them on the test stand.",
         "chips": []
       },
       "gearbox-service": {
